@@ -1,0 +1,197 @@
+YEAR MISMATCHES - MANUAL REVIEW NEEDED
+================================================================================
+
+Instructions:
+1. Review each mismatch below
+2. Edit the year_fixes.json file (will be created) to specify your decision
+3. Run the apply_year_fixes.py script to apply changes
+
+For each work, you can choose:
+- "update": Update year to match DOCX
+- "keep": Keep current year (don't change)
+- "remove": Remove thumbnail_number (work shouldn't be in book)
+
+================================================================================
+
+[1/28] #7: ferd-frumgerd-1966
+  Title IS: Ferð, Veggfóður
+  Title EN: Journey, Wallpaper
+  Current year: 1966
+  DOCX year: 1965
+
+[2/28] #21: kal-5-1973
+  Title IS: Kál 5
+  Title EN: Kale 5
+  Current year: 1973
+  DOCX year: 1972
+
+[3/28] #26: saman-1965-67
+  Title IS: Saman
+  Title EN: Together
+  Current year: 1965-67
+  DOCX year: 1967
+
+[4/28] #35: landafraedi-1-1975
+  Title IS: Landafræði 1
+  Title EN: Geography 1
+  Current year: 1975
+  DOCX year: 1972
+
+[5/28] #35: landafraedi-2-1975
+  Title IS: Landafræði 2
+  Title EN: Geography 2
+  Current year: 1975
+  DOCX year: 1972
+
+[6/28] #35: landafraedi-3-1975
+  Title IS: Landafræði 3
+  Title EN: Geography 3
+  Current year: 1975
+  DOCX year: 1972
+
+[7/28] #35: landafraedi-4-1975
+  Title IS: Landafræði 4
+  Title EN: Geography 4
+  Current year: 1975
+  DOCX year: 1972
+
+[8/28] #35: landafraedi-5-1975
+  Title IS: Landafræði 5
+  Title EN: Geography 5
+  Current year: 1975
+  DOCX year: 1972
+
+[9/28] #35: landafraedi-6-1975
+  Title IS: Landafræði 6
+  Title EN: Geography 6
+  Current year: 1975
+  DOCX year: 1972
+
+[10/28] #35: landafraedi-7-1975
+  Title IS: Landafræði 7
+  Title EN: Geography 7
+  Current year: 1975
+  DOCX year: 1972
+
+[11/28] #68: islenskir-faeddir-baenur-1986
+  Title IS: Íslenskir fæddir bænir
+  Title EN: Icelandic Born Farmers
+  Current year: 1986
+  DOCX year: 1985
+
+[12/28] #100: hljodlat-sjonarhorn-100-1990
+  Title IS: Hljóðlát sjónarhorn - frumgerd
+  Title EN: Quiet Point of View - Original
+  Current year: 1990
+  DOCX year: 1989
+
+[13/28] #103: vegur-til-heimalandsins-1-1992
+  Title IS: Vegur til heimalandsins 1
+  Title EN: Road to the Homeland 1
+  Current year: 1992
+  DOCX year: 1991
+
+[14/28] #104: vegur-til-heimalandsins-2-1992
+  Title IS: Vegur til heimalandsins 2
+  Title EN: Road to the Homeland 2
+  Current year: 1992
+  DOCX year: 1991
+
+[15/28] #105: vegur-til-heimalandsins-3-1992
+  Title IS: Vegur til heimalandsins 3
+  Title EN: Road to the Homeland 3
+  Current year: 1992
+  DOCX year: 1991
+
+[16/28] #106: vegur-til-heimalandsins-4-1992
+  Title IS: Vegur til-heimalandsins 4
+  Title EN: Road to the Homeland 4
+  Current year: 1992
+  DOCX year: 1991
+
+[17/28] #107: vegur-til-heimalandsins-5-1992
+  Title IS: Vegur til heimalandsins 5
+  Title EN: Road to the Homeland 5
+  Current year: 1992
+  DOCX year: 1991
+
+[18/28] #108: vegur-til-heimalandsins-6-1992
+  Title IS: Vegur til heimalandsins 6
+  Title EN: Road to the Homeland 6
+  Current year: 1992
+  DOCX year: 1991
+
+[19/28] #109: vegur-til-heimalandsins-7-1992
+  Title IS: Vegur til heimalandsins 7
+  Title EN: Road to the Homeland 7
+  Current year: 1992
+  DOCX year: 1991
+
+[20/28] #110: vegur-til-heimalandsins-8-1992
+  Title IS: Vegur til heimalandsins 8
+  Title EN: Road to the Homeland 8
+  Current year: 1992
+  DOCX year: 1991
+
+[21/28] #111: vegur-til-heimalandsins-9-1992
+  Title IS: Vegur til heimalandsins 9
+  Title EN: Road to the Homeland 9
+  Current year: 1992
+  DOCX year: 1991
+
+[22/28] #112: vegur-til-heimalandsins-10-1992
+  Title IS: Vegur til heimalandsins 10
+  Title EN: Road to the Homeland 10
+  Current year: 1992
+  DOCX year: 1991
+
+[23/28] #113: vegur-til-heimalandsins-11-1992
+  Title IS: Vegur til heimalandsins 11
+  Title EN: Road to the Homeland 11
+  Current year: 1992
+  DOCX year: 1991
+
+[24/28] #114: vegur-til-heimalandsins-12-1992
+  Title IS: Vegur til heimalandsins 12
+  Title EN: Road to the Homeland 12
+  Current year: 1992
+  DOCX year: 1991
+
+[25/28] #115: vegur-til-heimalandsins-13-1992
+  Title IS: Vegur til heimalandsins 13
+  Title EN: Road to the Homeland 13
+  Current year: 1992
+  DOCX year: 1991
+
+[26/28] #116: vegur-til-heimalandsins-14-1992
+  Title IS: Vegur til heimalandsins 14
+  Title EN: Road to the Homeland 14
+  Current year: 1992
+  DOCX year: 1991
+
+[27/28] #139: tadskegglingar-2009
+  Title IS: Taðskegglingar, Listaverk
+  Title EN: Barnacles, Artwork
+  Current year: 2009
+  DOCX year: 2009
+
+[28/28] #139: tadskegglingar-innrammad-2011
+  Title IS: Taðskegglingar innrömmuð
+  Title EN: Barnacles Framed
+  Current year: 2011
+  DOCX year: 2009
+
+================================================================================
+NOTES:
+
+- #27 and #28 both have thumbnail #139 "Taðskegglingar"
+  The first one (2009) is correct
+  The second one (2011, framed version) should have thumbnail_number REMOVED
+  Action for #27: "keep" (year already matches)
+  Action for #28: "remove" (shouldn't be in thumbnail book)
+
+- #4-10 are all Landafræði series (1975 → 1972)
+  These appear to be legitimately in the book, just with wrong year
+
+- #13-26 are all "Vegur til heimalandsins" series (1992 → 1991)
+  These appear to be legitimately in the book, just with wrong year

@@ -1,0 +1,1382 @@
+PARTIAL MATCHES REVIEW - Phase 2
+================================================================================
+
+[1/60] Match #119 - Score: 0.8
+--------------------------------------------------------------------------------
+THUMBNAIL #119:
+  Title EN: Föt (Clothes)
+  Title IS: N/A
+  Year: 2000
+  Materials: ['cloth, paint']
+  Dimensions: 
+
+WORK: clothes_2000
+  Title EN: Clothes
+  Title IS: Föt
+  Year: 2000
+  Materials: ['cloth']
+  Dimensions: None
+  Has images: 20 images
+
+RECOMMENDATION:
+  LIKELY MATCH - High similarity score
+  Years match or overlap
+
+================================================================================
+
+[2/60] Match #126 - Score: 0.79
+--------------------------------------------------------------------------------
+THUMBNAIL #126:
+  Title EN: Bjartsýnisbrú (Bridge of Optimism)
+  Title IS: N/A
+  Year: 2003
+  Materials: ['paper, ink']
+  Dimensions: 29.7 x 21 cm
+
+WORK: bjartsynisbru_2003
+  Title EN: Bridge of Optimism
+  Title IS: Bjartsynisbrú
+  Year: 2003
+  Materials: ['paper', 'ink']
+  Dimensions: 27.9 x 21 cm
+  Has images: 1 images
+
+RECOMMENDATION:
+  LIKELY MATCH - High similarity score
+  Years match or overlap
+
+================================================================================
+
+[3/60] Match #151 - Score: 0.79
+--------------------------------------------------------------------------------
+THUMBNAIL #151:
+  Title EN: Ritvél (Typewriter)
+  Title IS: N/A
+  Year: 2016
+  Materials: ['performance, typewriters, paper, cardboard, letters']
+  Dimensions: 
+
+WORK: typewriter-ritvel-2016
+  Title EN: Typewriter
+  Title IS: Ritvél
+  Year: 2016
+  Materials: ['typewriters', 'paper']
+  Dimensions: None
+  Has images: 1 images
+
+RECOMMENDATION:
+  LIKELY MATCH - High similarity score
+  Years match or overlap
+
+================================================================================
+
+[4/60] Match #148 - Score: 0.78
+--------------------------------------------------------------------------------
+THUMBNAIL #148:
+  Title EN: Kúakyn í hættu (The Endangered Cow)
+  Title IS: N/A
+  Year: 2015
+  Materials: []
+  Dimensions: 
+
+WORK: kuakyn-i-haettu-2015-2015
+  Title EN: The endangered cow
+  Title IS: Kúakyn í hættu
+  Year: 2015
+  Materials: ['mixed media']
+  Dimensions: None
+  Has images: 3 images
+
+RECOMMENDATION:
+  LIKELY MATCH - High similarity score
+  Years match or overlap
+
+================================================================================
+
+[5/60] Match #85 - Score: 0.77
+--------------------------------------------------------------------------------
+THUMBNAIL #85:
+  Title EN: Contours of a Baby
+  Title IS: N/A
+  Year: 1987
+  Materials: []
+  Dimensions: 
+
+WORK: contours_of_a_baby_1987
+  Title EN: Madame President, Contours of a Baby
+  Title IS: Madame President, Contours of a Baby
+  Year: 1987
+  Materials: ['audio tape', 'loudspeakers']
+  Dimensions: None
+  Has images: 8 images
+
+RECOMMENDATION:
+  LIKELY MATCH - High similarity score
+  Years match or overlap
+
+================================================================================
+
+[6/60] Match #96 - Score: 0.77
+--------------------------------------------------------------------------------
+THUMBNAIL #96:
+  Title EN: Varla….. (Hardly.....)
+  Title IS: N/A
+  Year: 1994
+  Materials: []
+  Dimensions: 
+
+WORK: varla-hardly-1994
+  Title EN: Hardly.....
+  Title IS: Varla...
+  Year: 1994
+  Materials: ['soap', 'audio tape', 'mixed media']
+  Dimensions: None
+  Has images: 17 images
+
+RECOMMENDATION:
+  LIKELY MATCH - High similarity score
+  Years match or overlap
+
+================================================================================
+
+[7/60] Match #136 - Score: 0.77
+--------------------------------------------------------------------------------
+THUMBNAIL #136:
+  Title EN: Minning Þórarins Nefjólfssonar (In Memory of Þórarinn Nefjólfsson)
+  Title IS: N/A
+  Year: 2007
+  Materials: ['installation, video, performance, painted plastic sculptures']
+  Dimensions: 
+
+WORK: minning-thorarinn-nefjolfsson-i8-reyk-2007-2007
+  Title EN: In memory of Þórarinn Nefjólfsson
+  Title IS: Minning Þórarinns Nefjólfssonar
+  Year: 2007
+  Materials: ['plastic', 'video']
+  Dimensions: None
+  Has images: 22 images
+
+RECOMMENDATION:
+  LIKELY MATCH - High similarity score
+  Years match or overlap
+
+================================================================================
+
+[8/60] Match #86 - Score: 0.76
+--------------------------------------------------------------------------------
+THUMBNAIL #86:
+  Title EN: At blive trukket op over maven eller brystet (To be Pulled up over the Stomach or the Chest)
+  Title IS: N/A
+  Year: 1989
+  Materials: []
+  Dimensions: 
+
+WORK: at-blive-trukket-1989
+  Title EN: To Be Pulled Up Over the Stomach or the Chest
+  Title IS: Að vera þrýst upp yfir magann eða bringuna
+  Year: 1989
+  Materials: ['performance']
+  Dimensions: None
+  Has images: 1 images
+
+RECOMMENDATION:
+  LIKELY MATCH - High similarity score
+  Years match or overlap
+
+================================================================================
+
+[9/60] Match #97 - Score: 0.76
+--------------------------------------------------------------------------------
+THUMBNAIL #97:
+  Title EN: Bjössi á mjólkurbílnum (Bjössi on the Milk Truck)
+  Title IS: N/A
+  Year: 1994
+  Materials: []
+  Dimensions: 165 x 13 x 2, 136 x 13 x 2 cm
+
+WORK: bjossi_a_mjolkurbilnum_1994
+  Title EN: Bjössi on the milk truck
+  Title IS: Bjössi á mjólkurbílnum
+  Year: 1994
+  Materials: ['bronze']
+  Dimensions: 165 x 13 x 2 , 136 x 13 x 2 cm
+  Has images: 3 images
+
+RECOMMENDATION:
+  LIKELY MATCH - High similarity score
+  Years match or overlap
+
+================================================================================
+
+[10/60] Match #143 - Score: 0.75
+--------------------------------------------------------------------------------
+THUMBNAIL #143:
+  Title EN: Gengið á vatni (Walking on Water)
+  Title IS: N/A
+  Year: 2012
+  Materials: ['jasmonite plaster sculptures']
+  Dimensions: four figures ~ 165 x 146 x 81, ~ 135 x 85 x 156, ~ 164 x 95 x 70, ~ 195 x 142 x 77 cm
+
+WORK: walking-on-water-2012
+  Title EN: Walking on Water
+  Title IS: Gengið á vatni
+  Year: 2012
+  Materials: ['plaster']
+  Dimensions: ~ 165 x 146 81, ~ 135 x 85 x 156, ~ 164 x 95 x 70,  ~ 195 x 142 x 77 cm
+  Has images: 12 images
+
+RECOMMENDATION:
+  LIKELY MATCH - High similarity score
+  Years match or overlap
+
+================================================================================
+
+[11/60] Match #102 - Score: 0.74
+--------------------------------------------------------------------------------
+THUMBNAIL #102:
+  Title EN: Þiljur (Cladding)
+  Title IS: N/A
+  Year: 1995
+  Materials: ['three wooden panels, glass, egg, carved texts in different fonts relating to body parts']
+  Dimensions: 1. 230 x 270 cm 2. 230 x 186 cm 3. 230 x 173 cm
+
+WORK: thiljur-laeknagarður-1995
+  Title EN: Cladding
+  Title IS: Þiljur
+  Year: 1995
+  Materials: ['wood', 'paper', 'ink']
+  Dimensions: None
+  Has images: 9 images
+
+RECOMMENDATION:
+  LIKELY MATCH - High similarity score
+  Years match or overlap
+
+================================================================================
+
+[12/60] Match #79 - Score: 0.73
+--------------------------------------------------------------------------------
+THUMBNAIL #79:
+  Title EN: Lítill, Trítill, Karlsson og fuglarnir (Little, Tritle, Karlsson and the Birds)
+  Title IS: N/A
+  Year: 1985
+  Materials: []
+  Dimensions: 
+
+WORK: litill-tritill-karlsson-og-fuglarnir-1985
+  Title EN: Little, Treetle, Karlsson and the Birds
+  Title IS: Lítill, Trítill, Karlsson og fuglarnir
+  Year: 1985
+  Materials: ['ceramic']
+  Dimensions: None
+  Has images: 0 images
+
+RECOMMENDATION:
+  LIKELY MATCH - High similarity score
+  Years match or overlap
+
+================================================================================
+
+[13/60] Match #89 - Score: 0.73
+--------------------------------------------------------------------------------
+THUMBNAIL #89:
+  Title EN: Bréf til Kristjáns (Letter to Kristján)
+  Title IS: N/A
+  Year: 1990
+  Materials: []
+  Dimensions: 24 x 21 cm
+
+WORK: bref_til_kristjans_wingdings_1990
+  Title EN: Letter to Kristján
+  Title IS: Bréf til Kristjáns
+  Year: 1990
+  Materials: ['paper']
+  Dimensions: None
+  Has images: 2 images
+
+RECOMMENDATION:
+  LIKELY MATCH - High similarity score
+  Years match or overlap
+
+================================================================================
+
+[14/60] Match #113 - Score: 0.73
+--------------------------------------------------------------------------------
+THUMBNAIL #113:
+  Title EN: Silfurstólar (Silver Chairs)
+  Title IS: N/A
+  Year: 1999
+  Materials: []
+  Dimensions: 4.8 x 9.7 x 8 / 4.8 x 5 x 2.5 / 2.5 x 2.5 x 5 cm
+
+WORK: silver-chairs-in-tins-in-ms-office
+  Title EN: Silver chairs
+  Title IS: Silfur stólar
+  Year: 1999
+  Materials: ['silver']
+  Dimensions: 4,8 x 9,7 x 8 / 4,8 x 5 x 2,5 / 2,5 x 2,5 x 5 cm
+  Has images: 7 images
+
+RECOMMENDATION:
+  LIKELY MATCH - High similarity score
+  Years match or overlap
+
+================================================================================
+
+[15/60] Match #128 - Score: 0.73
+--------------------------------------------------------------------------------
+THUMBNAIL #128:
+  Title EN: Bréf til Ragnars (Letter to Ragnar)
+  Title IS: N/A
+  Year: 2003
+  Materials: []
+  Dimensions: 29.7 x 21 cm
+
+WORK: bref_til_ragnars_2003
+  Title EN: Letter to Ragnar
+  Title IS: Bréf til Ragnars
+  Year: 2003
+  Materials: ['audio tape']
+  Dimensions: A4
+  Has images: 3 images
+
+RECOMMENDATION:
+  LIKELY MATCH - High similarity score
+  Years match or overlap
+
+================================================================================
+
+[16/60] Match #150 - Score: 0.73
+--------------------------------------------------------------------------------
+THUMBNAIL #150:
+  Title EN: Sorg (Sorrow)
+  Title IS: N/A
+  Year: 2016
+  Materials: []
+  Dimensions: 40 x 50 cm
+
+WORK: sorg-2016
+  Title EN: Sorrow
+  Title IS: Sorg
+  Year: 2016
+  Materials: ['paper']
+  Dimensions: 40 x 50 cm
+  Has images: 6 images
+
+RECOMMENDATION:
+  LIKELY MATCH - High similarity score
+  Years match or overlap
+
+================================================================================
+
+[17/60] Match #107 - Score: 0.72
+--------------------------------------------------------------------------------
+THUMBNAIL #107:
+  Title EN: Ævintýr (Folktale)
+  Title IS: N/A
+  Year: 1997
+  Materials: []
+  Dimensions: 
+
+WORK: aevintyr_folktale_1997
+  Title EN: Folktale
+  Title IS: Ævintýr
+  Year: 1997
+  Materials: ['video', 'audio tape']
+  Dimensions: None
+  Has images: 10 images
+
+RECOMMENDATION:
+  LIKELY MATCH - High similarity score
+  Years match or overlap
+
+================================================================================
+
+[18/60] Match #139 - Score: 0.72
+--------------------------------------------------------------------------------
+THUMBNAIL #139:
+  Title EN: Taðskegglingar (Dungbeards)
+  Title IS: N/A
+  Year: 2009
+  Materials: []
+  Dimensions: 
+
+WORK: tadskegglingar-2009
+  Title EN: The dung beards
+  Title IS: Taðskegglingar
+  Year: 2009
+  Materials: ['chairs', 'mixed media']
+  Dimensions: None
+  Has images: 5 images
+
+RECOMMENDATION:
+  LIKELY MATCH - High similarity score
+  Years match or overlap
+
+================================================================================
+
+[19/60] Match #100 - Score: 0.71
+--------------------------------------------------------------------------------
+THUMBNAIL #100:
+  Title EN: Gapassipi (Gapandeper)
+  Title IS: N/A
+  Year: 1995
+  Materials: ['installation, sound, broken glass']
+  Dimensions: 
+
+WORK: gapassipi_1995
+  Title EN: Gapassipi (Tjöpörnipinnipi)
+  Title IS: Gapassipi (Tjöpörnipinnipi)
+  Year: 1995
+  Materials: ['mixed media', 'audio tape']
+  Dimensions: None
+  Has images: 6 images
+
+RECOMMENDATION:
+  LIKELY MATCH - High similarity score
+  Years match or overlap
+
+================================================================================
+
+[20/60] Match #123 - Score: 0.71
+--------------------------------------------------------------------------------
+THUMBNAIL #123:
+  Title EN: Bílatal – Óðurinn til bílsins (Tribute to the Automobile)
+  Title IS: N/A
+  Year: 2002
+  Materials: []
+  Dimensions: 
+
+WORK: bilatal_odurin_til_bilsins_2002
+  Title EN: Tribute to the automobile
+  Title IS: Bílatal - Óðurinn til bílsins
+  Year: 2002
+  Materials: ['audio tape', 'paper']
+  Dimensions: None
+  Has images: 4 images
+
+RECOMMENDATION:
+  LIKELY MATCH - High similarity score
+  Years match or overlap
+
+================================================================================
+
+[21/60] Match #147 - Score: 0.71
+--------------------------------------------------------------------------------
+THUMBNAIL #147:
+  Title EN: Sólúr (Sundial)
+  Title IS: N/A
+  Year: 2015
+  Materials: []
+  Dimensions: 280 x 150 x 140 cm
+
+WORK: solur-skagarstrand-aug-2015
+  Title EN: Sundials
+  Title IS: Sólúr Skagarstönd
+  Year: 2015
+  Materials: ['basalt', 'iron']
+  Dimensions: 280 x 150 x 140 cm
+  Has images: 8 images
+
+RECOMMENDATION:
+  LIKELY MATCH - High similarity score
+  Years match or overlap
+
+================================================================================
+
+[22/60] Match #80 - Score: 0.7
+--------------------------------------------------------------------------------
+THUMBNAIL #80:
+  Title EN: De kommer med kista og henter meg (They are Coming with a Coffin to Fetch Me)
+  Title IS: N/A
+  Year: 1985
+  Materials: []
+  Dimensions: book 42 x 29.7 x 0.7 cm
+
+WORK: de_kommer_med_kista_1985
+  Title EN: De kommer med kista og henter meg
+  Title IS: De kommer med kista og henter meg
+  Year: 1985
+  Materials: ['costumes', 'stage set', 'video']
+  Dimensions: 42 x 29.7 x 0.7 cm
+  Has images: 4 images
+
+RECOMMENDATION:
+  POSSIBLE MATCH - Moderate similarity, verify details
+  Years match or overlap
+
+================================================================================
+
+[23/60] Match #104 - Score: 0.7
+--------------------------------------------------------------------------------
+THUMBNAIL #104:
+  Title EN: Manifestó (Manifesto)
+  Title IS: N/A
+  Year: 1996
+  Materials: ['text in P language, paper, eggs']
+  Dimensions: 
+
+WORK: manifesto-bergen-offside-exhibition-1996-1996
+  Title EN: Manifesto
+  Title IS: Manifestó
+  Year: 1996
+  Materials: ['eggs', 'nails', 'audio tape', 'paper']
+  Dimensions: None
+  Has images: 12 images
+
+RECOMMENDATION:
+  POSSIBLE MATCH - Moderate similarity, verify details
+  Years match or overlap
+
+================================================================================
+
+[24/60] Match #32 - Score: 0.67
+--------------------------------------------------------------------------------
+THUMBNAIL #32:
+  Title EN: Hundar (Dogs)
+  Title IS: Hundar
+  Year: 1970
+  Materials: ['plaster, plastic, paper, clothes']
+  Dimensions: 42 x 31 x 21 cm
+
+WORK: hundljod_1970
+  Title EN: Hundljóð (Dog Poem)
+  Title IS: Hundljóð
+  Year: 1970
+  Materials: ['plaster, straw']
+  Dimensions: 10-50 x 31 x 21 cm
+  Has images: 20 images
+
+RECOMMENDATION:
+  POSSIBLE MATCH - Moderate similarity, verify details
+  Years match or overlap
+
+================================================================================
+
+[25/60] Match #140 - Score: 0.67
+--------------------------------------------------------------------------------
+THUMBNAIL #140:
+  Title EN: G-ljóð (G-Poem)
+  Title IS: N/A
+  Year: 2009
+  Materials: []
+  Dimensions: 29.7 x 21 cm
+
+WORK: g_ljod_2009
+  Title EN: G-poem
+  Title IS: G-Ljóð
+  Year: 2009
+  Materials: ['paper']
+  Dimensions: Text A3 or A4
+  Has images: 6 images
+
+RECOMMENDATION:
+  POSSIBLE MATCH - Moderate similarity, verify details
+  Years match or overlap
+
+================================================================================
+
+[26/60] Match #94 - Score: 0.66
+--------------------------------------------------------------------------------
+THUMBNAIL #94:
+  Title EN: Enginn gleypir sólina (No One Swallows the Sun)
+  Title IS: N/A
+  Year: 1993
+  Materials: ['audio installation, snuff tobacco, paper noses']
+  Dimensions: 
+
+WORK: engin_glypir_solina_1983
+  Title EN: No one swallows the sun
+  Title IS: Enginn gleypir sólina
+  Year: 1983
+  Materials: ['loudspeakers', 'audio tape', 'snuff tobacco', 'paper']
+  Dimensions: None
+  Has images: 4 images
+
+RECOMMENDATION:
+  POSSIBLE MATCH - Moderate similarity, verify details
+  WARNING: Year mismatch (1993 vs 1983)
+
+================================================================================
+
+[27/60] Match #95 - Score: 0.66
+--------------------------------------------------------------------------------
+THUMBNAIL #95:
+  Title EN: Kjötkássan og Brasilíufrænkan (The Stew and the Brazilian Aunt)
+  Title IS: N/A
+  Year: 1994
+  Materials: []
+  Dimensions: 
+
+WORK: kjotkassan-og-brasiliufraenkan-19934-1993
+  Title EN: The stew and the Brazilian aunt
+  Title IS: Kjötkássan og Brasilíufrænkan
+  Year: 1993
+  Materials: ['mixed media']
+  Dimensions: None
+  Has images: 1 images
+
+RECOMMENDATION:
+  POSSIBLE MATCH - Moderate similarity, verify details
+  WARNING: Year mismatch (1994 vs 1993)
+
+================================================================================
+
+[28/60] Match #115 - Score: 0.66
+--------------------------------------------------------------------------------
+THUMBNAIL #115:
+  Title EN: Kúplingsdiskur (Clutch Disc)
+  Title IS: N/A
+  Year: 1999
+  Materials: []
+  Dimensions: 
+
+WORK: kuplingsdiskur-clutch-disc-1999-1999
+  Title EN: Clutch Disc
+  Title IS: Kúplingsdiskur
+  Year: 1999
+  Materials: ['video']
+  Dimensions: 30 mín
+  Has images: 5 images
+
+RECOMMENDATION:
+  POSSIBLE MATCH - Moderate similarity, verify details
+  Years match or overlap
+
+================================================================================
+
+[29/60] Match #56 - Score: 0.65
+--------------------------------------------------------------------------------
+THUMBNAIL #56:
+  Title EN: Myrkur (Darkness)
+  Title IS: Myrkur
+  Year: 1977
+  Materials: ['plaster']
+  Dimensions: 21 x 30 x 25 cm
+
+WORK: myrkur-darkness-solskin-photos-1977-1977
+  Title EN: Darkness / Sunlight
+  Title IS: Myrkur / Sólskin
+  Year: 1977
+  Materials: ['plaster']
+  Dimensions: 21 x 30 x 25 cm
+  Has images: 11 images
+
+RECOMMENDATION:
+  POSSIBLE MATCH - Moderate similarity, verify details
+  Years match or overlap
+
+================================================================================
+
+[30/60] Match #101 - Score: 0.65
+--------------------------------------------------------------------------------
+THUMBNAIL #101:
+  Title EN: Hundraðárastríðið (100 Years' War)
+  Title IS: N/A
+  Year: 1995
+  Materials: []
+  Dimensions: 
+
+WORK: 100_years_war_mokka_1995
+  Title EN: 100 Years War
+  Title IS: 100 ára stríðið
+  Year: 1995
+  Materials: ['mixed media']
+  Dimensions: None
+  Has images: 5 images
+
+RECOMMENDATION:
+  POSSIBLE MATCH - Moderate similarity, verify details
+  Years match or overlap
+
+================================================================================
+
+[31/60] Match #3 - Score: 0.64
+--------------------------------------------------------------------------------
+THUMBNAIL #3:
+  Title EN: Untitled
+  Title IS: Án titils
+  Year: 1963
+  Materials: ['screen print, watercolour, monotype']
+  Dimensions: 91 x 101 cm
+
+WORK: an_titils_gerdur_1963_66
+  Title EN: Untitled (Gerður)
+  Title IS: Án titils (Verk hjá Gerði)
+  Year: 1963-66
+  Materials: ['paper']
+  Dimensions: ~ 91 x 101 cm
+  Has images: 3 images
+
+RECOMMENDATION:
+  POSSIBLE MATCH - Moderate similarity, verify details
+  Years match or overlap
+
+================================================================================
+
+[32/60] Match #149 - Score: 0.64
+--------------------------------------------------------------------------------
+THUMBNAIL #149:
+  Title EN: Vakning (Awakening)
+  Title IS: N/A
+  Year: 2015
+  Materials: []
+  Dimensions: 
+
+WORK: vakning-2015
+  Title EN: Awaking
+  Title IS: Vakning
+  Year: 2015
+  Materials: ['clocks', 'mixed media']
+  Dimensions: None
+  Has images: 4 images
+
+RECOMMENDATION:
+  POSSIBLE MATCH - Moderate similarity, verify details
+  Years match or overlap
+
+================================================================================
+
+[33/60] Match #12 - Score: 0.63
+--------------------------------------------------------------------------------
+THUMBNAIL #12:
+  Title EN: Dulargerfi (Camouflage)
+  Title IS: Dulargerfi
+  Year: 1966
+  Materials: ['paint tray, paint brushes, paint']
+  Dimensions: 50 x 30 cm
+
+WORK: dulargervi_malnigarbakki_camouflage_1966
+  Title EN: Camouflage paint tray
+  Title IS: Dulargervi Málnigarbakki
+  Year: 1966
+  Materials: ['paint tray', 'paint brushes', 'paint']
+  Dimensions: None
+  Has images: 1 images
+
+RECOMMENDATION:
+  POSSIBLE MATCH - Moderate similarity, verify details
+  Years match or overlap
+
+================================================================================
+
+[34/60] Match #109 - Score: 0.63
+--------------------------------------------------------------------------------
+THUMBNAIL #109:
+  Title EN: Hrognkelsaveifa (Lumpfish Waver)
+  Title IS: N/A
+  Year: 1998
+  Materials: ['metal farm equipment, chains, small metal plates']
+  Dimensions: ~400 x 200 x 100 cm
+
+WORK: hrognkelsaveifa_strandlegjan_1998
+  Title EN: Waving a lumpfish
+  Title IS: Hrognkelsaveifa
+  Year: 1998
+  Materials: ['metal', 'chains']
+  Dimensions: ~ 4 x 2 x 1 m
+  Has images: 14 images
+
+RECOMMENDATION:
+  POSSIBLE MATCH - Moderate similarity, verify details
+  Years match or overlap
+
+================================================================================
+
+[35/60] Match #130 - Score: 0.63
+--------------------------------------------------------------------------------
+THUMBNAIL #130:
+  Title EN: Brim (Surf)
+  Title IS: N/A
+  Year: 2005
+  Materials: []
+  Dimensions: 
+
+WORK: brim_keflavik_2005
+  Title EN: Surf
+  Title IS: Brim
+  Year: 2005
+  Materials: ['video', 'cement mixer', 'mixed media']
+  Dimensions: None
+  Has images: 21 images
+
+RECOMMENDATION:
+  POSSIBLE MATCH - Moderate similarity, verify details
+  Years match or overlap
+
+================================================================================
+
+[36/60] Match #133 - Score: 0.63
+--------------------------------------------------------------------------------
+THUMBNAIL #133:
+  Title EN: Fæðing (Birth)
+  Title IS: N/A
+  Year: 2006
+  Materials: []
+  Dimensions: 
+
+WORK: faeding_birth_2006
+  Title EN: Birth
+  Title IS: Fæðing
+  Year: 2006
+  Materials: ['video']
+  Dimensions: None
+  Has images: 0 images
+
+RECOMMENDATION:
+  POSSIBLE MATCH - Moderate similarity, verify details
+  Years match or overlap
+
+================================================================================
+
+[37/60] Match #17 - Score: 0.62
+--------------------------------------------------------------------------------
+THUMBNAIL #17:
+  Title EN: Miami Beach
+  Title IS: Miami Beach
+  Year: 1967
+  Materials: ['domed acrylic glass, mixed media']
+  Dimensions: ~27 x 27 x 26 cm
+
+WORK: flaedamal_beach_1976
+  Title EN: Flæðarmál (Beach)
+  Title IS: Flæðarmál
+  Year: 1976
+  Materials: ['plaster, made of 3 pieces']
+  Dimensions: 45 x 39 x 23 cm when assembled
+  Has images: 13 images
+
+RECOMMENDATION:
+  POSSIBLE MATCH - Moderate similarity, verify details
+  WARNING: Year mismatch (1967 vs 1976)
+
+================================================================================
+
+[38/60] Match #29 - Score: 0.62
+--------------------------------------------------------------------------------
+THUMBNAIL #29:
+  Title EN: Fjöll (Mountains)
+  Title IS: Fjöll
+  Year: 1969
+  Materials: ['ceramic, paint, 1 rubber, many variations']
+  Dimensions: ~12 x 12 x 35 cm
+
+WORK: fjall_ceramic_pieces_1969_71
+  Title EN: Mountains
+  Title IS: Fjöll
+  Year: 1969-2023
+  Materials: ['ceramic', 'paint', 'rubber']
+  Dimensions: ~12 x 12 x 35 cm
+  Has images: 7 images
+
+RECOMMENDATION:
+  POSSIBLE MATCH - Moderate similarity, verify details
+  Years match or overlap
+
+================================================================================
+
+[39/60] Match #83 - Score: 0.62
+--------------------------------------------------------------------------------
+THUMBNAIL #83:
+  Title EN: Madame President
+  Title IS: N/A
+  Year: 1986
+  Materials: []
+  Dimensions: 
+
+WORK: contours_of_a_baby_1987
+  Title EN: Madame President, Contours of a Baby
+  Title IS: Madame President, Contours of a Baby
+  Year: 1987
+  Materials: ['audio tape', 'loudspeakers']
+  Dimensions: None
+  Has images: 8 images
+
+RECOMMENDATION:
+  POSSIBLE MATCH - Moderate similarity, verify details
+  WARNING: Year mismatch (1986 vs 1987)
+
+================================================================================
+
+[40/60] Match #144 - Score: 0.62
+--------------------------------------------------------------------------------
+THUMBNAIL #144:
+  Title EN: Jørgen múrari (Jørgen the Mason)
+  Title IS: N/A
+  Year: 2013
+  Materials: ['plaster heads, video']
+  Dimensions: seven heads, each ~25 x 30 x 21 cm
+
+WORK: jorgen_bruun_hansen_1984
+  Title EN: Jörgen the mason
+  Title IS: Jörgen múrari
+  Year: 1984
+  Materials: ['plaster', 'video', 'paper']
+  Dimensions: ~ 25 x 30 x 21 cm
+  Has images: 5 images
+
+RECOMMENDATION:
+  POSSIBLE MATCH - Moderate similarity, verify details
+  WARNING: Year mismatch (2013 vs 1984)
+
+================================================================================
+
+[41/60] Match #19 - Score: 0.6
+--------------------------------------------------------------------------------
+THUMBNAIL #19:
+  Title EN: Untitled plaster sculpture
+  Title IS: Án titils, gifsskúlptúrar
+  Year: 1967
+  Materials: ['plaster, paint']
+  Dimensions: ~25 x 25 cm
+
+WORK: an_titils_gerdur_1963_66
+  Title EN: Untitled (Gerður)
+  Title IS: Án titils (Verk hjá Gerði)
+  Year: 1963-66
+  Materials: ['paper']
+  Dimensions: ~ 91 x 101 cm
+  Has images: 3 images
+
+RECOMMENDATION:
+  UNLIKELY MATCH - Low similarity, check carefully
+  WARNING: Year mismatch (1967 vs 1963-66)
+
+================================================================================
+
+[42/60] Match #20 - Score: 0.6
+--------------------------------------------------------------------------------
+THUMBNAIL #20:
+  Title EN: Untitled plaster sculpture
+  Title IS: Án titils, gifsskúlptúrar
+  Year: 1967
+  Materials: ['plaster, paint']
+  Dimensions: ~20 x 25 cm
+
+WORK: an_titils_gerdur_1963_66
+  Title EN: Untitled (Gerður)
+  Title IS: Án titils (Verk hjá Gerði)
+  Year: 1963-66
+  Materials: ['paper']
+  Dimensions: ~ 91 x 101 cm
+  Has images: 3 images
+
+RECOMMENDATION:
+  UNLIKELY MATCH - Low similarity, check carefully
+  WARNING: Year mismatch (1967 vs 1963-66)
+
+================================================================================
+
+[43/60] Match #62 - Score: 0.6
+--------------------------------------------------------------------------------
+THUMBNAIL #62:
+  Title EN: Orðaveggur (Wall of Words)
+  Title IS: Orðaveggur
+  Year: 1977
+  Materials: []
+  Dimensions: 
+
+WORK: watercolours-early
+  Title EN: Watercolours (Early Works)
+  Title IS: Vatnslitamyndir (fyrri verk)
+  Year: 1977
+  Materials: ['paper', 'watercolor']
+  Dimensions: 73 x 53 cm
+  Has images: 10 images
+
+RECOMMENDATION:
+  UNLIKELY MATCH - Low similarity, check carefully
+  Years match or overlap
+
+================================================================================
+
+[44/60] Match #91 - Score: 0.6
+--------------------------------------------------------------------------------
+THUMBNAIL #91:
+  Title EN: Sprengd hljóðhimna, vinstra megin (Burst Eardrum, Left Side)
+  Title IS: N/A
+  Year: 1991
+  Materials: []
+  Dimensions: 
+
+WORK: sprengd-hljodhimna-burst-eardrum-1991-2012
+  Title EN: Burst Eardrum, left side 1991 & 2012
+  Title IS: Sprengd hljóðhimna, vinstri megin 1991 & 2012
+  Year: 1991
+  Materials: ['mixed media']
+  Dimensions: None
+  Has images: 9 images
+
+RECOMMENDATION:
+  UNLIKELY MATCH - Low similarity, check carefully
+  Years match or overlap
+
+================================================================================
+
+[45/60] Match #99 - Score: 0.6
+--------------------------------------------------------------------------------
+THUMBNAIL #99:
+  Title EN: Silfur Egils (Egill's Silver)
+  Title IS: N/A
+  Year: 1995
+  Materials: []
+  Dimensions: size 300 x 180 cm
+
+WORK: silfur-egils-1985
+  Title EN: Egill´s silver
+  Title IS: Silfur Egils
+  Year: 1985
+  Materials: ['ceramic']
+  Dimensions: None
+  Has images: 4 images
+
+RECOMMENDATION:
+  UNLIKELY MATCH - Low similarity, check carefully
+  WARNING: Year mismatch (1995 vs 1985)
+
+================================================================================
+
+[46/60] Match #110 - Score: 0.6
+--------------------------------------------------------------------------------
+THUMBNAIL #110:
+  Title EN: Spud
+  Title IS: N/A
+  Year: 1998
+  Materials: []
+  Dimensions: 
+
+WORK: spud-bern-mp-rg-ob-1998
+  Title EN: Spud  (Bern)
+  Title IS: Spud  (Bern)
+  Year: 1998
+  Materials: ['mixed media']
+  Dimensions: None
+  Has images: 8 images
+
+RECOMMENDATION:
+  UNLIKELY MATCH - Low similarity, check carefully
+  Years match or overlap
+
+================================================================================
+
+[47/60] Match #145 - Score: 0.6
+--------------------------------------------------------------------------------
+THUMBNAIL #145:
+  Title EN: Stuna (Sigh)
+  Title IS: N/A
+  Year: 2013
+  Materials: []
+  Dimensions: 
+
+WORK: stuna-2013
+  Title EN: Sigh
+  Title IS: Stuna
+  Year: 2013
+  Materials: ['video']
+  Dimensions: None
+  Has images: 1 images
+
+RECOMMENDATION:
+  UNLIKELY MATCH - Low similarity, check carefully
+  Years match or overlap
+
+================================================================================
+
+[48/60] Match #114 - Score: 0.57
+--------------------------------------------------------------------------------
+THUMBNAIL #114:
+  Title EN: Pendúll dzt (Pendulum dzt)
+  Title IS: N/A
+  Year: 1999
+  Materials: []
+  Dimensions: 
+
+WORK: pendull-student-performance-121999
+  Title EN: Pendulum
+  Title IS: Pendúll
+  Year: 1999
+  Materials: ['video']
+  Dimensions: None
+  Has images: 1 images
+
+RECOMMENDATION:
+  UNLIKELY MATCH - Low similarity, check carefully
+  Years match or overlap
+
+================================================================================
+
+[49/60] Match #120 - Score: 0.57
+--------------------------------------------------------------------------------
+THUMBNAIL #120:
+  Title EN: Spilaborg (House of Cards)
+  Title IS: N/A
+  Year: 2002
+  Materials: ['playing cards, paper']
+  Dimensions: 17 x 11.5 cm
+
+WORK: spilaborg-card-house-nh-for-ferdafuda-2003
+  Title EN: House of cards for Ferðafuða 2003
+  Title IS: Spilaborg for Ferðafuða 2003
+  Year: 2002
+  Materials: ['playing cards', 'paper']
+  Dimensions: 17 cm  x 11.5 cm
+  Has images: 3 images
+
+RECOMMENDATION:
+  UNLIKELY MATCH - Low similarity, check carefully
+  Years match or overlap
+
+================================================================================
+
+[50/60] Match #152 - Score: 0.57
+--------------------------------------------------------------------------------
+THUMBNAIL #152:
+  Title EN: Vatnslitamyndir (Watercolour Paintings)
+  Title IS: N/A
+  Year: 2018
+  Materials: ['paper, watercolour']
+  Dimensions: 55.5 x 37.4 / 29.5 x 21 cm
+
+WORK: watercolours-2016-2018
+  Title EN: Watercolours
+  Title IS: Vatnslitamyndir
+  Year: 2018
+  Materials: ['paper', 'watercolor']
+  Dimensions: 55,5 x 37,4. /29,5 x 21 cm
+  Has images: 6 images
+
+RECOMMENDATION:
+  UNLIKELY MATCH - Low similarity, check carefully
+  Years match or overlap
+
+================================================================================
+
+[51/60] Match #28 - Score: 0.56
+--------------------------------------------------------------------------------
+THUMBNAIL #28:
+  Title EN: Tangó (Tango)
+  Title IS: Tangó
+  Year: 1969
+  Materials: ['clay, plaster, wood, acrylic glass']
+  Dimensions: 60 x 60 x 12 cm
+
+WORK: etan-langbrok-1993
+  Title EN: Etán Langbrók
+  Title IS: Etán Langbrók
+  Year: 1993
+  Materials: ['soap', 'table']
+  Dimensions: None
+  Has images: 5 images
+
+RECOMMENDATION:
+  UNLIKELY MATCH - Low similarity, check carefully
+  WARNING: Year mismatch (1969 vs 1993)
+
+================================================================================
+
+[52/60] Match #105 - Score: 0.56
+--------------------------------------------------------------------------------
+THUMBNAIL #105:
+  Title EN: Kross (Cross)
+  Title IS: N/A
+  Year: 1996
+  Materials: []
+  Dimensions: 
+
+WORK: kross-2013-performance-2013
+  Title EN: Cross
+  Title IS: Kross
+  Year: 2013
+  Materials: ['mixed media']
+  Dimensions: None
+  Has images: 8 images
+
+RECOMMENDATION:
+  UNLIKELY MATCH - Low similarity, check carefully
+  WARNING: Year mismatch (1996 vs 2013)
+
+================================================================================
+
+[53/60] Match #125 - Score: 0.56
+--------------------------------------------------------------------------------
+THUMBNAIL #125:
+  Title EN: YXN (Cows)
+  Title IS: N/A
+  Year: 2002
+  Materials: []
+  Dimensions: 
+
+WORK: yxn_2002
+  Title EN: YXN
+  Title IS: YXN
+  Year: 2002
+  Materials: ['video']
+  Dimensions: None
+  Has images: 2 images
+
+RECOMMENDATION:
+  UNLIKELY MATCH - Low similarity, check carefully
+  Years match or overlap
+
+================================================================================
+
+[54/60] Match #98 - Score: 0.55
+--------------------------------------------------------------------------------
+THUMBNAIL #98:
+  Title EN: Bréf til Djonna (Letter to Johnny) (Jón Gunnar Árnason)
+  Title IS: N/A
+  Year: 1994
+  Materials: []
+  Dimensions: 
+
+WORK: bref_til_djonna_1994
+  Title EN: Letter to Johnny
+  Title IS: Bréf til Djonna
+  Year: 1994
+  Materials: ['audio tape']
+  Dimensions: None
+  Has images: 1 images
+
+RECOMMENDATION:
+  UNLIKELY MATCH - Low similarity, check carefully
+  Years match or overlap
+
+================================================================================
+
+[55/60] Match #90 - Score: 0.54
+--------------------------------------------------------------------------------
+THUMBNAIL #90:
+  Title EN: Þrætubálkur (Verbal Dispute)
+  Title IS: N/A
+  Year: 1990
+  Materials: []
+  Dimensions: 
+
+WORK: thraetubalkur-1990
+  Title EN: Angry dispute
+  Title IS: Þrætubálkur
+  Year: 1990
+  Materials: ['loudspeakers', 'choir score']
+  Dimensions: None
+  Has images: 7 images
+
+RECOMMENDATION:
+  UNLIKELY MATCH - Low similarity, check carefully
+  Years match or overlap
+
+================================================================================
+
+[56/60] Match #74 - Score: 0.52
+--------------------------------------------------------------------------------
+THUMBNAIL #74:
+  Title EN: The Offs: A Play in Two Acts
+  Title IS: The Offs: Leikrit í tveimur þáttum
+  Year: 1983
+  Materials: ['book (paper, plastic)']
+  Dimensions: publ. Reykjavik Art Museum 1994 32 x 24 cm edition of 200
+
+WORK: ludurhljomur-i-skokassa-1975-1975
+  Title EN: Lúðurhljómur í skókassa (The Sound of a Bugle in a Shoe Box)
+  Title IS: Lúðurhljómur í skókassa
+  Year: 1975
+  Materials: ['plaster']
+  Dimensions: 67 x 30 x 24 cm
+  Has images: 7 images
+
+RECOMMENDATION:
+  UNLIKELY MATCH - Low similarity, check carefully
+  WARNING: Year mismatch (1983 vs 1975)
+
+================================================================================
+
+[57/60] Match #116 - Score: 0.52
+--------------------------------------------------------------------------------
+THUMBNAIL #116:
+  Title EN: Að juða sér rangsælis (Writhing Anticlockwise)
+  Title IS: N/A
+  Year: 2000
+  Materials: []
+  Dimensions: 
+
+WORK: ad_juda_ser_rangsaelis_2000
+  Title EN: To turn slowly counterclockwise
+  Title IS: Að juða sér rangsælis
+  Year: 2000
+  Materials: ['video']
+  Dimensions: None
+  Has images: 3 images
+
+RECOMMENDATION:
+  UNLIKELY MATCH - Low similarity, check carefully
+  Years match or overlap
+
+================================================================================
+
+[58/60] Match #106 - Score: 0.5
+--------------------------------------------------------------------------------
+THUMBNAIL #106:
+  Title EN: Small sketches
+  Title IS: N/A
+  Year: 1996
+  Materials: ['ink, pencil, biro on used paper']
+  Dimensions: 15 x 21 cm – 21 x 30cm
+
+WORK: small-sketches-with-veiga-and-palli
+  Title EN: Litlar myndir (Small drawings)
+  Title IS: Litlar myndir
+  Year: 1976
+  Materials: ['drawing, paper, ink or pencil']
+  Dimensions: 8 x 12, 11 x 8.5 cm
+  Has images: 7 images
+
+RECOMMENDATION:
+  UNLIKELY MATCH - Low similarity, check carefully
+  WARNING: Year mismatch (1996 vs 1976)
+
+================================================================================
+
+[59/60] Match #111 - Score: 0.5
+--------------------------------------------------------------------------------
+THUMBNAIL #111:
+  Title EN: Göngur (Round Ups)
+  Title IS: N/A
+  Year: 1998
+  Materials: []
+  Dimensions: 
+
+WORK: spud-bern-mp-rg-ob-1998
+  Title EN: Spud  (Bern)
+  Title IS: Spud  (Bern)
+  Year: 1998
+  Materials: ['mixed media']
+  Dimensions: None
+  Has images: 8 images
+
+RECOMMENDATION:
+  UNLIKELY MATCH - Low similarity, check carefully
+  Years match or overlap
+
+================================================================================
+
+[60/60] Match #137 - Score: 0.5
+--------------------------------------------------------------------------------
+THUMBNAIL #137:
+  Title EN: Jón
+  Title IS: N/A
+  Year: 2008
+  Materials: ['cut in grass with added wood at Mjóaból, Haukadal']
+  Dimensions: ~2000 x 1500 cm
+
+WORK: jon_nypur_2008_2022
+  Title EN: Jón Nýpur
+  Title IS: Jón Nýpur
+  Year: 2008/2022
+  Materials: ['grass']
+  Dimensions: ~ 20 x 15 m
+  Has images: 0 images
+
+RECOMMENDATION:
+  UNLIKELY MATCH - Low similarity, check carefully
+  Years match or overlap
+
+================================================================================

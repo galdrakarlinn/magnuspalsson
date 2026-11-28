@@ -1,0 +1,567 @@
+====================================================================================================
+THUMBNAIL NUMBER OVERVIEW
+====================================================================================================
+
+WORKS WITH THUMBNAIL NUMBER (164):
+----------------------------------------------------------------------------------------------------
+#  1 | 1962 | Camouflage, Tros, Tarnung / Dulargervi, Tros, Tarnung
+      | ID: tarnung-camoflas-tros-1962
+
+#  2 | 1962 | Erðanúborð (Whatatable) / Erðanúborð
+      | ID: erdanubodd_1962
+
+#  3 | 1963 | Untitled / Án titils
+      | ID: an_titils_gerdur_1963_66
+
+#  4 | 1963-66 | Cabbage 3 / Kál 3
+      | ID: kal-3-1965
+
+#  4 | 1963-66 | Cabbage 4 / Kál 4
+      | ID: kal-4-1966
+
+#  5 | 1964 | Tæm (Time) / Tæm
+      | ID: taem-time-clock-now-1964
+
+#  6 | 1965 | The best peices / Bestu stykkin, Frúöld
+      | ID: bestu_stykkin
+
+#  7 | 1965 | Journey, Wallpaper / Ferð Veggfóður  (Reise)
+      | ID: veggfodur-ferd-reise-1965
+
+#  7 | 1966 | Ferð – Preliminary Drawings (Journey – Wallpaper, Original Drawing) / Ferð – veggfóður, frumteikning
+      | ID: ferd-frumgerd-1966
+
+#  8 | 1965 | Ready made / Ready made
+      | ID: ready_made
+
+#  9 | 1965 | Vending I and II  (Twist I and II) / Vending I og II
+      | ID: vending-i-and-ii-1965
+
+# 10 | 1965 | Pappírsást (Paper Love) / Pappírsást
+      | ID: pappirsast-19656-1965
+
+# 11 | 2015 | Sundials / Sólúr Skagarstönd
+      | ID: solur-skagarstrand-aug-2015
+
+# 12 | 1966 | Camouflage paint tray / Dulargervi Málnigarbakki
+      | ID: dulargervi_malnigarbakki_camouflage_1966
+
+# 13 | 1966 | Sunnudagur hausaveiðimannanna (Sunday of the Headhunters) / Sunnudagur hausaveiðimannanna
+      | ID: sunnudagur-hausaveidmannanna-1967
+
+# 14 | 1966 | Portrett af Dorothy (Portrait of Dorothy) / Portrett af Dorothy
+      | ID: portrait-of-dorothy-1966-1966
+
+# 15 | 1967 | Egg / Egg
+      | ID: egg-1967
+
+# 16 | 1967 | Króksfjarðarnes / Króksfjarðarnes
+      | ID: króksfjarðarnes-1967
+
+# 17 | 1967 | Miami Beach / Miami Beach
+      | ID: miami-beach-1967
+
+# 19 | 1967 | Untitled plaster sculpture / Án titils, gifsskúlptúrar
+      | ID: untitled-plaster-sculpture-1967
+
+# 19 | 1967 | Untitled plaster sculpture / Án titils, gifsskúlptúrar
+      | ID: untitled-plaster-sculpture-1967
+
+# 21 | 1968 | Kál 5 (Cabbage 5) / Kál 5
+      | ID: kal-5-negative-made-1966-printed-2018-1966
+
+# 21 | 1963-66 | Cabbage 2 / Kál 2
+      | ID: kal-2-1964
+
+# 22 | 1968 | Buxnaskálm (Trouser leg) / Buxnaskálm
+      | ID: buxnaskalm_tota_sigga_1968
+
+# 23 | 1968 | Skýrsla (Report) / Skýrsla
+      | ID: skyrsla-1968
+
+# 24 | 1968 | Kjóll (Dress) / Kjóll
+      | ID: kjoll_dress_1968
+
+# 25 | 1969 | Vænting (Expectation) / Vænting
+      | ID: vaenting-expectation-1966
+
+# 26 | 1969 | Hattar (Hats) / Hattar
+      | ID: hattar_1969_71
+
+# 27 | 1969 | Clairvoyant, Prophetic dreamer, sensitive / Skyggn, berdreyminn, næmur
+      | ID: skyggnberdreyminnnaemur1969
+
+# 28 | 1969 | Tango 1, 2, 3 and 4 / Tangó 1, 2, 3 og 4
+      | ID: tango-1-2-1969
+
+# 29 | 1969 | Mountains / Fjöll
+      | ID: fjall_ceramic_pieces_1969_71
+
+# 30 | 1970 | Automobile / Automobile
+      | ID: automobile_bok_1970_74
+
+# 30 | 1969 | Automobile, Battery / Bílabók, Rafgeymir
+      | ID: bilabok_rafgeymir_1969
+
+# 30 | 1969 | Automobile, Carburettor / Bílabók, Blöndungur
+      | ID: bilabok_blondungur_1969
+
+# 30 | 1969 | Automobile, Numberplate / Bílabók, Númeraplata
+      | ID: bilabok_numeraplata_1969
+
+# 30 | 1969 | Automobile, Tyre / Bílabók, Dekk
+      | ID: bilabok_dekk_1969
+
+# 30 | 1969 | Automobile, Door / Bílabók, Hurð
+      | ID: bilabok_hurd_1969
+
+# 30 | 1969 | Automobile, Clutch / Bílabók, Kúpling
+      | ID: bilabok_kupling_1969
+
+# 30 | 1969 | Automobile, Rim / Bílabók, Felga
+      | ID: bilabok_felga_1969
+
+# 31 | 1970 | Hundljóð (Dog Poem) / Hundljóð
+      | ID: hundljod_1970
+
+# 32 | 1970 | Dogs / Hundar
+      | ID: hundur_adrir_1971
+
+# 33 | 1971 | Gibsbörn (Plaster Children) / Gibsbörn
+      | ID: gibsborn_children_1971
+
+# 34 | 1972 | Mát á H8 / 8H á tám (Checkmate on H8 / 8H on toes) / Mát á H8 / 8H á tám
+      | ID: mat-a-h8-skak-checkmate-1972-1972
+
+# 35 | 1972 | Landafræði – Sería (Geography – Series) / Landafræði – Sería
+      | ID: landafraedi-series-1975
+
+# 35 | 1975 | Geography The tone of the Jutlandish / Landafræði Sónninn í jóskunni
+      | ID: sonninn-i-joskunni-1975
+
+# 35 | 1975 | Geography The Celtic spirit / Landafræði Hinn keltneski andi
+      | ID: hinn-keltneski-andi-1975
+
+# 35 | 1975 | Geography The sorrow of the Kangaroo / Landafræði Sorg kengúrunnar
+      | ID: sorg-kengurunnar-1975
+
+# 35 | 1975 | Geography The scent of coffee in Brazil / Landafræði Kaffiilmurinn í Braselíu
+      | ID: kaffiilmurinn-i-braseliu-1975
+
+# 35 | 1975 | Geography The faith in Afghanistan / Landafræði Trúin í Afganistan
+      | ID: truin-i-afganistan-1975
+
+# 35 | 1975 | Geography The hope of the Sami / Landafræði Von Lappanna
+      | ID: von-lappanna-1975
+
+# 36 | 1972 | Vasi (Vase) / Vasi
+      | ID: vasi_ceramic
+
+# 37 | 1973 | Dogbook / Dogbook
+      | ID: dog_book_1973
+
+# 38 | 1974 | Draumur hlynsins um fjall (The Maple's Dream of a Mountain) / Draumur hlynsins um fjall
+      | ID: draumur_hlynsins_um_fjall_1974
+
+# 39 | 1975 | Lúðurhljómur í skókassa (The Sound of a Bugle in a Shoe Box) / Lúðurhljómur í skókassa
+      | ID: ludurhljomur-i-skokassa-1975-1975
+
+# 40 | 1975 | Whisper 1 / Hvískur 1
+      | ID: hviskur_whisper_1_1975
+
+# 40 | 1975 | Whisper 2 / Hvískur 2
+      | ID: hviskur_whisper_2_1975
+
+# 40 | 1975 | Whisper 3 / Hvískur 3
+      | ID: hviskur_whisper_3_1975
+
+# 41 | 1975 | Sjálfsmynd (Self Portrait) / Sjálfsmynd
+      | ID: sjalfsmynd_1975
+
+# 42 | 1975 | Dalalæða (Valley Mist) / Dalalæða
+      | ID: dalalada_mist_1975
+
+# 43 | 1975 | Angist fátæka reykingsmannsins (The Poor Smoker's Anguish) / Angist fátæka reykingamannsins
+      | ID: angist_fateka_reykingsmannsins_1975
+
+# 44 | 1975 | Ást í sundlaug (Love in a Pool) / Ást í sundlaug
+      | ID: ast_i_sundlaug_1975
+
+# 45 | 1975 | Sjóndeildarhringur (Horizon) / Sjóndeildarhringur
+      | ID: sjondeildarhringur-horizon-1975
+
+# 46 | 1976 | Rúmbjarni (Cubic Bjarni) / Rúmbjarni
+      | ID: rumbjarni-sudurgata-7-1976-1976
+
+# 48 | 1976 | Stærðfræði 2 (Mathematics 2) / Stærðfræði 2
+      | ID: staerdfraedi-maths-1976
+
+# 49 | 1976 | Flæðarmál (Beach) / Flæðarmál
+      | ID: flaedamal_beach_1976
+
+# 50 | 1976 | Sekúndurnar þar til Sikorsky-þyrlan snertir (The Seconds until the Sikorsky Helicopter Touches Down) / Sekúndurnar þar til Sikorsky-þyrlan snertir
+      | ID: thyrlulending
+
+# 51 | 1996 | Litlar myndir (Small drawings) / Litlar myndir
+      | ID: small-sketches-with-veiga-and-palli
+
+# 51 | 1976 | Small drawings / Litlar myndir
+      | ID: small-drawings-1976
+
+# 52 | 1976 | Mum-wow, good-boop, bum-mud, but-tub / Mum-wow, good-boop, bum-mud, but-tub
+      | ID: mum_wow_good_boop_1976
+
+# 53 | 1976 | Tilfærsla rýmis með tveim persónum (Displacement of Space with Two People) / Tilfærsla rýmis með tveimur persónum
+      | ID: tilfaesla-rymis-1976
+
+# 54 | 1976 | Duld-blub, 6 pund / Duld-blub, 6 pund
+      | ID: duld_blub_bum_mud_1976
+
+# 55 | 1977 | Steinþoka (Monument to the Mist) / Steinþoka
+      | ID: steinthoka-1977
+
+# 56 | 1977 | Darkness / Sunlight / Myrkur / Sólskin
+      | ID: myrkur-darkness-solskin-photos-1977-1977
+
+# 57 | 1977 | Sænskir sálmar (Swedish Hymns) / Sænskir sálmar
+      | ID: saenskir-salmar-hymn-1975
+
+# 58 | 1977 | Minning Njálsbrennu (In Memory of the Burning of Njáll) / Minning Njálsbrennu
+      | ID: minning-njalsbrennu-1977-1977
+
+# 59 | 1977 | Watercolours, early works / Vatnslitamyndir, eldri verk
+      | ID: watercolours-early
+
+# 60 | 1977 | In memory of the Bakki Brothers (Light-Compartment) / Minning Bakkabræðra, Ljóshirsla
+      | ID: minning-bakkabraedra-ljoshirsla-og-1977-1977
+
+# 61 | 1977 | Minning Írafellsmóra (In Memory of the Ghost Móri of Írafell) / Minning Írafellsmóra
+      | ID: minning-irafellsmora-1977-1977
+
+# 63 | 1977 | Eddumyndir (Eddic Pictures) / Eddumyndir
+      | ID: eddumyndir_mosfellsbaer_islandsbanki_1983
+
+# 64 | 1979 | Eddic Games for Everyone Part I and II / Eddic Games for Everyone I og II
+      | ID: eddic-games-for-everyone-part-i-and-ii-1979
+
+# 65 | 1979 | In memory of a rabbit, Barabbit / Minning kanínunnar, Barabbit
+      | ID: minning-kaninunnar-barabbit-1979-1979
+
+# 66 | 1980 | Bók um bók og fleira (A Book about a Book and Other Things) / Bók um bók og fleira
+      | ID: bok_um_bok_og_fleira_1980
+
+# 67 | 1980 | Völundarhús (Labyrinth) / Völundarhús
+      | ID: volundarhus-labyrinth-1980
+
+# 68 | 1980 | Bunting, mouse, kangaroo / Sólskrikja, mús, kengúra
+      | ID: solskrikja-mus-kengura-bird-mouse-kangaroo-1980-1994
+
+# 69 | 1981 | Barcarolle í Fís-dúr (Barcarolle in F sharp major) / Barcarolle í Fís-dúr
+      | ID: bacarolle_i_fis_dur_1981
+
+# 70 | 1982 | Jónsmessunótt (Midsummer Night) / Jónsmessunótt
+      | ID: jonsmessunott_bank_piece_1982
+
+# 71 | 1982 | Cock, raven, dog, pig. / Hani, krummi, hundur, svin
+      | ID: galleri_gangur_1982
+
+# 72 | 1982 | Í minningu vinar sem át hús á Akureyri og lék blús á sköflung sinn (In the Memory of a Friend who Ate a House in Akureyri and Played Blues on his Tibia) / Í minningu vinar sem át hús á Akureyri og lék blús á sköflung sinn
+      | ID: minning-magnusar-jonssonar-1982-1982
+
+# 73 | 1982 | The Anti-Society League Concert / The Anti-Society League Concert
+      | ID: anti_society_league_concert_1982
+
+# 75 | 1984 | Augustus! My God I Have It / Augustus! My God I Have It
+      | ID: augustus_my_god
+
+# 76 | 1984 | Wendy Walking / Wendy walking
+      | ID: wendy-walking-1984
+
+# 77 | 1984 | Teaching, the craziest branch of art / Kennsla - geggjaðasta listgreinin
+      | ID: kennsla-geggjadasta-listgreinin-teaching-the-craziest-branch-of-art-1984-1984
+
+# 78 | before 1985 | Thick day about night / Thick night about day / Þykkan dag um nótt / Þykka nótt um dag
+      | ID: thykkan_dag_thykka_nott
+
+# 79 | 1985 | Little, Treetle, Karlsson and the Birds / Lítill, Trítill, Karlsson og fuglarnir
+      | ID: litill-tritill-karlsson-og-fuglarnir-1985
+
+# 80 | 1985 | De kommer med kista og henter meg / De kommer med kista og henter meg
+      | ID: de_kommer_med_kista_1985
+
+# 81 | 1985 | The Moraga Legend / 
+      | ID: the-moraga-legend
+
+# 82 | 1986 | Mob Shop Dummy / 
+      | ID: mob_shop_dummy_1986
+
+# 83 | 1986 | Madame President / Madame President
+      | ID: madame-president-1986
+
+# 84 | 1986 | Eyetalk preceding Eyetalk / Augntal fyrir Augntal
+      | ID: eyetalk_augntal_1986_1998
+
+# 85 | 1987 | Contours of a Baby / Contours of a Baby
+      | ID: contours_of_a_baby_1987
+
+# 86 | 1989 | To Be Pulled Up Over the Stomach or the Chest / Að vera þrýst upp yfir magann eða bringuna
+      | ID: at-blive-trukket-1989
+
+# 87 | 1990 | Eyetalk / Augntal
+      | ID: eyetalk-1990
+
+# 88 | 1990 | Legitimate Concrete Fart / 
+      | ID: legitimate-concrete-fart-viggo-a-1990-1990
+
+# 89 | 1990 | Letter to Kristján / Bréf til Kristjáns
+      | ID: bref_til_kristjans_wingdings_1990
+
+# 90 | 1990 | Angry dispute / Þrætubálkur
+      | ID: thraetubalkur-1990
+
+# 91 | 1991 | Burst Eardrum, left side 1991 & 2012 / Sprengd hljóðhimna, vinstri megin 1991 & 2012
+      | ID: sprengd-hljodhimna-burst-eardrum-1991-2012
+
+# 92 | 1992 | Hrafnkell's Saga / Freyskatla
+      | ID: freyskatla_1992
+
+# 94 | 1983 | No one swallows the sun / Enginn gleypir sólina
+      | ID: engin_glypir_solina_1983
+
+# 95 | 1993 | The stew and the Brazilian aunt / Kjötkássan og Brasilíufrænkan
+      | ID: kjotkassan-og-brasiliufraenkan-19934-1993
+
+# 96 | 1994 | Hardly..... / Varla...
+      | ID: varla-hardly-1994
+
+# 97 | 1994 | Bjössi on the milk truck / Bjössi á mjólkurbílnum
+      | ID: bjossi_a_mjolkurbilnum_1994
+
+# 99 | 1985 | Egill´s silver / Silfur Egils
+      | ID: silfur-egils-1985
+
+# 99 | 1994 | Stjáni meik 1994 / Stjáni meik 1994
+      | ID: stjani-meik-1994
+
+#100 | 1995 | Gapassipi (Tjöpörnipinnipi) / Gapassipi (Tjöpörnipinnipi)
+      | ID: gapassipi_1995
+
+#101 | 1995 | 100 Years War / 100 ára stríðið
+      | ID: 100_years_war_mokka_1995
+
+#102 | 1995 | Cladding / Þiljur
+      | ID: thiljur-laeknagarður-1995
+
+#103 | 1995 | The Wyrm or what? / Ormurinn hva?
+      | ID: the-wyrm-or-what-1995
+
+#104 | 1996 | Manifesto / Manifestó
+      | ID: manifesto-bergen-offside-exhibition-1996-1996
+
+#105 | 2013 | Cross / Kross
+      | ID: kross-2013-performance-2013
+
+#107 | 1997 | Folktale / Ævintýr
+      | ID: aevintyr_folktale_1997
+
+#108 | 1998 | Eyetalk II / Augntal II
+      | ID: eyetalk-ii-1998
+
+#109 | 1998 | Waving a lumpfish / Hrognkelsaveifa
+      | ID: hrognkelsaveifa_strandlegjan_1998
+
+#110 | 1998 | Spud / Spud
+      | ID: spud-bern-mp-rg-ob-1998
+
+#111 | 1998 | Göngur (Round Ups) / Göngur
+      | ID: göngur-1998
+
+#112 | 1998 | Small Object / Smáhlutir
+      | ID: small-object-1998
+
+#113 | 1999 | Silver chairs / Silfur stólar
+      | ID: silver-chairs-in-tins-in-ms-office
+
+#114 | 1999 | Pendulum / Pendúll
+      | ID: pendull-student-performance-121999
+
+#115 | 1999 | Clutch Disc / Kúplingsdiskur
+      | ID: kuplingsdiskur-clutch-disc-1999-1999
+
+#116 | 2000 | To turn slowly counterclockwise / Að juða sér rangsælis
+      | ID: ad_juda_ser_rangsaelis_2000
+
+#117 | 2000 | Triple Magic Fit for Giants / Þrígaldur Þursavænn
+      | ID: thrigaldur-thursavaenn-2000
+
+#119 | 2000 | Clothes / Föt
+      | ID: clothes_2000
+
+#120 | 2002 | House of cards for Ferðafuða 2003 / Spilaborg for Ferðafuða 2003
+      | ID: spilaborg-card-house-nh-for-ferdafuda-2003
+
+#121 | 2002 | Horny and Farm / Grað og Bú
+      | ID: grad_og_bu_2002
+
+#122 | 2007 | Steinar launch 2007-8 / Steinar launch 2007-8
+      | ID: steinar-launch-20078
+
+#122 | 2002 | Hurry thoughtlessly / Struns
+      | ID: struns-2002
+
+#123 | 2002 | Tribute to the automobile / Bílatal - Óðurinn til bílsins
+      | ID: bilatal_odurin_til_bilsins_2002
+
+#124 | 2002 | Seeds of Aspidistra / 
+      | ID: seeds-of-aspidistra-2002
+
+#125 | 2002 | YXN / YXN
+      | ID: yxn_2002
+
+#126 | 2003 | Bridge of Optimism / Bjartsynisbrú
+      | ID: bjartsynisbru_2003
+
+#127 | 2003 | Conversations about Death / Viðtöl um dauðann
+      | ID: vidtol_um_daudann_2011
+
+#128 | 1994 | Letter to Johnny / Bréf til Djonna
+      | ID: bref_til_djonna_1994
+
+#128 | 2003 | Letter to Ragnar / Bréf til Ragnars
+      | ID: bref_til_ragnars_2003
+
+#129 | 2005 | The Skinned Rabbit and Other Dreams / 
+      | ID: dreams_skinned_rabbit_berlin_2005
+
+#130 | 2005 | Surf / Brim
+      | ID: brim_keflavik_2005
+
+#131 | 2005 | Mutations / Stökkbreytingar
+      | ID: mutations-stokkbreytingar-dada-tate-hackney-empire-2005
+
+#132 | 2006 | Waterfall / Foss
+      | ID: foss_waterfall_2006
+
+#133 | 2006 | Birth / Fæðing
+      | ID: faeding_birth_2006
+
+#135 | 2006 | Jazz night at Pete and Steve´s / Jazz night at Pete and Steve´s
+      | ID: jazz-night-at-pete-and-steves-2006
+
+#136 | 2007 | In memory of Þórarinn Nefjólfsson / Minning Þórarinns Nefjólfssonar
+      | ID: minning-thorarinn-nefjolfsson-i8-reyk-2007-2007
+
+#138 | 2008 | Rainbow Clippings / 
+      | ID: rainbow-clippings-startart-aug-reyk-berlin-sept-08
+
+#139 | 2009 | The dung beards / Taðskegglingar
+      | ID: tadskegglingar-2009
+
+#139 | 2011 | The dung beards, framed poster / Taðskegglingar, innrammað verk
+      | ID: tadskegglingar_innrammad_2011
+
+#140 | 2009 | G-poem / G-Ljóð
+      | ID: g_ljod_2009
+
+#142 | 2011 | Jói minn / Jói minn
+      | ID: jói-minn-2011
+
+#143 | 2012 | Walking on Water / Gengið á vatni
+      | ID: walking-on-water-2012
+
+#144 | 1984 | Jörgen the mason / Jörgen múrari
+      | ID: jorgen_bruun_hansen_1984
+
+#145 | 2013 | Sigh / Stuna
+      | ID: stuna-2013
+
+#146 | 2013 | Solitude / Einsemd
+      | ID: einsemd-2013
+
+#147 | 1965 | Sólúr (Sundials) / Sólúr
+      | ID: solur-sundials-originals-1965ish-to-77
+
+#148 | 2015 | The endangered cow / Kúakyn í hættu
+      | ID: kuakyn-i-haettu-2015-2015
+
+#149 | 2015 | Awaking / Vakning
+      | ID: vakning-2015
+
+#150 | 2016 | Sorrow / Sorg
+      | ID: sorg-2016
+
+#151 | 2016 | Typewriter / Ritvél
+      | ID: typewriter-ritvel-2016
+
+#152 | 2018 | Watercolours / Vatnslitamyndir
+      | ID: watercolours-2016-2018
+
+
+====================================================================================================
+WORKS WITHOUT THUMBNAIL NUMBER (22):
+----------------------------------------------------------------------------------------------------
+1976 | Ulla or Uðða / Ulla eða Uðða
+     | ID: ulla-udda-sudurgata-7-1976
+
+1975 | Model of Vallanes / Líkan af Vallanesi
+     | ID: vallanes-model-1960s
+
+1993 | Atlantis / Atlantis
+     | ID: atlantis-1993
+
+1993 | Genghis Khan / Djengis Khan
+     | ID: djengis-khan-1993
+
+1993 | Etán Langbrók / Etán Langbrók
+     | ID: etan-langbrok-1993
+
+1994 | The Offs / The Offs
+     | ID: the-offs-1994
+
+None | Don't say no, say maybe / Segðu ekki nei, segðu kannski
+     | ID: segdu_ekki_nei_segdu_kannski
+
+1982 | Pegasus / Pegasus
+     | ID: pegasus-student-work-enschede-aki-19823-1982
+
+ca 1957 | Model of the Teacher´s school, Reykjavík / Módel af Kennaraskóla Íslands
+     | ID: kennaraskoli-islands-model-with-dr
+
+1983 | Mumbling Eye / Mumbling Eye
+     | ID: mumbling-eye-student-book-19834-1983
+
+2010 | Shaping of Land / Mótun Lands  / Sköpun Lands
+     | ID: motun-lands-askja-2010-2010
+
+1963-66 | Cabbage / Kál
+     | ID: kal_series_1963_66
+
+2000 | Night in London – As If a Continuation of Clutch Disc / Nótt í London – svo sem eins og í framhaldi af Kúplingsdiski
+     | ID: nott-i-london-2000
+
+1962 | Kúlan / Kúlan
+     | ID: kulan_1962
+
+1985 | The psalm of David / Daviðssálmur
+     | ID: davidssalmur_choir_piece
+
+1983 | ECHO student work / ECHO nemandi (Bergmál)
+     | ID: echo_holland_student_work_1983
+
+2008/2022 | Jón Mjóaból / Jón Mjóaból
+     | ID: jon_summer_2008_2022
+
+2008 | Jón Nýpur / Jón Nýpur
+     | ID: jon_nypur_2008_2022
+
+1998-1999 | Small pieces (Frances Gyða) / Small pieces (Frances Gyða)
+     | ID: small-pieces-19989-frances-gyda
+
+1985 | Sounds of Norway / Sounds of Norway
+     | ID: sounds-of-norway-student-work-1985
+
+1975 | Spenna / Suspense / Spenna / Suspense
+     | ID: spenna-suspense-1975
+
+2006 | I / Ég
+     | ID: i-2006

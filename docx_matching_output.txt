@@ -1,0 +1,843 @@
+Match Thumbnails from DOCX Files
+================================================================================
+
+Parsing Icelandic DOCX...
+  Found 207 Icelandic thumbnail entries
+
+Parsing English DOCX...
+  Found 224 English thumbnail entries
+
+Loading works.json...
+  Found 186 works
+
+================================================================================
+MATCHING WORKS TO THUMBNAILS
+================================================================================
+
+#13 -> sunnudagur-hausaveidmannanna-1967
+  Work: Sunnudagur hausaveiðimannanna (Sunday of the Headhunters) / Sunnudagur hausaveiðimannanna
+  Thumb: Sunnudagur hausaveiðimannanna (Sunday of the Headhunters) 1966 (EN)
+  Score: 0.96 (HIGH)
+
+#102 -> thiljur-laeknagarður-1995
+  Work: Cladding / Þiljur
+  Thumb: Þiljur 1995 (IS)
+  Score: 0.71 (MEDIUM)
+
+#86 -> at-blive-trukket-1989
+  Work: To Be Pulled Up Over the Stomach or the Chest / Að vera þrýst upp yfir magann eða bringuna
+  Thumb: At blive trukket op over maven eller brystet (To be Pulled up over the Stomach or the Chest) 1989 (EN)
+  Score: 0.63 (MEDIUM)
+
+#90 -> thraetubalkur-1990
+  Work: Angry dispute / Þrætubálkur
+  Thumb: Þrætubálkur 1990 (IS)
+  Score: 0.81 (HIGH)
+
+#117 -> thrigaldur-thursavaenn-2000
+  Work: Triple Magic Fit for Giants / Þrígaldur Þursavænn
+  Thumb: Þrígaldur þursavænn 2000 (IS)
+  Score: 0.88 (HIGH)
+
+#146 -> einsemd-2013
+  Work: Solitude / Einsemd
+  Thumb: Einsemd 2013 (IS)
+  Score: 0.74 (MEDIUM)
+
+#143 -> walking-on-water-2012
+  Work: Walking on Water / Gengið á vatni
+  Thumb: Gengið á vatni 2012 (IS)
+  Score: 0.85 (HIGH)
+
+#152 -> watercolours-2016-2018
+  Work: Watercolours / Vatnslitamyndir
+  Thumb: Vatnslitamyndir 2018 (IS)
+  Score: 0.86 (HIGH)
+
+#59 -> watercolours-early
+  Work: Watercolours, early works / Vatnslitamyndir, eldri verk
+  Thumb: Vatnslitamyndir, eldri verk 1977 (IS)
+  Score: 0.92 (HIGH)
+
+#76 -> wendy-walking-1984
+  Work: Wendy Walking / Wendy walking
+  Thumb: Wendy walking 1984 (IS)
+  Score: 0.84 (HIGH)
+
+X NO MATCH: ulla-udda-sudurgata-7-1976
+  Title: Ulla or Uðða / Ulla eða Uðða
+  Best: #42 Dalalæða 1975 (score: 0.38)
+
+#25 -> vaenting-expectation-1966
+  Work: Vænting (Expectation) / Vænting
+  Thumb: Vænting (Expectation) 1969 (EN)
+  Score: 0.89 (HIGH)
+
+#149 -> vakning-2015
+  Work: Awaking / Vakning
+  Thumb: Vakning 2015 (IS)
+  Score: 0.74 (MEDIUM)
+
+X NO MATCH: vallanes-model-1960s
+  Title: Model of Vallanes / Líkan af Vallanesi
+  Best: #42 Dalalæða (Valley Mist) 1975 (score: 0.41)
+
+#96 -> varla-hardly-1994
+  Work: Hardly..... / Varla...
+  Thumb: Varla….. 1994 (IS)
+  Score: 0.67 (MEDIUM)
+
+X NO MATCH: atlantis-1993
+  Title: Atlantis / Atlantis
+  Best: #152 Vatnslitamyndir 2018 (score: 0.43)
+
+X NO MATCH: djengis-khan-1993
+  Title: Genghis Khan / Djengis Khan
+  Best: #143 Gengið á vatni 2012 (score: 0.45)
+
+X NO MATCH: etan-langbrok-1993
+  Title: Etán Langbrók / Etán Langbrók
+  Best: #28 Tangó 1969 (score: 0.43)
+
+#7 -> veggfodur-ferd-reise-1965
+  Work: Journey, Wallpaper / Ferð Veggfóður  (Reise)
+  Thumb: Ferð, Veggfóður 1965 (IS)
+  Score: 0.70 (MEDIUM)
+
+#7 -> ferd-frumgerd-1966
+  Work: Ferð – Preliminary Drawings (Journey – Wallpaper, Original Drawing) / Ferð – veggfóður, frumteikning
+  Thumb: Ferð, Veggfóður 1965 (IS)
+  Score: 0.60 (MEDIUM)
+
+#67 -> volundarhus-labyrinth-1980
+  Work: Völundarhús (Labyrinth) / Völundarhús
+  Thumb: Völundarhús (Labyrinth) 1980 (EN)
+  Score: 0.90 (HIGH)
+
+#5 -> taem-time-clock-now-1964
+  Work: Tæm (Time) / Tæm
+  Thumb: Tæm (Time) 1964 (EN)
+  Score: 0.80 (HIGH)
+
+#28 -> tango-1-2-1969
+  Work: Tango 1, 2, 3 and 4 / Tangó 1, 2, 3 og 4
+  Thumb: Tangó 1969 (IS)
+  Score: 0.50 (LOW)
+
+#1 -> tarnung-camoflas-tros-1962
+  Work: Camouflage, Tros, Tarnung / Dulargervi, Tros, Tarnung
+  Thumb: Dulargerfi, Tros 1962 (IS)
+  Score: 0.70 (MEDIUM)
+
+X NO MATCH: the-offs-1994
+  Title: The Offs / The Offs
+  Best: #74 The Offs: A Play in Two Acts 1983 (score: 0.39)
+
+#53 -> tilfaesla-rymis-1976
+  Work: Tilfærsla rýmis með tveim persónum (Displacement of Space with Two People) / Tilfærsla rýmis með tveimur persónum
+  Thumb: Tilfærsla rýmis með tveim persónum (Displacement of Space with Two People) 1976 (EN)
+  Score: 0.97 (HIGH)
+
+#151 -> typewriter-ritvel-2016
+  Work: Typewriter / Ritvél
+  Thumb: Ritvél 2016 (IS)
+  Score: 0.71 (MEDIUM)
+
+#139 -> tadskegglingar-2009
+  Work: The dung beards / Taðskegglingar
+  Thumb: Taðskegglingar 2009 (IS)
+  Score: 0.85 (HIGH)
+
+#139 -> tadskegglingar_innrammad_2011
+  Work: The dung beards, framed poster / Taðskegglingar, innrammað verk
+  Thumb: Taðskegglingar 2009 (IS)
+  Score: 0.61 (MEDIUM)
+
+#131 -> mutations-stokkbreytingar-dada-tate-hackney-empire-2005
+  Work: Mutations / Stökkbreytingar
+  Thumb: Stökkbreytingar 2005 (IS)
+  Score: 0.86 (HIGH)
+
+#46 -> rumbjarni-sudurgata-7-1976-1976
+  Work: Rúmbjarni (Cubic Bjarni) / Rúmbjarni
+  Thumb: Rúmbjarni (Cubic Bjarni) 1976 (EN)
+  Score: 0.91 (HIGH)
+
+#114 -> pendull-student-performance-121999
+  Work: Pendulum / Pendúll
+  Thumb: Pendúll dzt 1999 (IS)
+  Score: 0.61 (MEDIUM)
+
+#10 -> pappirsast-19656-1965
+  Work: Pappírsást (Paper Love) / Pappírsást
+  Thumb: Pappírsást (Paper Love) 1965-1966 (EN)
+  Score: 0.82 (HIGH)
+
+#14 -> portrait-of-dorothy-1966-1966
+  Work: Portrett af Dorothy (Portrait of Dorothy) / Portrett af Dorothy
+  Thumb: Portrett af Dorothy (Portrait of Dorothy) 1966 (EN)
+  Score: 0.94 (HIGH)
+
+#138 -> rainbow-clippings-startart-aug-reyk-berlin-sept-08
+  Work: Rainbow Clippings / 
+  Thumb: Rainbow Clippings 2008 (EN)
+  Score: 0.87 (HIGH)
+
+#8 -> ready_made
+  Work: Ready made / Ready made
+  Thumb: Ready made 1965 (IS)
+  Score: 0.80 (HIGH)
+
+X NO MATCH: segdu_ekki_nei_segdu_kannski
+  Title: Don't say no, say maybe / Segðu ekki nei, segðu kannski
+  Best: #6 Bestu stykkin, Frúöld 1965 (score: 0.36)
+
+#36 -> vasi_ceramic
+  Work: Vasi (Vase) / Vasi
+  Thumb: Vasi (Vase) 1972. (EN)
+  Score: 0.79 (MEDIUM)
+
+X NO MATCH: pegasus-student-work-enschede-aki-19823-1982
+  Title: Pegasus / Pegasus
+  Best: #100 Gapassipi 1995 (score: 0.38)
+
+X NO MATCH: kennaraskoli-islands-model-with-dr
+  Title: Model of the Teacher´s school, Reykjavík / Módel af Kennaraskóla Íslands
+  Best: #30 eintaka sería, sum handmáluð (score: 0.35)
+
+#21 -> kal-5-negative-made-1966-printed-2018-1966
+  Work: Kál 5 (Cabbage 5) / Kál 5
+  Thumb: Kál 5 (Cabbage 5) 1968/2018 (EN)
+  Score: 0.77 (MEDIUM)
+
+#3 -> an_titils_gerdur_1963_66
+  Work: Untitled / Án titils
+  Thumb: Án titils 1963-65 (IS)
+  Score: 0.69 (MEDIUM)
+
+#56 -> myrkur-darkness-solskin-photos-1977-1977
+  Work: Darkness / Sunlight / Myrkur / Sólskin
+  Thumb: Myrkur 1977 / Sólskin 1977 (IS)
+  Score: 0.76 (MEDIUM)
+
+X NO MATCH: mumbling-eye-student-book-19834-1983
+  Title: Mumbling Eye / Mumbling Eye
+  Best: #138 Rainbow Clippings 2008 (score: 0.35)
+
+X NO MATCH: motun-lands-askja-2010-2010
+  Title: Shaping of Land / Mótun Lands  / Sköpun Lands
+  Best: #141 Sköpun (Mótun) lands 2010 (score: 0.46)
+
+#58 -> minning-njalsbrennu-1977-1977
+  Work: Minning Njálsbrennu (In Memory of the Burning of Njáll) / Minning Njálsbrennu
+  Thumb: Minning Njálsbrennu (In Memory of the Burning of Njáll) 1977 (EN)
+  Score: 0.96 (HIGH)
+
+#136 -> minning-thorarinn-nefjolfsson-i8-reyk-2007-2007
+  Work: In memory of Þórarinn Nefjólfsson / Minning Þórarinns Nefjólfssonar
+  Thumb: Minning Þórarins Nefjólfssonar 2007 (IS)
+  Score: 0.91 (HIGH)
+
+X NO MATCH: kal_series_1963_66
+  Title: Cabbage / Kál
+  Best: #21 Kál 5 (Cabbage 5) 1968/2018 (score: 0.41)
+
+#21 -> kal-2-1964
+  Work: Cabbage 2 / Kál 2
+  Thumb: Kál 5 1968/2018 (IS)
+  Score: 0.50 (LOW)
+
+#4 -> kal-3-1965
+  Work: Cabbage 3 / Kál 3
+  Thumb: Kál 1-4 1963–66 (IS)
+  Score: 0.50 (LOW)
+
+#4 -> kal-4-1966
+  Work: Cabbage 4 / Kál 4
+  Thumb: Kál 1-4 1963–66 (IS)
+  Score: 0.50 (LOW)
+
+#105 -> kross-2013-performance-2013
+  Work: Cross / Kross
+  Thumb: Kross 1996 (IS)
+  Score: 0.67 (MEDIUM)
+
+#35 -> landafraedi-series-1975
+  Work: Landafræði – Sería (Geography – Series) / Landafræði – Sería
+  Thumb: Landafræði – Sería (Geography – Series) 1972 (EN)
+  Score: 0.94 (HIGH)
+
+#35 -> sonninn-i-joskunni-1975
+  Work: Geography The tone of the Jutlandish / Landafræði Sónninn í jóskunni
+  Thumb: Landafræði – Sería 1972 (IS)
+  Score: 0.50 (LOW)
+
+#35 -> hinn-keltneski-andi-1975
+  Work: Geography The Celtic spirit / Landafræði Hinn keltneski andi
+  Thumb: Landafræði – Sería 1972 (IS)
+  Score: 0.53 (LOW)
+
+#35 -> sorg-kengurunnar-1975
+  Work: Geography The sorrow of the Kangaroo / Landafræði Sorg kengúrunnar
+  Thumb: Landafræði – Sería 1972 (IS)
+  Score: 0.56 (LOW)
+
+#35 -> kaffiilmurinn-i-braseliu-1975
+  Work: Geography The scent of coffee in Brazil / Landafræði Kaffiilmurinn í Braselíu
+  Thumb: Landafræði – Sería 1972 (IS)
+  Score: 0.52 (LOW)
+
+#35 -> truin-i-afganistan-1975
+  Work: Geography The faith in Afghanistan / Landafræði Trúin í Afganistan
+  Thumb: Landafræði – Sería 1972 (IS)
+  Score: 0.50 (LOW)
+
+#35 -> von-lappanna-1975
+  Work: Geography The hope of the Sami / Landafræði Von Lappanna
+  Thumb: Landafræði – Sería 1972 (IS)
+  Score: 0.57 (LOW)
+
+#104 -> manifesto-bergen-offside-exhibition-1996-1996
+  Work: Manifesto / Manifestó
+  Thumb: Manifestó 1996 (IS)
+  Score: 0.78 (MEDIUM)
+
+#65 -> minning-kaninunnar-barabbit-1979-1979
+  Work: In memory of a rabbit, Barabbit / Minning kanínunnar, Barabbit
+  Thumb: Minning kanínunnar, Barabbit 1979 (IS)
+  Score: 0.92 (HIGH)
+
+#77 -> kennsla-geggjadasta-listgreinin-teaching-the-craziest-branch-of-art-1984-1984
+  Work: Teaching, the craziest branch of art / Kennsla - geggjaðasta listgreinin
+  Thumb: Kennsla – geggjaðasta listgreinin 1984 (IS)
+  Score: 0.90 (HIGH)
+
+#95 -> kjotkassan-og-brasiliufraenkan-19934-1993
+  Work: The stew and the Brazilian aunt / Kjötkássan og Brasilíufrænkan
+  Thumb: Kjötkássan og Brasilíufrænkan 1994 (IS)
+  Score: 0.92 (HIGH)
+
+#148 -> kuakyn-i-haettu-2015-2015
+  Work: The endangered cow / Kúakyn í hættu
+  Thumb: Kúakyn í hættu 2015 (IS)
+  Score: 0.85 (HIGH)
+
+#115 -> kuplingsdiskur-clutch-disc-1999-1999
+  Work: Clutch Disc / Kúplingsdiskur
+  Thumb: Kúplingsdiskur 1999 (IS)
+  Score: 0.85 (HIGH)
+
+X NO MATCH: nott-i-london-2000
+  Title: Night in London – As If a Continuation of Clutch Disc / Nótt í London – svo sem eins og í framhaldi af Kúplingsdiski
+  Best: #141 Sköpun (Mótun) lands (Creation of Land) 2010 (score: 0.39)
+
+#88 -> legitimate-concrete-fart-viggo-a-1990-1990
+  Work: Legitimate Concrete Fart / 
+  Thumb: Legitimate Concrete Fart 1990 (EN)
+  Score: 0.91 (HIGH)
+
+#39 -> ludurhljomur-i-skokassa-1975-1975
+  Work: Lúðurhljómur í skókassa (The Sound of a Bugle in a Shoe Box) / Lúðurhljómur í skókassa
+  Thumb: Lúðurhljómur í skókassa (The Sound of a Bugle in a Shoe Box) 1975 (EN)
+  Score: 0.96 (HIGH)
+
+#82 -> mob_shop_dummy_1986
+  Work: Mob Shop Dummy / 
+  Thumb: Mob Shop Dummy 1986 (EN)
+  Score: 0.85 (HIGH)
+
+#60 -> minning-bakkabraedra-ljoshirsla-og-1977-1977
+  Work: In memory of the Bakki Brothers (Light-Compartment) / Minning Bakkabræðra, Ljóshirsla
+  Thumb: Minning Bakkabræðra, Ljóshirsla 1977 (IS)
+  Score: 0.93 (HIGH)
+
+#61 -> minning-irafellsmora-1977-1977
+  Work: Minning Írafellsmóra (In Memory of the Ghost Móri of Írafell) / Minning Írafellsmóra
+  Thumb: Minning Írafellsmóra (In Memory of the Ghost Móri of Írafell) 1977 (EN)
+  Score: 0.96 (HIGH)
+
+#72 -> minning-magnusar-jonssonar-1982-1982
+  Work: Í minningu vinar sem át hús á Akureyri og lék blús á sköflung sinn (In the Memory of a Friend who Ate a House in Akureyri and Played Blues on his Tibia) / Í minningu vinar sem át hús á Akureyri og lék blús á sköflung sinn
+  Thumb: Í minningu vinar sem át hús á Akureyri og lék blús á sköflung sinn (In the Memory of a Friend who Ate a House in Akureyri and Played Blues on his Tibia) 1982 (EN)
+  Score: 0.98 (HIGH)
+
+#34 -> mat-a-h8-skak-checkmate-1972-1972
+  Work: Mát á H8 / 8H á tám (Checkmate on H8 / 8H on toes) / Mát á H8 / 8H á tám
+  Thumb: Mát á H8 / 8H á tám (Checkmate on H8 / 8H on toes) 1972 (EN)
+  Score: 0.95 (HIGH)
+
+X NO MATCH: kulan_1962
+  Title: Kúlan / Kúlan
+  Best: #23 Skýrsla 1968 (score: 0.35)
+
+#6 -> bestu_stykkin
+  Work: The best peices / Bestu stykkin, Frúöld
+  Thumb: Bestu stykkin, Frúöld 1965 (IS)
+  Score: 0.89 (HIGH)
+
+#75 -> augustus_my_god
+  Work: Augustus! My God I Have It / Augustus! My God I Have It
+  Thumb: Augustus! My God I Have It 1984 (IS)
+  Score: 0.91 (HIGH)
+
+#50 -> thyrlulending
+  Work: Sekúndurnar þar til Sikorsky-þyrlan snertir (The Seconds until the Sikorsky Helicopter Touches Down) / Sekúndurnar þar til Sikorsky-þyrlan snertir
+  Thumb: Sekúndurnar þar til Sikorsky-þyrlan snertir (The Seconds until the Sikorsky Helicopter Touches Down) 1976 (EN)
+  Score: 0.98 (HIGH)
+
+#127 -> vidtol_um_daudann_2011
+  Work: Conversations about Death / Viðtöl um dauðann
+  Thumb: Viðtöl um dauðann 2003 (IS)
+  Score: 0.87 (HIGH)
+
+#38 -> draumur_hlynsins_um_fjall_1974
+  Work: Draumur hlynsins um fjall (The Maple's Dream of a Mountain) / Draumur hlynsins um fjall
+  Thumb: Draumur hlynsins um fjall (The Maple's Dream of a Mountain) 1974 (EN)
+  Score: 0.96 (HIGH)
+
+#125 -> yxn_2002
+  Work: YXN / YXN
+  Thumb: YXN 2002 (IS)
+  Score: 0.55 (LOW)
+
+#101 -> 100_years_war_mokka_1995
+  Work: 100 Years War / 100 ára stríðið
+  Thumb: Hundraðárastríðið 1995 (IS)
+  Score: 0.54 (LOW)
+
+#107 -> aevintyr_folktale_1997
+  Work: Folktale / Ævintýr
+  Thumb: Ævintýr 1997 (IS)
+  Score: 0.74 (MEDIUM)
+
+#43 -> angist_fateka_reykingsmannsins_1975
+  Work: Angist fátæka reykingsmannsins (The Poor Smoker's Anguish) / Angist fátæka reykingamannsins
+  Thumb: Angist fátæka reykingsmannsins (The Poor Smoker's Anguish) 1975 (EN)
+  Score: 0.96 (HIGH)
+
+#73 -> anti_society_league_concert_1982
+  Work: The Anti-Society League Concert / The Anti-Society League Concert
+  Thumb: The Anti-Society League Concert 1982 (IS)
+  Score: 0.93 (HIGH)
+
+#44 -> ast_i_sundlaug_1975
+  Work: Ást í sundlaug (Love in a Pool) / Ást í sundlaug
+  Thumb: Ást í sundlaug (Love in a Pool) 1975 (EN)
+  Score: 0.93 (HIGH)
+
+#69 -> bacarolle_i_fis_dur_1981
+  Work: Barcarolle í Fís-dúr (Barcarolle in F sharp major) / Barcarolle í Fís-dúr
+  Thumb: Barcarolle í Fís-dúr (Barcarolle in F sharp major) 1981 (EN)
+  Score: 0.95 (HIGH)
+
+#123 -> bilatal_odurin_til_bilsins_2002
+  Work: Tribute to the automobile / Bílatal - Óðurinn til bílsins
+  Thumb: Bílatal – Óðurinn til bílsins 2002 (IS)
+  Score: 0.89 (HIGH)
+
+#97 -> bjossi_a_mjolkurbilnum_1994
+  Work: Bjössi on the milk truck / Bjössi á mjólkurbílnum
+  Thumb: Bjössi á mjólkurbílnum 1994 (IS)
+  Score: 0.90 (HIGH)
+
+#66 -> bok_um_bok_og_fleira_1980
+  Work: Bók um bók og fleira (A Book about a Book and Other Things) / Bók um bók og fleira
+  Thumb: Bók um bók og fleira (A Book about a Book and Other Things) 1980 (EN)
+  Score: 0.96 (HIGH)
+
+#128 -> bref_til_djonna_1994
+  Work: Letter to Johnny / Bréf til Djonna
+  Thumb: Bréf til Ragnars 2003 (IS)
+  Score: 0.61 (MEDIUM)
+
+#89 -> bref_til_kristjans_wingdings_1990
+  Work: Letter to Kristján / Bréf til Kristjáns
+  Thumb: Bréf til Kristjáns 1990 (IS)
+  Score: 0.88 (HIGH)
+
+#128 -> bref_til_ragnars_2003
+  Work: Letter to Ragnar / Bréf til Ragnars
+  Thumb: Bréf til Ragnars 2003 (IS)
+  Score: 0.86 (HIGH)
+
+#130 -> brim_keflavik_2005
+  Work: Surf / Brim
+  Thumb: Brim 2005 (IS)
+  Score: 0.62 (MEDIUM)
+
+#22 -> buxnaskalm_tota_sigga_1968
+  Work: Buxnaskálm (Trouser leg) / Buxnaskálm
+  Thumb: Buxnaskálm (Trouser leg) 1968 (EN)
+  Score: 0.91 (HIGH)
+
+#24 -> kjoll_dress_1968
+  Work: Kjóll (Dress) / Kjóll
+  Thumb: Kjóll (Dress) 1968/2023 (EN)
+  Score: 0.72 (MEDIUM)
+
+#119 -> clothes_2000
+  Work: Clothes / Föt
+  Thumb: Föt (Clothes) 2000 (EN)
+  Score: 0.56 (LOW)
+
+#83 -> madame-president-1986
+  Work: Madame President / Madame President
+  Thumb: Madame President 1986 (IS)
+  Score: 0.86 (HIGH)
+
+#85 -> contours_of_a_baby_1987
+  Work: Contours of a Baby / Contours of a Baby
+  Thumb: Contours of a Baby 1987 (IS)
+  Score: 0.88 (HIGH)
+
+#42 -> dalalada_mist_1975
+  Work: Dalalæða (Valley Mist) / Dalalæða
+  Thumb: Dalalæða (Valley Mist) 1975 (EN)
+  Score: 0.90 (HIGH)
+
+#37 -> dog_book_1973
+  Work: Dogbook / Dogbook
+  Thumb: Dogbook 1973 (IS)
+  Score: 0.74 (MEDIUM)
+
+#12 -> dulargervi_malnigarbakki_camouflage_1966
+  Work: Camouflage paint tray / Dulargervi Málnigarbakki
+  Thumb: Dulargerfi 1966 (IS)
+  Score: 0.51 (LOW)
+
+X NO MATCH: davidssalmur_choir_piece
+  Title: The psalm of David / Daviðssálmur
+  Best: #124 Seeds of Aspidistra 2002 (score: 0.43)
+
+#80 -> de_kommer_med_kista_1985
+  Work: De kommer med kista og henter meg / De kommer med kista og henter meg
+  Thumb: De kommer med kista og henter meg 1985 (IS)
+  Score: 0.93 (HIGH)
+
+#129 -> dreams_skinned_rabbit_berlin_2005
+  Work: The Skinned Rabbit and Other Dreams / 
+  Thumb: The Skinned Rabbit and Other Dreams 2005 (EN)
+  Score: 0.93 (HIGH)
+
+#54 -> duld_blub_bum_mud_1976
+  Work: Duld-blub, 6 pund / Duld-blub, 6 pund
+  Thumb: duld blub, 6 pund pund 9 1976 (IS)
+  Score: 0.70 (MEDIUM)
+
+#52 -> mum_wow_good_boop_1976
+  Work: Mum-wow, good-boop, bum-mud, but-tub / Mum-wow, good-boop, bum-mud, but-tub
+  Thumb: wow-mom, good-boop; bum-mud; but-tub 1976 (IS)
+  Score: 0.78 (MEDIUM)
+
+X NO MATCH: echo_holland_student_work_1983
+  Title: ECHO student work / ECHO nemandi (Bergmál)
+  Best: #22 cm þvermál (score: 0.44)
+
+#94 -> engin_glypir_solina_1983
+  Work: No one swallows the sun / Enginn gleypir sólina
+  Thumb: Enginn gleypir sólina 1993 (IS)
+  Score: 0.89 (HIGH)
+
+#29 -> fjall_ceramic_pieces_1969_71
+  Work: Mountains / Fjöll
+  Thumb: Fjöll 1969-2023 (IS)
+  Score: 0.50 (LOW)
+
+#63 -> eddumyndir_mosfellsbaer_islandsbanki_1983
+  Work: Eddumyndir (Eddic Pictures) / Eddumyndir
+  Thumb: Eddumyndir (Eddic Pictures) 1977–1981 (EN)
+  Score: 0.84 (HIGH)
+
+#2 -> erdanubodd_1962
+  Work: Erðanúborð (Whatatable) / Erðanúborð
+  Thumb: Erðanúborð (Whatatable) 1962 (EN)
+  Score: 0.90 (HIGH)
+
+#132 -> foss_waterfall_2006
+  Work: Waterfall / Foss
+  Thumb: Foss 2006 (IS)
+  Score: 0.62 (MEDIUM)
+
+#133 -> faeding_birth_2006
+  Work: Birth / Fæðing
+  Thumb: Fæðing 2006 (IS)
+  Score: 0.71 (MEDIUM)
+
+#92 -> freyskatla_1992
+  Work: Hrafnkell's Saga / Freyskatla
+  Thumb: Freyskatla 1992 (IS)
+  Score: 0.80 (HIGH)
+
+#30 -> automobile_bok_1970_74
+  Work: Automobile / Automobile
+  Thumb: Automobile 1970 (IS)
+  Score: 0.80 (HIGH)
+
+#30 -> bilabok_rafgeymir_1969
+  Work: Automobile, Battery / Bílabók, Rafgeymir
+  Thumb: Automobile 1970 (EN)
+  Score: 0.65 (MEDIUM)
+
+#30 -> bilabok_blondungur_1969
+  Work: Automobile, Carburettor / Bílabók, Blöndungur
+  Thumb: Automobile 1970 (EN)
+  Score: 0.58 (LOW)
+
+#30 -> bilabok_numeraplata_1969
+  Work: Automobile, Numberplate / Bílabók, Númeraplata
+  Thumb: Automobile 1970 (EN)
+  Score: 0.58 (LOW)
+
+#30 -> bilabok_dekk_1969
+  Work: Automobile, Tyre / Bílabók, Dekk
+  Thumb: Automobile 1970 (EN)
+  Score: 0.71 (MEDIUM)
+
+#30 -> bilabok_hurd_1969
+  Work: Automobile, Door / Bílabók, Hurð
+  Thumb: Automobile 1970 (EN)
+  Score: 0.71 (MEDIUM)
+
+#30 -> bilabok_kupling_1969
+  Work: Automobile, Clutch / Bílabók, Kúpling
+  Thumb: Automobile 1970 (EN)
+  Score: 0.67 (MEDIUM)
+
+#30 -> bilabok_felga_1969
+  Work: Automobile, Rim / Bílabók, Felga
+  Thumb: Automobile 1970 (EN)
+  Score: 0.73 (MEDIUM)
+
+#49 -> flaedamal_beach_1976
+  Work: Flæðarmál (Beach) / Flæðarmál
+  Thumb: Flæðarmál (Beach) 1976 (EN)
+  Score: 0.87 (HIGH)
+
+#71 -> galleri_gangur_1982
+  Work: Cock, raven, dog, pig. / Hani, krummi, hundur, svin
+  Thumb: Hani, krummi, hundur, svín 1982 (IS)
+  Score: 0.88 (HIGH)
+
+#100 -> gapassipi_1995
+  Work: Gapassipi (Tjöpörnipinnipi) / Gapassipi (Tjöpörnipinnipi)
+  Thumb: Gapassipi (Gapandeper) 1995. (EN)
+  Score: 0.51 (LOW)
+
+#140 -> g_ljod_2009
+  Work: G-poem / G-Ljóð
+  Thumb: G-ljóð 2009 (IS)
+  Score: 0.71 (MEDIUM)
+
+#121 -> grad_og_bu_2002
+  Work: Horny and Farm / Grað og Bú
+  Thumb: Grað og Bú 2002 (IS)
+  Score: 0.80 (HIGH)
+
+#33 -> gibsborn_children_1971
+  Work: Gibsbörn (Plaster Children) / Gibsbörn
+  Thumb: Gibsbörn (Plaster Children) 1971 (EN)
+  Score: 0.92 (HIGH)
+
+#116 -> ad_juda_ser_rangsaelis_2000
+  Work: To turn slowly counterclockwise / Að juða sér rangsælis
+  Thumb: Að juða sér rangsælis 2000 (IS)
+  Score: 0.89 (HIGH)
+
+#26 -> hattar_1969_71
+  Work: Hattar (Hats) / Hattar
+  Thumb: Hattar (Hats) 1969-71 (EN)
+  Score: 0.76 (MEDIUM)
+
+#109 -> hrognkelsaveifa_strandlegjan_1998
+  Work: Waving a lumpfish / Hrognkelsaveifa
+  Thumb: Hrognkelsaveifa 1998 (IS)
+  Score: 0.86 (HIGH)
+
+#32 -> hundur_adrir_1971
+  Work: Dogs / Hundar
+  Thumb: Hundar 1970 (IS)
+  Score: 0.71 (MEDIUM)
+
+#40 -> hviskur_whisper_1_1975
+  Work: Whisper 1 / Hvískur 1
+  Thumb: Hvískur 1, 2, 3 1975 (IS)
+  Score: 0.62 (MEDIUM)
+
+#40 -> hviskur_whisper_2_1975
+  Work: Whisper 2 / Hvískur 2
+  Thumb: Hvískur 1, 2, 3 1975 (IS)
+  Score: 0.62 (MEDIUM)
+
+#40 -> hviskur_whisper_3_1975
+  Work: Whisper 3 / Hvískur 3
+  Thumb: Hvískur 1, 2, 3 1975 (IS)
+  Score: 0.62 (MEDIUM)
+
+X NO MATCH: jon_summer_2008_2022
+  Title: Jón Mjóaból / Jón Mjóaból
+  Best: #97 Bjössi á mjólkurbílnum 1994 (score: 0.37)
+
+X NO MATCH: jon_nypur_2008_2022
+  Title: Jón Nýpur / Jón Nýpur
+  Best: #45 Sjóndeildarhringur 1975 (score: 0.38)
+
+#70 -> jonsmessunott_bank_piece_1982
+  Work: Jónsmessunótt (Midsummer Night) / Jónsmessunótt
+  Thumb: Jónsmessunótt (Midsummer Night) 1982 (EN)
+  Score: 0.93 (HIGH)
+
+#144 -> jorgen_bruun_hansen_1984
+  Work: Jörgen the mason / Jörgen múrari
+  Thumb: Jørgen múrari 2013 (IS)
+  Score: 0.77 (MEDIUM)
+
+#84 -> eyetalk_augntal_1986_1998
+  Work: Eyetalk preceding Eyetalk / Augntal fyrir Augntal
+  Thumb: Augntal fyrir Augntal 1986 (IS)
+  Score: 0.89 (HIGH)
+
+#124 -> seeds-of-aspidistra-2002
+  Work: Seeds of Aspidistra / 
+  Thumb: Seeds of Aspidistra 2002 (EN)
+  Score: 0.88 (HIGH)
+
+#99 -> silfur-egils-1985
+  Work: Egill´s silver / Silfur Egils
+  Thumb: Silfur Egils 1995 (IS)
+  Score: 0.83 (HIGH)
+
+#113 -> silver-chairs-in-tins-in-ms-office
+  Work: Silver chairs / Silfur stólar
+  Thumb: Silfurstólar 1999/2019/2024 (IS)
+  Score: 0.60 (MEDIUM)
+
+#41 -> sjalfsmynd_1975
+  Work: Sjálfsmynd (Self Portrait) / Sjálfsmynd
+  Thumb: Sjálfsmynd (Self Portrait) 1975 (EN)
+  Score: 0.91 (HIGH)
+
+#45 -> sjondeildarhringur-horizon-1975
+  Work: Sjóndeildarhringur (Horizon) / Sjóndeildarhringur
+  Thumb: Sjóndeildarhringur (Horizon) 1975 (EN)
+  Score: 0.92 (HIGH)
+
+#23 -> skyrsla-1968
+  Work: Skýrsla (Report) / Skýrsla
+  Thumb: Skýrsla (Report) 1968 (EN)
+  Score: 0.86 (HIGH)
+
+X NO MATCH: small-pieces-19989-frances-gyda
+  Title: Small pieces (Frances Gyða) / Small pieces (Frances Gyða)
+  Best: #106 Small sketches  1996-1997 (score: 0.46)
+
+#51 -> small-sketches-with-veiga-and-palli
+  Work: Litlar myndir (Small drawings) / Litlar myndir
+  Thumb: Litlar myndir (Small drawings) 1976 (EN)
+  Score: 0.92 (HIGH)
+
+#150 -> sorg-2016
+  Work: Sorrow / Sorg
+  Thumb: Sorg 2016 (IS)
+  Score: 0.62 (MEDIUM)
+
+X NO MATCH: sounds-of-norway-student-work-1985
+  Title: Sounds of Norway / Sounds of Norway
+  Best: #85 Contours of a Baby 1987 (score: 0.46)
+
+X NO MATCH: spenna-suspense-1975
+  Title: Spenna / Suspense / Spenna / Suspense
+  Best: #57 Sænskir sálmar (Swedish Hymns) 1977 / Spenna (Suspense) 1977 (score: 0.39)
+
+#57 -> saenskir-salmar-hymn-1975
+  Work: Sænskir sálmar (Swedish Hymns) / Sænskir sálmar
+  Thumb: Sænskir sálmar (Swedish Hymns) 1977 / Spenna (Suspense) 1977 (EN)
+  Score: 0.67 (MEDIUM)
+
+#120 -> spilaborg-card-house-nh-for-ferdafuda-2003
+  Work: House of cards for Ferðafuða 2003 / Spilaborg for Ferðafuða 2003
+  Thumb: Spilaborg 2002 (IS)
+  Score: 0.62 (MEDIUM)
+
+#126 -> bjartsynisbru_2003
+  Work: Bridge of Optimism / Bjartsynisbrú
+  Thumb: Bjartsýnisbrú 2003 (IS)
+  Score: 0.77 (MEDIUM)
+
+#91 -> sprengd-hljodhimna-burst-eardrum-1991-2012
+  Work: Burst Eardrum, left side 1991 & 2012 / Sprengd hljóðhimna, vinstri megin 1991 & 2012
+  Thumb: Sprengd hljóðhimna, vinstra megin 1991 (IS)
+  Score: 0.89 (HIGH)
+
+#110 -> spud-bern-mp-rg-ob-1998
+  Work: Spud / Spud
+  Thumb: Spud 1998 (IS)
+  Score: 0.62 (MEDIUM)
+
+#122 -> steinar-launch-20078
+  Work: Steinar launch 2007-8 / Steinar launch 2007-8
+  Thumb: Strunz (Flounce) 2002 (EN)
+  Score: 0.57 (LOW)
+
+#55 -> steinthoka-1977
+  Work: Steinþoka (Monument to the Mist) / Steinþoka
+  Thumb: Steinþoka (Monument to the Mist) 1977 (EN)
+  Score: 0.93 (HIGH)
+
+#99 -> stjani-meik-1994
+  Work: Stjáni meik 1994 / Stjáni meik 1994
+  Thumb: Silfur Egils 1995 (IS)
+  Score: 0.55 (LOW)
+
+#122 -> struns-2002
+  Work: Hurry thoughtlessly / Struns
+  Thumb: Strunz 2002 (IS)
+  Score: 0.59 (LOW)
+
+#48 -> staerdfraedi-maths-1976
+  Work: Stærðfræði 2 (Mathematics 2) / Stærðfræði 2
+  Thumb: Stærðfræði 2 (Mathematics 2) 1976 (EN)
+  Score: 0.92 (HIGH)
+
+#68 -> solskrikja-mus-kengura-bird-mouse-kangaroo-1980-1994
+  Work: Bunting, mouse, kangaroo / Sólskrikja, mús, kengúra
+  Thumb: Sólskríkja, mús, kengúra 1980 (IS)
+  Score: 0.87 (HIGH)
+
+#11 -> solur-skagarstrand-aug-2015
+  Work: Sundials / Sólúr Skagarstönd
+  Thumb: Sólúr (Sundials) 1965–77 (EN)
+  Score: 0.50 (LOW)
+
+#147 -> solur-sundials-originals-1965ish-to-77
+  Work: Sólúr (Sundials) / Sólúr
+  Thumb: Sólúr (Sundial) 2015 (EN)
+  Score: 0.83 (HIGH)
+
+#27 -> skyggnberdreyminnnaemur1969
+  Work: Clairvoyant, Prophetic dreamer, sensitive / Skyggn, berdreyminn, næmur
+  Thumb: Skyggn, Berdreyminn, Næmur 1969 (IS)
+  Score: 0.91 (HIGH)
+
+#145 -> stuna-2013
+  Work: Sigh / Stuna
+  Thumb: Stuna 2013 (IS)
+  Score: 0.67 (MEDIUM)
+
+#79 -> litill-tritill-karlsson-og-fuglarnir-1985
+  Work: Little, Treetle, Karlsson and the Birds / Lítill, Trítill, Karlsson og fuglarnir
+  Thumb: Lítill, Trítill, Karlsson og fuglarnir 1985–2015 (IS)
+  Score: 0.88 (HIGH)
+
+#78 -> thykkan_dag_thykka_nott
+  Work: Thick day about night / Thick night about day / Þykkan dag um nótt / Þykka nótt um dag
+Traceback (most recent call last):
+  File "C:\Users\veiga\projects\magnuspalsson\match_thumbnails_from_docx.py", line 204, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\veiga\projects\magnuspalsson\match_thumbnails_from_docx.py", line 177, in main
+    print(f"  Thumb: {match['title']} ({lang})")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\veiga\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u0301' in position 25: character maps to <undefined>

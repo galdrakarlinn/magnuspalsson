@@ -1,0 +1,228 @@
+{
+  "fixes": [
+    {
+      "work_id": "ferd-frumgerd-1966",
+      "thumbnail_number": "7",
+      "current_year": "1966",
+      "docx_year": "1965",
+      "action": "update",
+      "comment": "Update to match DOCX"
+    },
+    {
+      "work_id": "kal-5-1973",
+      "thumbnail_number": "21",
+      "current_year": "1973",
+      "docx_year": "1972",
+      "action": "update",
+      "comment": "Update to match DOCX"
+    },
+    {
+      "work_id": "saman-1965-67",
+      "thumbnail_number": "26",
+      "current_year": "1965-67",
+      "docx_year": "1967",
+      "action": "update",
+      "comment": "Update to match DOCX"
+    },
+    {
+      "work_id": "landafraedi-1-1975",
+      "thumbnail_number": "35",
+      "current_year": "1975",
+      "docx_year": "1972",
+      "action": "update",
+      "comment": "Series year correction"
+    },
+    {
+      "work_id": "landafraedi-2-1975",
+      "thumbnail_number": "35",
+      "current_year": "1975",
+      "docx_year": "1972",
+      "action": "update",
+      "comment": "Series year correction"
+    },
+    {
+      "work_id": "landafraedi-3-1975",
+      "thumbnail_number": "35",
+      "current_year": "1975",
+      "docx_year": "1972",
+      "action": "update",
+      "comment": "Series year correction"
+    },
+    {
+      "work_id": "landafraedi-4-1975",
+      "thumbnail_number": "35",
+      "current_year": "1975",
+      "docx_year": "1972",
+      "action": "update",
+      "comment": "Series year correction"
+    },
+    {
+      "work_id": "landafraedi-5-1975",
+      "thumbnail_number": "35",
+      "current_year": "1975",
+      "docx_year": "1972",
+      "action": "update",
+      "comment": "Series year correction"
+    },
+    {
+      "work_id": "landafraedi-6-1975",
+      "thumbnail_number": "35",
+      "current_year": "1975",
+      "docx_year": "1972",
+      "action": "update",
+      "comment": "Series year correction"
+    },
+    {
+      "work_id": "landafraedi-7-1975",
+      "thumbnail_number": "35",
+      "current_year": "1975",
+      "docx_year": "1972",
+      "action": "update",
+      "comment": "Series year correction"
+    },
+    {
+      "work_id": "islenskir-faeddir-baenur-1986",
+      "thumbnail_number": "68",
+      "current_year": "1986",
+      "docx_year": "1985",
+      "action": "update",
+      "comment": "Update to match DOCX"
+    },
+    {
+      "work_id": "hljodlat-sjonarhorn-100-1990",
+      "thumbnail_number": "100",
+      "current_year": "1990",
+      "docx_year": "1989",
+      "action": "update",
+      "comment": "Update to match DOCX"
+    },
+    {
+      "work_id": "vegur-til-heimalandsins-1-1992",
+      "thumbnail_number": "103",
+      "current_year": "1992",
+      "docx_year": "1991",
+      "action": "update",
+      "comment": "Series year correction"
+    },
+    {
+      "work_id": "vegur-til-heimalandsins-2-1992",
+      "thumbnail_number": "104",
+      "current_year": "1992",
+      "docx_year": "1991",
+      "action": "update",
+      "comment": "Series year correction"
+    },
+    {
+      "work_id": "vegur-til-heimalandsins-3-1992",
+      "thumbnail_number": "105",
+      "current_year": "1992",
+      "docx_year": "1991",
+      "action": "update",
+      "comment": "Series year correction"
+    },
+    {
+      "work_id": "vegur-til-heimalandsins-4-1992",
+      "thumbnail_number": "106",
+      "current_year": "1992",
+      "docx_year": "1991",
+      "action": "update",
+      "comment": "Series year correction"
+    },
+    {
+      "work_id": "vegur-til-heimalandsins-5-1992",
+      "thumbnail_number": "107",
+      "current_year": "1992",
+      "docx_year": "1991",
+      "action": "update",
+      "comment": "Series year correction"
+    },
+    {
+      "work_id": "vegur-til-heimalandsins-6-1992",
+      "thumbnail_number": "108",
+      "current_year": "1992",
+      "docx_year": "1991",
+      "action": "update",
+      "comment": "Series year correction"
+    },
+    {
+      "work_id": "vegur-til-heimalandsins-7-1992",
+      "thumbnail_number": "109",
+      "current_year": "1992",
+      "docx_year": "1991",
+      "action": "update",
+      "comment": "Series year correction"
+    },
+    {
+      "work_id": "vegur-til-heimalandsins-8-1992",
+      "thumbnail_number": "110",
+      "current_year": "1992",
+      "docx_year": "1991",
+      "action": "update",
+      "comment": "Series year correction"
+    },
+    {
+      "work_id": "vegur-til-heimalandsins-9-1992",
+      "thumbnail_number": "111",
+      "current_year": "1992",
+      "docx_year": "1991",
+      "action": "update",
+      "comment": "Series year correction"
+    },
+    {
+      "work_id": "vegur-til-heimalandsins-10-1992",
+      "thumbnail_number": "112",
+      "current_year": "1992",
+      "docx_year": "1991",
+      "action": "update",
+      "comment": "Series year correction"
+    },
+    {
+      "work_id": "vegur-til-heimalandsins-11-1992",
+      "thumbnail_number": "113",
+      "current_year": "1992",
+      "docx_year": "1991",
+      "action": "update",
+      "comment": "Series year correction"
+    },
+    {
+      "work_id": "vegur-til-heimalandsins-12-1992",
+      "thumbnail_number": "114",
+      "current_year": "1992",
+      "docx_year": "1991",
+      "action": "update",
+      "comment": "Series year correction"
+    },
+    {
+      "work_id": "vegur-til-heimalandsins-13-1992",
+      "thumbnail_number": "115",
+      "current_year": "1992",
+      "docx_year": "1991",
+      "action": "update",
+      "comment": "Series year correction"
+    },
+    {
+      "work_id": "vegur-til-heimalandsins-14-1992",
+      "thumbnail_number": "116",
+      "current_year": "1992",
+      "docx_year": "1991",
+      "action": "update",
+      "comment": "Series year correction"
+    },
+    {
+      "work_id": "tadskegglingar-2009",
+      "thumbnail_number": "139",
+      "current_year": "2009",
+      "docx_year": "2009",
+      "action": "keep",
+      "comment": "Year already matches - this is the correct work for #139"
+    },
+    {
+      "work_id": "tadskegglingar-innrammad-2011",
+      "thumbnail_number": "139",
+      "current_year": "2011",
+      "docx_year": "2009",
+      "action": "remove",
+      "comment": "Remove thumbnail - framed version shouldn't be in book"
+    }
+  ]
+}

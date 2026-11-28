@@ -2397,6 +2397,12 @@
       },
       "year": 1969,
       "dimensions": "60 x 60 x 12 cm",
+      "thumbnail_number": "28",
+      "book_thumbnail_number": "28",
+      "edition": {
+        "en": "series of four, all different",
+        "is": "fjögurra eintaka sería, öll ólík"
+      },
       "description": {
         "en": "A series of works exploring movement and dance through visual art.",
         "is": ""
@@ -2417,32 +2423,28 @@
           "caption": {
             "en": "Tango 1",
             "is": ""
-          },
-          "thumbnail": "images/tango-1-2-1969/thumbs/tango-1-2-1969-01-thumb.jpg"
+          }
         },
         {
           "url": "images/tango-1-2-1969/medium/tango-1-2-1969-02-medium.jpg",
           "caption": {
             "en": "Tango 2 - view 1",
             "is": ""
-          },
-          "thumbnail": "images/tango-1-2-1969/thumbs/tango-1-2-1969-02-thumb.jpg"
+          }
         },
         {
           "url": "images/tango-1-2-1969/medium/tango-1-2-1969-03-medium.jpg",
           "caption": {
             "en": "Tango 2 - view 2",
             "is": ""
-          },
-          "thumbnail": "images/tango-1-2-1969/thumbs/tango-1-2-1969-03-thumb.jpg"
+          }
         },
         {
           "url": "images/tango-1-2-1969/medium/tango-1-2-1969-04-medium.jpg",
           "caption": {
             "en": "Tango 4",
             "is": ""
-          },
-          "thumbnail": "images/tango-1-2-1969/thumbs/tango-1-2-1969-04-thumb.jpg"
+          }
         },
         {
           "url": "images/tango-1-2-1969/medium/tango-1-2-1969-spessi-05-medium.jpg",
@@ -2450,7 +2452,6 @@
             "en": "Retrospective exhibition, 2020",
             "is": "Yfirlitssýning, 2020"
           },
-          "thumbnail": "images/tango-1-2-1969/thumbs/tango-1-2-1969-spessi-05-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
         },
@@ -2460,7 +2461,6 @@
             "en": "Retrospective exhibition, 2020",
             "is": "Yfirlitssýning, 2020"
           },
-          "thumbnail": "images/tango-1-2-1969/thumbs/tango-1-2-1969-spessi-06-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
         },
@@ -2470,7 +2470,6 @@
             "en": "Retrospective exhibition, 2020",
             "is": "Yfirlitssýning, 2020"
           },
-          "thumbnail": "images/tango-1-2-1969/thumbs/tango-1-2-1969-spessi-07-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
         }
@@ -2483,21 +2482,23 @@
         "en": [
           "clay",
           "plaster",
-          "wood"
+          "wood",
+          "acrylic glass"
         ],
         "is": [
           "leir",
           "gifs",
-          "tré"
+          "viður",
+          "akrýlgler"
         ]
       },
       "searchText": "tango 1969 dance movement sculpture magnús pálsson book thumbnail added",
       "contentStatus": "draft",
       "mediaStatus": "images draft",
       "ownership": {
-        "owner": "private collection",
-        "owner_is": "einkaeign",
-        "owner_en": "private collection"
+        "owner": "private collections",
+        "owner_is": "einkasöfn",
+        "owner_en": "private collections"
       },
       "medium": {
         "en": [
@@ -11452,8 +11453,14 @@
         "en": "Mountains",
         "is": "Fjöll"
       },
-      "year": "1969",
+      "year": "1969-2023",
       "dimensions": "~12 x 12 x 35 cm",
+      "thumbnail_number": "29",
+      "book_thumbnail_number": "29",
+      "edition": {
+        "en": "many variations",
+        "is": "mörg afbrigði"
+      },
       "description": {
         "en": "Ceramic pieces with mountain (fjall) themes, featuring various ceramic works with many variations.",
         "is": "Leirkúlur með fjallþemu, með ýmsum afbrigðum."
@@ -11470,7 +11477,7 @@
           "year": "1969"
         },
         {
-          "url": "images/fjall-ceramic-pieces-1969-71/medium/fjall-ceramic-pieces-1969-71-01-medium.jpg",
+          "url": "images/fjall_ceramic_pieces_1969_71/medium/fjall-ceramic-pieces-1969-71-01-medium.jpg",
           "caption": {
             "en": "Fjall ceramic piece - Mountain-themed ceramic work [NEEDS REVIEW]",
             "is": ""
@@ -11479,32 +11486,29 @@
           "year": "1969-71"
         },
         {
-          "url": "images/fjall-ceramic-pieces-1969-71/medium/fjall-ceramic-pieces-1969-71-spessi-02-medium.jpg",
+          "url": "images/fjall_ceramic_pieces_1969_71/medium/fjall-ceramic-pieces-1969-71-spessi-02-medium.jpg",
           "caption": {
             "en": "Retrospective exhibition, 2020",
             "is": "Yfirlitssýning, 2020"
           },
-          "thumbnail": "images/fjall-ceramic-pieces-1969-71/thumbs/fjall-ceramic-pieces-1969-71-spessi-02-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
         },
         {
-          "url": "images/fjall-ceramic-pieces-1969-71/medium/fjall-lhi-03-medium.jpg",
+          "url": "images/fjall_ceramic_pieces_1969_71/medium/fjall-lhi-03-medium.jpg",
           "caption": {
             "en": "Fjall, Steinþór Birgisson 2017",
             "is": "Fjall, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/fjall-ceramic-pieces-1969-71/thumbs/fjall-lhi-03-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         },
         {
-          "url": "images/fjall-ceramic-pieces-1969-71/medium/fjall-lhi-04-medium.jpg",
+          "url": "images/fjall_ceramic_pieces_1969_71/medium/fjall-lhi-04-medium.jpg",
           "caption": {
             "en": "Fjall (rubber / gúmmí), Steinþór Birgisson 2017",
             "is": "Fjall (úr gúmmí), Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/fjall-ceramic-pieces-1969-71/thumbs/fjall-lhi-04-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         },
@@ -11514,7 +11518,6 @@
             "en": "Book thumbnail - Mountains / Fjöll",
             "is": "Smámynd úr bók - Fjöll"
           },
-          "thumbnail": "images/fjall_ceramic_pieces_1969_71/thumbs/fjall_ceramic_pieces_1969_71-book-thumbnail-a-thumb.jpg",
           "photographer": "Book publication",
           "year": "1969"
         },
@@ -11524,7 +11527,6 @@
             "en": "Book thumbnail - Fjall (Mountain)",
             "is": "Smámynd úr bók - Fjall"
           },
-          "thumbnail": "images/fjall_ceramic_pieces_1969_71/thumbs/fjall_ceramic_pieces_1969_71-book-thumbnail-c-thumb.JPG",
           "photographer": "Book publication",
           "year": "1969"
         }
@@ -12063,6 +12065,12 @@
       },
       "year": "1970",
       "dimensions": "Felga (Wheel rim) 37 x 37 x 13 cm",
+      "thumbnail_number": "30",
+      "book_thumbnail_number": "30",
+      "edition": {
+        "en": "Series of seven",
+        "is": "Sería af sjö"
+      },
       "description": {
         "en": "Magnús's second sculpture book, even more adventurous in concept than Pappírsást. The original idea was to take a whole car and break down its various parts into books. Although the complete concept was never fully realized, Automobile from 1970 is a step toward that vision.\n\nThe book was made by cutting a tire and inner tube in two, then welding the tube ends together, inflating it, and gluing it into the middle of the tire. The tire served as the cover, while the inflated tube ends on each side served as the pages.\n\nReference: Gunnar Harðarson, \"Trönurnar fljúga - Um bókagerð íslenskra myndlistarmanna\", Tímarit Máls og menningar, 1985.",
         "is": "Önnur skúlptúrbók Magnúsar, öllu ævintyralegri í hugsun en Pappírsást. Hugmyndin að henni var sú að taka heilan bíl og brjóta ýmsa hluta hans niður í bækur. Ekkert varð þó úr því að þessi hugmynd næði fram að ganga í heild en „bílabókin\" Automobile frá 1970 er skref í áttina að útfærslu þessarar hugmyndar.\n\nHún var búin til þannig að hjólbarði og slanga voru skorin í tvennt, slangan síðan soðin saman á endunum, blásin upp og límd í hjólbarðann í miðju. Hjólbarðinn gegndí þá hlutverki kápunnar en uppblásnu slönguendarnir hvur um sig hlutverki blaðsíðnanna.\n\nHeimild: Gunnar Harðarson, \"Trönurnar fljúga - Um bókagerð íslenskra myndlistarmanna\", Tímarit Máls og menningar, 1985."
@@ -12079,7 +12087,7 @@
           "year": "1970"
         },
         {
-          "url": "images/automobile-bok-1970-74/medium/automobile-bok-1970-74-01-medium.jpg",
+          "url": "images/automobile_bok_1970_74/medium/automobile-bok-1970-74-01-medium.jpg",
           "caption": {
             "en": "Automobile bók - Page/Image 1 [NEEDS REVIEW]",
             "is": ""
@@ -12088,7 +12096,7 @@
           "year": "1970-74"
         },
         {
-          "url": "images/automobile-bok-1970-74/medium/automobile-bok-1970-74-02-medium.jpg",
+          "url": "images/automobile_bok_1970_74/medium/automobile-bok-1970-74-02-medium.jpg",
           "caption": {
             "en": "Automobile bók - Page/Image 2 [NEEDS REVIEW]",
             "is": ""
@@ -12097,32 +12105,29 @@
           "year": "1970-74"
         },
         {
-          "url": "images/automobile-bok-1970-74/medium/automobile-lr-03-medium.jpg",
+          "url": "images/automobile_bok_1970_74/medium/automobile-lr-03-medium.jpg",
           "caption": {
             "en": "Automobile series at retrospective, Listasafn Reykjavíkur 2019",
             "is": "Bílabók seríu á yfirlitssýningu, Listasafn Reykjavíkur 2019"
           },
-          "thumbnail": "images/automobile-bok-1970-74/thumbs/automobile-lr-03-thumb.jpg",
           "year": "2019",
           "photographer": "Pétur Thomsen"
         },
         {
-          "url": "images/automobile-bok-1970-74/medium/automobile-lr-04-medium.jpg",
+          "url": "images/automobile_bok_1970_74/medium/automobile-lr-04-medium.jpg",
           "caption": {
             "en": "Automobile series at retrospective, Listasafn Reykjavíkur 2019",
             "is": "Bílabók seríu á yfirlitssýningu, Listasafn Reykjavíkur 2019"
           },
-          "thumbnail": "images/automobile-bok-1970-74/thumbs/automobile-lr-04-thumb.jpg",
           "year": "2019",
           "photographer": "Pétur Thomsen"
         },
         {
-          "url": "images/automobile-bok-1970-74/medium/automobile-lr-05-medium.jpg",
+          "url": "images/automobile_bok_1970_74/medium/automobile-lr-05-medium.jpg",
           "caption": {
             "en": "Automobile series at retrospective, Listasafn Reykjavíkur 2019",
             "is": "Bílabók seríu á yfirlitssýningu, Listasafn Reykjavíkur 2019"
           },
-          "thumbnail": "images/automobile-bok-1970-74/thumbs/automobile-lr-05-thumb.jpg",
           "year": "2019",
           "photographer": "Pétur Thomsen"
         }
@@ -12136,10 +12141,10 @@
       ],
       "materials": {
         "en": [
-          "car parts"
+          "Series of seven bookworks made from car parts"
         ],
         "is": [
-          "bílahlutir"
+          "sjö bókaverk úr bílhlutum"
         ]
       },
       "sources": [
@@ -12453,12 +12458,12 @@
       },
       "images": [
         {
-          "url": "images/automobile-bok-1970-74/medium/automobile-lr-05-medium.jpg",
+          "url": "images/automobile_bok_1970_74/medium/automobile-lr-05-medium.jpg",
           "caption": {
             "en": "Automobile, Door (open) at retrospective, Listasafn Reykjavíkur 2019",
             "is": "Bílabók, Hurð (opin) á yfirlitssýningu, Listasafn Reykjavíkur 2019"
           },
-          "thumbnail": "images/automobile-bok-1970-74/thumbs/automobile-lr-05-thumb.jpg",
+          "thumbnail": "images/automobile_bok_1970_74/thumbs/automobile-lr-05-thumb.jpg",
           "year": "2019",
           "photographer": "Pétur Thomsen"
         }
@@ -13682,8 +13687,10 @@
         "en": "Hattar (Hats)",
         "is": "Hattar"
       },
-      "year": "1969",
+      "year": "1969-71",
       "dimensions": "23.7 x 19 cm",
+      "thumbnail_number": "26",
+      "book_thumbnail_number": "26",
       "description": {
         "en": "A series of works exploring headwear and identity from 1969-1971. The work examines the symbolic and social significance of hats as markers of identity, profession, and social status, created during Magnús Pálsson's early conceptual period.",
         "is": ""
@@ -13700,7 +13707,7 @@
           "year": "1969"
         },
         {
-          "url": "images/hattar-1969-71/medium/IMG_0199-medium.jpg",
+          "url": "images/hattar_1969_71/medium/IMG_0199-medium.jpg",
           "caption": {
             "en": "Hattar series documentation 1",
             "is": ""
@@ -13709,7 +13716,7 @@
           "year": "1969-71"
         },
         {
-          "url": "images/hattar-1969-71/medium/IMG_1827-medium.jpg",
+          "url": "images/hattar_1969_71/medium/IMG_1827-medium.jpg",
           "caption": {
             "en": "Hattar series documentation 5",
             "is": ""
@@ -13718,7 +13725,7 @@
           "year": "1969-71"
         },
         {
-          "url": "images/hattar-1969-71/medium/IMG_1913-medium.jpg",
+          "url": "images/hattar_1969_71/medium/IMG_1913-medium.jpg",
           "caption": {
             "en": "Hattar series documentation 6",
             "is": ""
@@ -13727,7 +13734,7 @@
           "year": "1969-71"
         },
         {
-          "url": "images/hattar-1969-71/medium/IMG_1914-medium.jpg",
+          "url": "images/hattar_1969_71/medium/IMG_1914-medium.jpg",
           "caption": {
             "en": "Hattar series documentation 7",
             "is": ""
@@ -13736,7 +13743,7 @@
           "year": "1969-71"
         },
         {
-          "url": "images/hattar-1969-71/medium/IMG_1915-medium.jpg",
+          "url": "images/hattar_1969_71/medium/IMG_1915-medium.jpg",
           "caption": {
             "en": "Hattar series documentation 8",
             "is": ""
@@ -13745,7 +13752,7 @@
           "year": "1969-71"
         },
         {
-          "url": "images/hattar-1969-71/medium/IMG_1917-medium.jpg",
+          "url": "images/hattar_1969_71/medium/IMG_1917-medium.jpg",
           "caption": {
             "en": "Hattar series documentation 9",
             "is": ""
@@ -13754,22 +13761,20 @@
           "year": "1969-71"
         },
         {
-          "url": "images/hattar-1969-71/medium/hattar-1969-71-spessi-01-medium.jpg",
+          "url": "images/hattar_1969_71/medium/hattar-1969-71-spessi-01-medium.jpg",
           "caption": {
             "en": "Retrospective exhibition, 2020",
             "is": "Yfirlitssýning, 2020"
           },
-          "thumbnail": "images/hattar-1969-71/thumbs/hattar-1969-71-spessi-01-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
         },
         {
-          "url": "images/hattar-1969-71/medium/hattar-lhi-08-medium.jpg",
+          "url": "images/hattar_1969_71/medium/hattar-lhi-08-medium.jpg",
           "caption": {
             "en": "Hattar, Steinþór Birgisson 2017",
             "is": "Hattar, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/hattar-1969-71/thumbs/hattar-lhi-08-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         }
@@ -14028,52 +14033,54 @@
       },
       "year": 1970,
       "dimensions": "42 x 31 x 21 cm",
+      "thumbnail_number": "32",
+      "book_thumbnail_number": "32",
       "description": {
         "en": "A collection of individual dog sculptures created separately from the Hundljóð series. These dogs feature various materials including plaster, paper, plastic, cloth, and fabric elements like jacket and shirt. Dog with plastic is owned by Safnasafnið (Icelandic Folk and Outsider Art Museum), three dogs with cloth are owned by Pétur Arason, two dogs with paper are owned by Nýlistasafnið (Reykjavík Art Museum), while dog with jacket and dog with shirt are in the artist's collection. These works were exhibited at Lund Konsthall, Sweden in 2012.",
         "is": "Safn einstakra hundamynda sem gerðar voru aðskildar frá Hundljóða verkröðinni. Þessir hundar nota ýmis efni þar á meðal gifs, pappír, plast, klút og fatnaðarefni eins og jakki og skyrta. Hundur með plasti er í eigu Safnasafns, þrír hundar með klút eru í eigu Péturs Arasonar, tveir hundar með pappír eru í eigu Nýlistasafns (Listasafn Reykjavíkur), en hundur með jakka og hundur með skyrtu eru í safni listamannsins. Þessi verk voru sýnd á Lund Konsthall, Svíþjóð árið 2012."
       },
       "images": [
         {
-          "url": "images\\hundur_adrir_1971\\medium\\hundur_adrir_1971-book-thumbnail-medium.JPG",
+          "url": "images/hundur_adrir_1971/medium/hundur_adrir_1971-book-thumbnail-medium.JPG",
           "caption": {
             "en": "Book thumbnail #32",
             "is": "Smámynd úr bók #32"
           },
-          "thumbnail": "images\\hundur_adrir_1971\\thumbs\\hundur_adrir_1971-book-thumbnail-thumb.JPG",
+          "thumbnail": "images/hundur_adrir_1971/thumbs/hundur_adrir_1971-book-thumbnail-thumb.JPG",
           "photographer": "Book publication",
           "year": "1970"
         },
         {
-          "url": "images/hundur-adrir-1971/medium/dogs-other-jacket-medium.jpg",
+          "url": "images/hundur_adrir_1971/medium/dogs-other-jacket-medium.jpg",
           "caption": {
             "en": "Dog with jacket",
             "is": "Hundur með jakka"
           },
-          "thumbnail": "images/hundur-adrir-1971/thumbs/dogs-other-jacket-thumb.jpg",
+          "thumbnail": "images/hundur_adrir_1971/thumbs/dogs-other-jacket-thumb.jpg",
           "photographer": "Unknown",
           "year": "1968",
           "owner": "Artist collection",
           "collection": "Artist collection"
         },
         {
-          "url": "images/hundur-adrir-1971/medium/dogs-other-shirt-medium.jpg",
+          "url": "images/hundur_adrir_1971/medium/dogs-other-shirt-medium.jpg",
           "caption": {
             "en": "Dog with shirt",
             "is": "Hundur með skyrtu"
           },
-          "thumbnail": "images/hundur-adrir-1971/thumbs/dogs-other-shirt-thumb.jpg",
+          "thumbnail": "images/hundur_adrir_1971/thumbs/dogs-other-shirt-thumb.jpg",
           "photographer": "Unknown",
           "year": "1968",
           "owner": "Artist collection",
           "collection": "Artist collection"
         },
         {
-          "url": "images/Hundur/medium/hundur-01-medium.jpg",
+          "url": "images/hundur_adrir_1971/medium/hundur-01-medium.jpg",
           "caption": {
             "en": "Dog with plastic (Safnasafnið collection)",
             "is": "Hundur með plasti (safn Safnasafns)"
           },
-          "thumbnail": "images/Hundur/thumbs/hundur-01-thumb.jpg",
+          "thumbnail": "images/hundur_adrir_1971/thumbs/hundur-01-thumb.jpg",
           "photographer": "Unknown",
           "year": "1971",
           "collection": "Safnasafnið (Icelandic Folk and Outsider Art Museum)",
@@ -14081,60 +14088,60 @@
           "catalogNumber": "S-180"
         },
         {
-          "url": "images/hundur-adrir-1971/medium/dog-p-arason-01-medium.jpg",
+          "url": "images/hundur_adrir_1971/medium/dog-p-arason-01-medium.jpg",
           "caption": {
             "en": "Dog with cloth (Pétur Arason collection)",
             "is": "Hundur með klút (safn Péturs Arasonar)"
           },
-          "thumbnail": "images/hundur-adrir-1971/thumbs/dog-p-arason-01-thumb.jpg",
+          "thumbnail": "images/hundur_adrir_1971/thumbs/dog-p-arason-01-thumb.jpg",
           "photographer": "Unknown",
           "year": "1968",
           "collection": "Pétur Arason",
           "owner": "Pétur Arason"
         },
         {
-          "url": "images/hundur-adrir-1971/medium/dog-p-arason-02-medium.jpg",
+          "url": "images/hundur_adrir_1971/medium/dog-p-arason-02-medium.jpg",
           "caption": {
             "en": "Dog with cloth (Pétur Arason collection)",
             "is": "Hundur með klút (safn Péturs Arasonar)"
           },
-          "thumbnail": "images/hundur-adrir-1971/thumbs/dog-p-arason-02-thumb.jpg",
+          "thumbnail": "images/hundur_adrir_1971/thumbs/dog-p-arason-02-thumb.jpg",
           "photographer": "Unknown",
           "year": "1968",
           "collection": "Pétur Arason",
           "owner": "Pétur Arason"
         },
         {
-          "url": "images/hundur-adrir-1971/medium/dog-p-arason-03-medium.jpg",
+          "url": "images/hundur_adrir_1971/medium/dog-p-arason-03-medium.jpg",
           "caption": {
             "en": "Dog with cloth (Pétur Arason collection)",
             "is": "Hundur með klút (safn Péturs Arasonar)"
           },
-          "thumbnail": "images/hundur-adrir-1971/thumbs/dog-p-arason-03-thumb.jpg",
+          "thumbnail": "images/hundur_adrir_1971/thumbs/dog-p-arason-03-thumb.jpg",
           "photographer": "Unknown",
           "year": "1968",
           "collection": "Pétur Arason",
           "owner": "Pétur Arason"
         },
         {
-          "url": "images/hundaljod-1970/medium/hundaljod-01-medium.jpg",
+          "url": "images/hundljod_1970/medium/hundaljod-01-medium.jpg",
           "caption": {
             "en": "Dog with paper (Nýlistasafnið collection)",
             "is": "Hundur með pappír (safn Nýlistasafns)"
           },
-          "thumbnail": "images/hundaljod-1970/thumbs/hundaljod-01-thumb.jpg",
+          "thumbnail": "images/hundljod_1970/thumbs/hundaljod-01-thumb.jpg",
           "photographer": "Unknown",
           "year": "1970",
           "collection": "Nýlistasafnið (Reykjavík Art Museum)",
           "collectionUrl": "https://sarpur.is/is/collection/item/588380/"
         },
         {
-          "url": "images/hundaljod-1970/medium/hundaljod-02-medium.jpg",
+          "url": "images/hundljod_1970/medium/hundaljod-02-medium.jpg",
           "caption": {
             "en": "Dog with paper (Nýlistasafnið collection)",
             "is": "Hundur með pappír (safn Nýlistasafns)"
           },
-          "thumbnail": "images/hundaljod-1970/thumbs/hundaljod-02-thumb.jpg",
+          "thumbnail": "images/hundljod_1970/thumbs/hundaljod-02-thumb.jpg",
           "photographer": "Unknown",
           "year": "1970",
           "collection": "Nýlistasafnið (Reykjavík Art Museum)",
@@ -17670,6 +17677,8 @@
       },
       "year": 1969,
       "dimensions": "102 x 70 x 5 cm",
+      "thumbnail_number": "27",
+      "book_thumbnail_number": "27",
       "description": {
         "en": "A work by Magnús Pálsson from Unknown. This piece demonstrates his artistic exploration and creative development during this period.",
         "is": ""
@@ -17747,7 +17756,6 @@
             "en": "Retrospective exhibition, 2020",
             "is": "Yfirlitssýning, 2020"
           },
-          "thumbnail": "images/skyggnberdreyminnnaemur1969/thumbs/skyggnberdreyminnnaemur1969-spessi-09-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
         },
@@ -17757,7 +17765,6 @@
             "en": "Retrospective exhibition, 2020",
             "is": "Yfirlitssýning, 2020"
           },
-          "thumbnail": "images/skyggnberdreyminnnaemur1969/thumbs/skyggnberdreyminnnaemur1969-spessi-10-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
         },
@@ -17767,7 +17774,6 @@
             "en": "Retrospective exhibition, 2020",
             "is": "Yfirlitssýning, 2020"
           },
-          "thumbnail": "images/skyggnberdreyminnnaemur1969/thumbs/skyggnberdreyminnnaemur1969-spessi-11-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
         },
@@ -17777,7 +17783,6 @@
             "en": "Retrospective exhibition, 2020",
             "is": "Yfirlitssýning, 2020"
           },
-          "thumbnail": "images/skyggnberdreyminnnaemur1969/thumbs/skyggnberdreyminnnaemur1969-spessi-12-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
         }
@@ -18247,23 +18252,29 @@
       },
       "year": "1970",
       "dimensions": "10-50 x 31 x 21 cm",
+      "thumbnail_number": "31",
+      "book_thumbnail_number": "31",
+      "edition": {
+        "en": "series of 16 dogs, all different",
+        "is": "16 hunda sería, allir ólíkir"
+      },
       "description": {
         "en": "A series of 16 dog sculptures that progress from plaster to straw, usually displayed in a single line on a long table. In the artist's words: 'There are 16 dogs, usually shown in one line on a long table. In the book both front and hind views are given of each dog. I consider this to be a kinetic poem where each part gets its full meaning only in relationship to the whole, and in fact the smallest and most miserable objects have no meaning whatsoever except in this context, which at the time presented me with a nice problem of something as opposed to nothing.'",
         "is": "Verkröð 16 hundamynda sem þróast frá gifsi til hálms, venjulega sýndar í einni línu á löngum borði. Í orðum listamannsins: 'Það eru 16 hundar, venjulega sýndir í einni línu á löngum borði. Í bókinni eru bæði fram- og afturhlið hvers hunds. Ég tel þetta vera hreyfiljóð þar sem hver hluti fær fulla merkingu sína aðeins í tengslum við heildina, og í raun hafa minnstu og erfiðustu hlutir enga merkingu nema í þessu samhengi, sem á þeim tíma gaf mér fallegt vandamál um eitthvað á móti engu.'"
       },
       "images": [
         {
-          "url": "images\\hundljod_1970\\medium\\hundljod_1970-book-thumbnail-medium.jpg",
+          "url": "images/hundljod_1970/medium/hundljod_1970-book-thumbnail-medium.jpg",
           "caption": {
             "en": "Book thumbnail - Hundljóð (Dog Poem)",
             "is": "Smámynd úr bók - Hundljóð"
           },
-          "thumbnail": "images\\hundljod_1970\\thumbs\\hundljod_1970-book-thumbnail-medium.jpg",
+          "thumbnail": "images/hundljod_1970/thumbs/hundljod_1970-book-thumbnail-thumb.jpg",
           "photographer": "Book publication",
           "year": "1970"
         },
         {
-          "url": "images/hundaljod-1970/medium/hundaljod-lr-24-medium.jpg",
+          "url": "images/hundljod_1970/medium/hundaljod-lr-24-medium.jpg",
           "caption": {
             "en": "Hundljóð series overview",
             "is": "Hundljóð verkröð yfirlit"
@@ -18272,7 +18283,7 @@
           "year": "1970"
         },
         {
-          "url": "images/hundaljod-1970/medium/hundaljod-lr-25-medium.jpg",
+          "url": "images/hundljod_1970/medium/hundaljod-lr-25-medium.jpg",
           "caption": {
             "en": "Hundljóð series overview",
             "is": "Hundljóð verkröð yfirlit"
@@ -18281,7 +18292,7 @@
           "year": "1970"
         },
         {
-          "url": "images/hundaljod-1970/medium/hundaljod-lr-26-medium.jpg",
+          "url": "images/hundljod_1970/medium/hundaljod-lr-26-medium.jpg",
           "caption": {
             "en": "Hundljóð series overview",
             "is": "Hundljóð verkröð yfirlit"
@@ -18290,7 +18301,7 @@
           "year": "1970"
         },
         {
-          "url": "images/hundaljod-1970/medium/hundaljod-1970-spessi-07-medium.jpg",
+          "url": "images/hundljod_1970/medium/hundaljod-1970-spessi-07-medium.jpg",
           "caption": {
             "en": "Hundljóð dog 1/16 (mostly plaster)",
             "is": "Hundljóð hundur 1/16 (aðallega gifs)"
@@ -18299,7 +18310,7 @@
           "year": "1970"
         },
         {
-          "url": "images/hundaljod-1970/medium/hundaljod-1970-spessi-08-medium.jpg",
+          "url": "images/hundljod_1970/medium/hundaljod-1970-spessi-08-medium.jpg",
           "caption": {
             "en": "Hundljóð dog 2/16",
             "is": "Hundljóð hundur 2/16"
@@ -18308,7 +18319,7 @@
           "year": "1970"
         },
         {
-          "url": "images/hundaljod-1970/medium/hundaljod-1970-spessi-09-medium.jpg",
+          "url": "images/hundljod_1970/medium/hundaljod-1970-spessi-09-medium.jpg",
           "caption": {
             "en": "Hundljóð dog 3/16",
             "is": "Hundljóð hundur 3/16"
@@ -18317,7 +18328,7 @@
           "year": "1970"
         },
         {
-          "url": "images/hundaljod-1970/medium/hundaljod-1970-spessi-10-medium.jpg",
+          "url": "images/hundljod_1970/medium/hundaljod-1970-spessi-10-medium.jpg",
           "caption": {
             "en": "Hundljóð dog 4/16",
             "is": "Hundljóð hundur 4/16"
@@ -18326,7 +18337,7 @@
           "year": "1970"
         },
         {
-          "url": "images/hundaljod-1970/medium/hundaljod-1970-spessi-11-medium.jpg",
+          "url": "images/hundljod_1970/medium/hundaljod-1970-spessi-11-medium.jpg",
           "caption": {
             "en": "Hundljóð dog 5/16",
             "is": "Hundljóð hundur 5/16"
@@ -18335,7 +18346,7 @@
           "year": "1970"
         },
         {
-          "url": "images/hundaljod-1970/medium/hundaljod-1970-spessi-12-medium.jpg",
+          "url": "images/hundljod_1970/medium/hundaljod-1970-spessi-12-medium.jpg",
           "caption": {
             "en": "Hundljóð dog 6/16",
             "is": "Hundljóð hundur 6/16"
@@ -18344,7 +18355,7 @@
           "year": "1970"
         },
         {
-          "url": "images/hundaljod-1970/medium/hundaljod-1970-spessi-13-medium.jpg",
+          "url": "images/hundljod_1970/medium/hundaljod-1970-spessi-13-medium.jpg",
           "caption": {
             "en": "Hundljóð dog 7/16",
             "is": "Hundljóð hundur 7/16"
@@ -18353,7 +18364,7 @@
           "year": "1970"
         },
         {
-          "url": "images/hundaljod-1970/medium/hundaljod-1970-spessi-14-medium.jpg",
+          "url": "images/hundljod_1970/medium/hundaljod-1970-spessi-14-medium.jpg",
           "caption": {
             "en": "Hundljóð dog 8/16",
             "is": "Hundljóð hundur 8/16"
@@ -18362,7 +18373,7 @@
           "year": "1970"
         },
         {
-          "url": "images/hundaljod-1970/medium/hundaljod-1970-spessi-15-medium.jpg",
+          "url": "images/hundljod_1970/medium/hundaljod-1970-spessi-15-medium.jpg",
           "caption": {
             "en": "Hundljóð dog 9/16",
             "is": "Hundljóð hundur 9/16"
@@ -18371,7 +18382,7 @@
           "year": "1970"
         },
         {
-          "url": "images/hundaljod-1970/medium/hundaljod-1970-spessi-16-medium.jpg",
+          "url": "images/hundljod_1970/medium/hundaljod-1970-spessi-16-medium.jpg",
           "caption": {
             "en": "Hundljóð dog 10/16",
             "is": "Hundljóð hundur 10/16"
@@ -18380,7 +18391,7 @@
           "year": "1970"
         },
         {
-          "url": "images/hundaljod-1970/medium/hundaljod-1970-spessi-17-medium.jpg",
+          "url": "images/hundljod_1970/medium/hundaljod-1970-spessi-17-medium.jpg",
           "caption": {
             "en": "Hundljóð dog 11/16",
             "is": "Hundljóð hundur 11/16"
@@ -18389,7 +18400,7 @@
           "year": "1970"
         },
         {
-          "url": "images/hundaljod-1970/medium/hundaljod-1970-spessi-18-medium.jpg",
+          "url": "images/hundljod_1970/medium/hundaljod-1970-spessi-18-medium.jpg",
           "caption": {
             "en": "Hundljóð dog 12/16",
             "is": "Hundljóð hundur 12/16"
@@ -18398,7 +18409,7 @@
           "year": "1970"
         },
         {
-          "url": "images/hundaljod-1970/medium/hundaljod-1970-spessi-19-medium.jpg",
+          "url": "images/hundljod_1970/medium/hundaljod-1970-spessi-19-medium.jpg",
           "caption": {
             "en": "Hundljóð dog 13/16",
             "is": "Hundljóð hundur 13/16"
@@ -18407,7 +18418,7 @@
           "year": "1970"
         },
         {
-          "url": "images/hundaljod-1970/medium/hundaljod-1970-spessi-20-medium.jpg",
+          "url": "images/hundljod_1970/medium/hundaljod-1970-spessi-20-medium.jpg",
           "caption": {
             "en": "Hundljóð dog 14/16",
             "is": "Hundljóð hundur 14/16"
@@ -18416,7 +18427,7 @@
           "year": "1970"
         },
         {
-          "url": "images/hundaljod-1970/medium/hundaljod-1970-spessi-21-medium.jpg",
+          "url": "images/hundljod_1970/medium/hundaljod-1970-spessi-21-medium.jpg",
           "caption": {
             "en": "Hundljóð dog 15/16",
             "is": "Hundljóð hundur 15/16"
@@ -18425,7 +18436,7 @@
           "year": "1970"
         },
         {
-          "url": "images/hundaljod-1970/medium/hundaljod-1970-spessi-22-medium.jpg",
+          "url": "images/hundljod_1970/medium/hundaljod-1970-spessi-22-medium.jpg",
           "caption": {
             "en": "Hundljóð dog 16/16 (mostly straw)",
             "is": "Hundljóð hundur 16/16 (aðallega hálm)"

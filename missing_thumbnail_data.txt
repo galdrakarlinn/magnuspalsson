@@ -1,0 +1,79 @@
+Missing Data in Thumbnail Mapping
+================================================================================
+
+#33 - Gibsbörn (Plaster Children)
+  Title IS: Gibsbörn
+  Missing: materials_is
+
+#36 - Vasi (Vase)
+  Title IS: Vasi
+  Missing: materials_en
+
+#50 - Sekúndurnar þar til Sikorsky-þyrlan snertir (The Seconds until the Sikorsky Helicopter Touches Down)
+  Title IS: Sekúndurnar þar til Sikorsky-þyrlan snertir
+  Missing: materials_is
+
+#52 - wow-mom, good-boop; bum-mud; but-tub
+  Title IS: wow-mom, good-boop; bum-mud; but-tub
+  Missing: materials_is
+
+#53 - Tilfærsla rýmis með tveim persónum (Displacement of Space with Two People)
+  Title IS: Tilfærsla rýmis með tveimur persónum
+  Missing: materials_is, dimensions, dimensions_is
+
+#54 - duld blub, 6 pund pund 9
+  Title IS: duld blub, 6 pund pund 9
+  Missing: materials_is, location_is
+
+#61 - Minning Írafellsmóra (In Memory of the Ghost Móri of Írafell)
+  Title IS: Minning Írafellsmóra
+  Missing: dimensions, dimensions_is
+
+#68 - Sólskríkja, mús, kengúra (Bunting, Mouse, Kangaroo)
+  Title IS: Sólskríkja, mús, kengúra
+  Missing: materials_en, materials_is
+
+#69 - Barcarolle í Fís-dúr (Barcarolle in F sharp major)
+  Title IS: Barcarolle í Fís-dúr
+  Missing: materials_is, dimensions, dimensions_is
+
+#77 - Kennsla – geggjaðasta listgreinin (Teaching, the Craziest Form of Art)
+  Title IS: Kennsla – geggjaðasta listgreinin
+  Missing: materials_is, dimensions, dimensions_is
+
+#81 - The Moraga Legend
+  Title IS: 
+  Missing: title_is, dimensions, dimensions_is, location_is
+
+#82 - Mob Shop Dummy
+  Title IS: 
+  Missing: title_is, dimensions_is
+
+#88 - Legitimate Concrete Fart
+  Title IS: 
+  Missing: title_is, dimensions_is
+
+#121 - Grað og Bú (Horny and Farm)
+  Title IS: 
+  Missing: title_is, dimensions, dimensions_is
+
+#124 - Seeds of Aspidistra
+  Title IS: 
+  Missing: title_is, dimensions, dimensions_is
+
+#127 - Viðtöl um dauðann (Conversations about Death)
+  Title IS: 
+  Missing: title_is, dimensions, dimensions_is
+
+#129 - The Skinned Rabbit and Other Dreams
+  Title IS: 
+  Missing: title_is
+
+#132 - Foss (Waterfall)
+  Title IS: 
+  Missing: title_is, dimensions, dimensions_is
+
+#138 - Rainbow Clippings
+  Title IS: 
+  Missing: title_is, dimensions, dimensions_is
+
