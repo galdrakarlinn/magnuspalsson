@@ -18618,6 +18618,8 @@
       },
       "year": 1967,
       "dimensions": "~27 x 27 x 26 cm",
+      "thumbnail_number": "16",
+      "book_thumbnail_number": "16",
       "description": {
         "en": "",
         "is": "ekki vitað hvar. Mál: ~27 x 27 x 26 cm"
@@ -18660,7 +18662,7 @@
       "ownership": {
         "owner": "whereabouts unknown",
         "owner_en": "whereabouts unknown",
-        "owner_is": "eign listamannsins"
+        "owner_is": "ekki vitað hvar"
       }
     },
     {
@@ -18671,6 +18673,8 @@
       },
       "year": 1967,
       "dimensions": "~27 x 27 x 26 cm",
+      "thumbnail_number": "17",
+      "book_thumbnail_number": "17",
       "description": {
         "en": "",
         "is": "ekki vitað hvar. Mál: ~27 x 27 x 26 cm"
@@ -18696,24 +18700,24 @@
       "searchText": "miami beach miami beach 1967 book thumbnail #17 added",
       "materials": {
         "en": [
-          "cuboid of acrylic glass, mixed media"
+          "domed acrylic glass, mixed media"
         ],
         "is": [
-          "kassalaga akrýlgler, blönduð tækni"
+          "kúpt akrýlgler, blönduð tækni"
         ]
       },
       "medium": {
         "en": [
-          "cuboid of acrylic glass, mixed media"
+          "domed acrylic glass, mixed media"
         ],
         "is": [
-          "kassalaga akrýlgler, blönduð tækni"
+          "kúpt akrýlgler, blönduð tækni"
         ]
       },
       "ownership": {
         "owner": "whereabouts unknown",
         "owner_en": "whereabouts unknown",
-        "owner_is": "eign listamannsins"
+        "owner_is": "ekki vitað hvar"
       }
     },
     {
@@ -18724,6 +18728,8 @@
       },
       "year": 1967,
       "dimensions": "~25 x 25 cm",
+      "thumbnail_number": "19",
+      "book_thumbnail_number": "19",
       "description": {
         "en": "",
         "is": "ekki vitað hvar. Mál: 25 x 25 cm"
@@ -18749,46 +18755,48 @@
       "searchText": "untitled plaster sculpture án titils, gifsskúlptúrar 1967 book thumbnail #19 added",
       "materials": {
         "en": [
-          "plaster"
+          "plaster, paint"
         ],
         "is": [
-          "gibs"
+          "gips, málning"
         ]
       },
       "medium": {
         "en": [
-          "plaster"
+          "plaster, paint"
         ],
         "is": [
-          "gibs"
+          "gips, málning"
         ]
       },
       "ownership": {
         "owner": "whereabouts unknown",
         "owner_en": "whereabouts unknown",
-        "owner_is": "eign listamannsins"
+        "owner_is": "ekki vitað hvar"
       }
     },
     {
-      "id": "untitled-plaster-sculpture-1967",
+      "id": "untitled-plaster-sculpture-20-1967",
       "title": {
         "en": "Untitled plaster sculpture",
         "is": "Án titils, gifsskúlptúrar"
       },
       "year": 1967,
       "dimensions": "~20 x 25 cm",
+      "thumbnail_number": "20",
+      "book_thumbnail_number": "20",
       "description": {
         "en": "",
-        "is": "ekki vitað hvar. Mál: ~20 x 25 cm"
+        "is": ""
       },
       "images": [
         {
-          "url": "images\\untitled-plaster-sculpture-1967\\medium\\untitled-plaster-sculpture-1967-book-thumbnail-medium.jpg",
+          "url": "images/untitled-plaster-sculpture-20-1967/medium/untitled-plaster-sculpture-20-1967-book-thumbnail-medium.jpg",
           "caption": {
             "en": "Book thumbnail #20",
             "is": "Smámynd úr bók #20"
           },
-          "thumbnail": "images\\untitled-plaster-sculpture-1967\\thumbs\\untitled-plaster-sculpture-1967-book-thumbnail-thumb.jpg",
+          "thumbnail": "images/untitled-plaster-sculpture-20-1967/thumbs/untitled-plaster-sculpture-20-1967-book-thumbnail-thumb.jpg",
           "photographer": "Book publication",
           "year": "1967"
         }
@@ -18799,28 +18807,29 @@
       "category": [
         "sculpture"
       ],
-      "searchText": "untitled plaster sculpture án titils, gifsskúlptúrar 1967 book thumbnail #20 added",
       "materials": {
         "en": [
-          "plaster"
+          "plaster, paint"
         ],
         "is": [
-          "gibs"
+          "gips, málning"
         ]
       },
       "medium": {
         "en": [
-          "plaster"
+          "plaster, paint"
         ],
         "is": [
-          "gibs"
+          "gips, málning"
         ]
       },
       "ownership": {
         "owner": "whereabouts unknown",
         "owner_en": "whereabouts unknown",
-        "owner_is": "eign listamannsins"
-      }
+        "owner_is": "ekki vitað hvar"
+      },
+      "contentStatus": "draft",
+      "mediaStatus": "has images"
     },
     {
       "id": "eddic-games-for-everyone-part-i-and-ii-1979",
@@ -19191,6 +19200,62 @@
           "touche pen, paper"
         ]
       }
+    },
+    {
+      "id": "hairy-box-1967",
+      "title": {
+        "en": "Hairy box",
+        "is": "Loðinn kassi"
+      },
+      "year": 1967,
+      "dimensions": "~27 x 27 x 26 cm",
+      "thumbnail_number": "18",
+      "book_thumbnail_number": "18",
+      "description": {
+        "en": "",
+        "is": ""
+      },
+      "images": [
+        {
+          "url": "images/hairy-box-1967/medium/hairy-box-1967-book-thumbnail-medium.jpg",
+          "caption": {
+            "en": "Book thumbnail #18",
+            "is": "Smámynd úr bók #18"
+          },
+          "thumbnail": "images/hairy-box-1967/thumbs/hairy-box-1967-book-thumbnail-thumb.jpg",
+          "photographer": "Book publication",
+          "year": "1967"
+        }
+      ],
+      "tags": [
+        "book-thumbnail-added"
+      ],
+      "category": [
+        "sculpture"
+      ],
+      "materials": {
+        "en": [
+          "cuboid acrylic glass, mixed media"
+        ],
+        "is": [
+          "kassalaga akrýlgler, blönduð tækni"
+        ]
+      },
+      "medium": {
+        "en": [
+          "cuboid acrylic glass, mixed media"
+        ],
+        "is": [
+          "kassalaga akrýlgler, blönduð tækni"
+        ]
+      },
+      "ownership": {
+        "owner": "whereabouts unknown",
+        "owner_en": "whereabouts unknown",
+        "owner_is": "ekki vitað hvar"
+      },
+      "contentStatus": "draft",
+      "mediaStatus": "has images"
     }
   ],
   "exhibitions": [
