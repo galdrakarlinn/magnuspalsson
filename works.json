@@ -8,6 +8,8 @@
       },
       "year": "1966",
       "dimensions": "60 x 30 cm",
+      "thumbnail_number": "13",
+      "book_thumbnail_number": "13",
       "description": {
         "en": "",
         "is": ""
@@ -28,16 +30,14 @@
           "caption": {
             "en": "Camouflage - The Sunday of the head hunters, Ásmundarsalur 1968",
             "is": "Dulargervi - Sunnudagur hausaveiðimannanna, Ásmundarsalur 1968"
-          },
-          "thumbnail": "images/sunnudagur-hausaveidmannanna-1967/thumbs/sunnudagur-hausaveidmannanna-1967-01-thumb.jpg"
+          }
         },
         {
           "url": "images/sunnudagur-hausaveidmannanna-1967/medium/sunnudagur-hausaveidmannanna-1967-02-medium.jpg",
           "caption": {
             "en": "Camouflage - The Sunday of the head hunters, detail",
             "is": "Dulargervi - Sunnudagur hausaveiðimannanna, smáatriði"
-          },
-          "thumbnail": "images/sunnudagur-hausaveidmannanna-1967/thumbs/sunnudagur-hausaveidmannanna-1967-02-thumb.jpg"
+          }
         }
       ],
       "tags": [
@@ -57,7 +57,7 @@
       },
       "ownership": {
         "owner": "whereabouts unknown",
-        "owner_is": "týnt",
+        "owner_is": "ekki vitað hvar",
         "owner_en": "whereabouts unknown"
       },
       "contentStatus": "draft",
@@ -221,8 +221,7 @@
       "id": "at-blive-trukket-1989",
       "title": {
         "en": "To Be Pulled Up Over the Stomach or the Chest",
-        "is": "Að vera þrýst upp yfir magann eða bringuna",
-        "da": "At blive trukket op over maven eller brystet"
+        "is": "At blive trukket op over maven eller brystet"
       },
       "year": 1989,
       "dimensions": null,
@@ -234,8 +233,8 @@
         {
           "url": "images/at-blive-trukket-1989/medium/at-blive-trukket-1989-book-thumbnail-medium.png",
           "caption": {
-            "en": "Book thumbnail - To Be Pulled Up Over the Stomach or the Chest",
-            "is": "Smamynd ur bok - Að vera þrýst upp yfir magann eða bringuna"
+            "en": "Book thumbnail - Að vera þrýst upp yfir magann eða bringuna (To be Pulled up over the Stomach or the Chest)",
+            "is": "Smámynd úr bók - Að vera þrýst upp yfir magann eða bringuna"
           },
           "thumbnail": "images/at-blive-trukket-1989/thumbs/at-blive-trukket-1989-book-thumbnail-thumb.png",
           "photographer": "Book publication",
@@ -2036,11 +2035,13 @@
     {
       "id": "veggfodur-ferd-reise-1965",
       "title": {
-        "en": "Journey, Wallpaper",
-        "is": "Ferð Veggfóður  (Reise)"
+        "en": "Ferð, Veggfóður (Journey, Wallpaper)",
+        "is": "Ferð, Veggfóður"
       },
       "year": 1965,
       "dimensions": "five strips of 600 x 60.5 cm",
+      "thumbnail_number": "7",
+      "book_thumbnail_number": "7",
       "description": {
         "en": "Magnús Pálsson (b. 1929) actively participated in the avant-garde of Icelandic theater and visual arts in the 1960s and 1970s, collaborating with Dieter Roth and later the SÚM group. Magnús has had a significant influence on contemporary Icelandic art, particularly through his teaching at the Icelandic College of Arts and Crafts, where he and Hildur Hákonardóttir initiated the establishment of the new art department. Magnús represented Iceland at the Venice Biennale in visual arts in 1980. In 1994, a retrospective exhibition of his works was held at Kjarvalsstaðir. The original version of the work \"Ferð\" (Journey) is owned by the Living Art Museum but was recreated for Magnús Pálsson's exhibition at Kjarvalsstaðir in 1994. The work consists of 63 individual ink drawings joined together. The drawings are printed repeatedly, one over the other, onto long paper strips, creating a kind of wallpaper. The work is not least about the journey that the process of making it entails and the outcome, as each time it is made, the result is different. It is possible to connect the working method with another work in this room called \"Kál\" (Cabbage), where drawings are similarly joined together and printed.",
         "is": "Magnús Pálsson (f. 1929) tók virkan þátt í framúrstefnu íslenskrar leik- og myndlistar á 6. og 7. áratug 20. aldar og átti m.a. í farsælu samstarfi við Dieter Roth og síðar SÚM-hópinn. Magnús hefur haft rík áhrif á íslenska samtímalist, m.a. í gegnum kennslustörf sem hann sinnti um árabil, en hann átti, ásamt Hildi Hákonardóttur, frumkvæði að stofnun nýlistadeildar við Myndlista-og handíðaskóla Íslands. Magnús var fulltrúi Íslands á Feneyjatvíæringnum í myndlist 1980. Árið 1994 var sett upp yfirlitssýning á verkum hans á Kjarvalsstöðum. Frumgerð verksins Ferð er í eigu Nýlistasafnsins en var endurgert vegna sýningar Magnúsar Pálssonar að Kjarvalsstöðum 1994. Verkið er gert úr 63 stökum tússteikningum sem er skeytt saman. Teikningarnar eru prentaðar aftur og aftur og hver yfir aðra á langa pappírsörk svo úr verður til nokkurs konar veggfóður. Verkið snýst ekki síst um þá ferð sem vinnan við það felur í sér og útkomuna því að í hvert skipti sem það er gert er útkoman öðruvísi. Mögulegt er að tengja vinnuaðferð þess við annað verk í þessum sal sem kallast Kál þar sem teikningum er skeytt saman og þær prentaðar á svipaðan máta."
@@ -2049,7 +2050,7 @@
         {
           "url": "images/veggfodur-ferd-reise-1965/medium/veggfodur-ferd-reise-1965-book-thumbnail-medium.jpg",
           "caption": {
-            "en": "Book thumbnail - Ferð, Veggfóður (Journey, Wallpaper)",
+            "en": "Book thumbnail - Ferð, Veggfóður (Reise)",
             "is": "Smámynd úr bók - Ferð, Veggfóður"
           },
           "thumbnail": "images/veggfodur-ferd-reise-1965/thumbs/veggfodur-ferd-reise-1965-book-thumbnail-thumb.jpg",
@@ -2061,24 +2062,21 @@
           "caption": {
             "en": "Ferð",
             "is": ""
-          },
-          "thumbnail": "images/veggfodur-ferd-reise-1965/thumbs/veggfodur-ferd-reise-1965-01-thumb.jpg"
+          }
         },
         {
           "url": "images/veggfodur-ferd-reise-1965/medium/veggfodur-ferd-reise-1965-02-medium.jpg",
           "caption": {
             "en": "Veggfóður",
             "is": ""
-          },
-          "thumbnail": "images/veggfodur-ferd-reise-1965/thumbs/veggfodur-ferd-reise-1965-02-thumb.jpg"
+          }
         },
         {
           "url": "images/veggfodur-ferd-reise-1965/medium/veggfodur-ferd-reise-1965-03-medium.jpg",
           "caption": {
             "en": "Ásmundarsalur installation",
             "is": ""
-          },
-          "thumbnail": "images/veggfodur-ferd-reise-1965/thumbs/veggfodur-ferd-reise-1965-03-thumb.jpg"
+          }
         },
         {
           "url": "images/veggfodur-ferd-reise-1965/medium/veggfodur-ferd-reise-1965-spessi-04-medium.jpg",
@@ -2086,7 +2084,6 @@
             "en": "Retrospective exhibition, 2020",
             "is": "Yfirlitssýning, 2020"
           },
-          "thumbnail": "images/veggfodur-ferd-reise-1965/thumbs/veggfodur-ferd-reise-1965-spessi-04-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
         },
@@ -2096,7 +2093,6 @@
             "en": "Veggfóður Ferð at retrospective, Listasafn Reykjavíkur 2019",
             "is": "Veggfóður Ferð á yfirlitssýningu, Listasafn Reykjavíkur 2019"
           },
-          "thumbnail": "images/veggfodur-ferd-reise-1965/thumbs/veggfodur-ferd-lr-05-thumb.jpg",
           "year": "2019",
           "photographer": "Pétur Thomsen"
         }
@@ -2333,28 +2329,20 @@
       },
       "year": "1964",
       "dimensions": "25 x 25 x 7 cm",
+      "thumbnail_number": "5",
+      "book_thumbnail_number": "5",
       "description": {
         "en": "An early conceptual work featuring a time clock with the word 'NOW', exploring themes of time, presence, and temporality.",
         "is": ""
       },
       "images": [
         {
-          "url": "images/taem-time-clock-now-1964/medium/taem-time-clock-now-1964-book-thumbnail-medium.jpeg",
+          "url": "images/taem-time-clock-now-1964/medium/taem-time-clock-now-1964-book-thumbnail-a-medium.jpg",
           "caption": {
-            "en": "Book thumbnail - Tæm (Time)",
-            "is": "Smámynd úr bók - Tæm"
+            "en": "Tæm (Time)",
+            "is": "Tæm"
           },
-          "thumbnail": "images/taem-time-clock-now-1964/thumbs/taem-time-clock-now-1964-book-thumbnail-thumb.jpeg",
-          "photographer": "Book publication",
-          "year": "1964"
-        },
-        {
-          "url": "images/taem-time-clock-now-1964/medium/taem-time-clock-now-1964-book-thumbnail-medium.jpeg",
-          "caption": {
-            "en": "Book thumbnail - Tæm (Time)",
-            "is": "Smámynd úr bók - Tæm"
-          },
-          "thumbnail": "images/taem-time-clock-now-1964/thumbs/taem-time-clock-now-1964-book-thumbnail-thumb.jpeg",
+          "thumbnail": "images/taem-time-clock-now-1964/thumbs/taem-time-clock-now-1964-book-thumbnail-a-thumb.jpg",
           "photographer": "Book publication",
           "year": "1964"
         },
@@ -2363,24 +2351,21 @@
           "caption": {
             "en": "Time clock with 'NOW' - front view",
             "is": ""
-          },
-          "thumbnail": "images/taem-time-clock-now-1964/thumbs/taem-time-clock-now-1964-01-thumb.jpg"
+          }
         },
         {
           "url": "images/taem-time-clock-now-1964/medium/taem-time-clock-now-1964-02-medium.jpg",
           "caption": {
             "en": "Time clock mounted on wall",
             "is": ""
-          },
-          "thumbnail": "images/taem-time-clock-now-1964/thumbs/taem-time-clock-now-1964-02-thumb.jpg"
+          }
         },
         {
           "url": "images/taem-time-clock-now-1964/medium/taem-time-clock-now-1964-03-medium.jpg",
           "caption": {
             "en": "Detail view",
             "is": ""
-          },
-          "thumbnail": "images/taem-time-clock-now-1964/thumbs/taem-time-clock-now-1964-03-thumb.jpg"
+          }
         },
         {
           "url": "images/taem-time-clock-now-1964/medium/taem-time-clock-now-1964-04-medium.jpg",
@@ -2388,7 +2373,6 @@
             "en": "NOW at retrospective, Listasafn Reykjavíkur 2020",
             "is": "NOW á yfirlitssýningu, Listasafn Reykjavíkur 2020"
           },
-          "thumbnail": "images/taem-time-clock-now-1964/thumbs/taem-time-clock-now-1964-04-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
         },
@@ -2398,7 +2382,6 @@
             "en": "Retrospective exhibition, 2020",
             "is": "Yfirlitssýning, 2020"
           },
-          "thumbnail": "images/taem-time-clock-now-1964/thumbs/taem-time-clock-now-1964-spessi-05-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
         }
@@ -2563,46 +2546,28 @@
     {
       "id": "tarnung-camoflas-tros-1962",
       "title": {
-        "en": "Camouflage, Tros, Tarnung",
-        "is": "Dulargervi, Tros, Tarnung"
+        "en": "Dulargerfi, Tros (Camouflage, Tarnung)",
+        "is": "Dulargerfi, Tros"
       },
       "alternativeTitles": {
         "de": "Tarnung"
       },
       "year": 1962,
       "dimensions": "57 x 27 x 20.5 cm",
+      "thumbnail_number": "1",
+      "book_thumbnail_number": "1",
       "description": {
         "en": "Camouflage work exploring themes of concealment and visual deception.",
         "is": ""
       },
       "images": [
         {
-          "url": "images/tarnung-camoflas-tros-1962/medium/tarnung-camoflas-tros-1962-book-thumbnail-medium.jpg",
+          "url": "images/tarnung-camoflas-tros-1962/medium/tarnung-camoflas-tros-1962-book-thumbnail-a-medium.jpg",
           "caption": {
-            "en": "Book thumbnail - Dulargerfi, Tros (Camouflage, Tarnung)",
-            "is": "Smámynd úr bók - Dulargerfi, Tros"
+            "en": "Dulargerfi, Tros (Camouflage, Tarnung)",
+            "is": "Dulargerfi, Tros"
           },
-          "thumbnail": "images/tarnung-camoflas-tros-1962/thumbs/tarnung-camoflas-tros-1962-book-thumbnail-thumb.jpg",
-          "photographer": "Book publication",
-          "year": "1962"
-        },
-        {
-          "url": "images/tarnung-camoflas-tros-1962/medium/tarnung-camoflas-tros-1962-book-thumbnail-medium.jpg",
-          "caption": {
-            "en": "Book thumbnail - Dulargerfi, Tros (Camouflage, Tarnung)",
-            "is": "Smámynd úr bók - Dulargerfi, Tros"
-          },
-          "thumbnail": "images/tarnung-camoflas-tros-1962/thumbs/tarnung-camoflas-tros-1962-book-thumbnail-thumb.jpg",
-          "photographer": "Book publication",
-          "year": "1962"
-        },
-        {
-          "url": "images/tarnung-camoflas-tros-1962/medium/tarnung-camoflas-tros-1962-book-thumbnail-medium.jpg",
-          "caption": {
-            "en": "Book thumbnail - Dulargerfi, Tros (Camouflage, Tarnung)",
-            "is": "Smámynd úr bók - Dulargerfi, Tros"
-          },
-          "thumbnail": "images/tarnung-camoflas-tros-1962/thumbs/tarnung-camoflas-tros-1962-book-thumbnail-thumb.jpg",
+          "thumbnail": "images/tarnung-camoflas-tros-1962/thumbs/tarnung-camoflas-tros-1962-book-thumbnail-a-thumb.jpg",
           "photographer": "Book publication",
           "year": "1962"
         },
@@ -2611,16 +2576,14 @@
           "caption": {
             "en": "Tarnung detail",
             "is": ""
-          },
-          "thumbnail": "images/tarnung-camoflas-tros-1962/thumbs/tarnung-camoflas-tros-1962-01-thumb.jpg"
+          }
         },
         {
           "url": "images/tarnung-camoflas-tros-1962/medium/tarnung-camoflas-tros-1962-02-medium.jpg",
           "caption": {
             "en": "Tros",
             "is": ""
-          },
-          "thumbnail": "images/tarnung-camoflas-tros-1962/thumbs/tarnung-camoflas-tros-1962-02-thumb.jpg"
+          }
         }
       ],
       "tags": [
@@ -2661,10 +2624,10 @@
     {
       "id": "the-offs-1994",
       "title": {
-        "en": "The Offs",
-        "is": "The Offs"
+        "en": "The Offs: A Play in Two Acts",
+        "is": "The Offs: Leikrit í tveimur þáttum"
       },
-      "year": 1994,
+      "year": 1983,
       "dimensions": "32 x 24 cm",
       "description": {
         "en": "A play in two acts, originally created as a sound work and performed by four voices (Michael Fraser, Frances Cowan, Kathryn Mearns, Jón Árnason) for the sound sculpture The Moraga Legend (1985) at Henie-Onstad Kunstsenter in Norway. Later published as a book in 1993/1994.",
@@ -3353,8 +3316,11 @@
         "en": "Pappírsást (Paper Love)",
         "is": "Pappírsást"
       },
-      "year": "1965",
+      "year": "1965-1966",
       "dimensions": "62.5 x 31.5 cm",
+      "thumbnail_number": "10",
+      "book_thumbnail_number": "10",
+      "edition": "sería af 4 verkum tillögur að nöfnum: Mannkynssaga handa byrjendum, Ástir læknisins og hjúkrunarkonunnar",
       "description": {
         "en": "Magnús's first book work, created in 1966 before most artists - Icelandic or international - had begun working with artist books. Pappírsást is a sculptural bookwork in 4 copies, each a variation on the same concept. In one copy, the first page was folded over the irregularities of the cover page, then the next page folded over the first, and so on until the irregularities flattened out.\n\nBookwork. Positive and negative space. Each page conforms to the distorted shape of the adjacent page.\n\nThe interplay between the space delimited by the form of the object (internal space) and the space outside the object which the object shapes and delimits (external space). Both types of space belong to the same, continuous space.\n\nReference: Gunnar Harðarson, \"Trönurnar fljúga - Um bókagerð íslenskra myndlistarmanna\", Tímarit Máls og menningar, 1985.",
         "is": "Fyrsta bókverk Magnúsar, frá 1966, þ.e.a.s. áður en meginþorri listamanna, erlendra sem innlendra, var tekinn til við bókagerð. Pappírsást er einskonar skúlptúrverk í 4 eintökum, sem hvert er tilbrigði við sömu hugmynd. Eitt eintakið var t.d. gert þannig að fyrsta blað bókarinnar var brotið yfir ójöfnur á kápublaðinu og næsta blað síðan brotið við fyrsta blaðið og svo koll af kolli uns ójöfnunar flöttust út.\n\nBókverk.  Jákvætt (pósitíft) og neikvætt rými.  Hver síða lagar sig að afmynduðu formi nærliggjandi síðu. \nSamspil þess rýmis sem afmarkast af formi hlutarins (innra rými) og þess rýmis sem er utan hlutarins en sem hluturinn formar og afmarkar (ytra rými). Báðar tegundir rýmis teljast til sama, samfellda rýmisins.\n\nHeimild: Gunnar Harðarson, \"Trönurnar fljúga - Um bókagerð íslenskra myndlistarmanna\", Tímarit Máls og menningar, 1985."
@@ -3463,6 +3429,8 @@
       },
       "year": "1966",
       "dimensions": "27 x 27 x 26 cm",
+      "thumbnail_number": "14",
+      "book_thumbnail_number": "14",
       "description": {
         "en": "A work by Magnús Pálsson from 1966. This piece demonstrates his artistic exploration and creative development during this period.",
         "is": ""
@@ -3664,6 +3632,8 @@
       },
       "year": "1965",
       "dimensions": "49 x 49 x 13 cm",
+      "thumbnail_number": "8",
+      "book_thumbnail_number": "8",
       "description": {
         "en": "",
         "is": ""
@@ -3685,7 +3655,6 @@
             "en": "Retrospective exhibition, 2020",
             "is": "Yfirlitssýning, 2020"
           },
-          "thumbnail": "images/ready_made/thumbs/ready_made-spessi-01-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
         }
@@ -3726,10 +3695,10 @@
     {
       "id": "segdu_ekki_nei_segdu_kannski",
       "title": {
-        "en": "Don't say no, say maybe",
-        "is": "Segðu ekki nei, segðu kannski"
+        "en": "Orðaveggur (Wall of Words)",
+        "is": "Orðaveggur"
       },
-      "year": null,
+      "year": 1977,
       "dimensions": null,
       "description": {
         "en": "",
@@ -3737,14 +3706,14 @@
       },
       "images": [
         {
-          "url": "images/segdu_ekki_nei_segdu_kannski/medium/segdu_ekki_nei_segdu_kannski-book-thumbnail-medium.JPG",
+          "url": "images/segdu_ekki_nei_segdu_kannski/medium/segdu_ekki_nei_segdu_kannski-book-thumbnail-a-medium.jpg",
           "caption": {
-            "en": "Book thumbnail #62",
-            "is": "Smamynd ur bok #62"
+            "en": "Book thumbnail - Orðaveggur (Wall of Words)",
+            "is": "Smámynd úr bók - Orðaveggur"
           },
-          "thumbnail": "images/segdu_ekki_nei_segdu_kannski/thumbs/segdu_ekki_nei_segdu_kannski-book-thumbnail-thumb.JPG",
+          "thumbnail": "images/segdu_ekki_nei_segdu_kannski/thumbs/segdu_ekki_nei_segdu_kannski-book-thumbnail-a-thumb.jpg",
           "photographer": "Book publication",
-          "year": ""
+          "year": "1977"
         },
         {
           "url": "images/segdu_ekki_nei_segdu_kannski/medium/segdu_ekki_nei_segdu_kannski-spessi-01-medium.jpg",
@@ -4128,46 +4097,46 @@
         "en": "Untitled",
         "is": "Án titils"
       },
-      "year": "1963",
-      "dimensions": "~ 91 x 101 cm",
+      "year": "1963-1965",
+      "dimensions": "91 x 101 cm",
+      "thumbnail_number": "3",
+      "book_thumbnail_number": "3",
+      "edition": "only 1 known",
       "description": {
         "en": "",
         "is": ""
       },
       "images": [
         {
-          "url": "images/an_titils_gerdur_1963_66/medium/an_titils_gerdur_1963_66-book-thumbnail-medium.jpg",
+          "url": "images/an_titils_gerdur_1963_66/medium/an_titils_gerdur_1963_66-book-thumbnail-a-medium.jpg",
           "caption": {
-            "en": "Book thumbnail #3",
-            "is": "Smamynd ur bok #3"
+            "en": "Untitled",
+            "is": "Án titils"
           },
-          "thumbnail": "images/an_titils_gerdur_1963_66/thumbs/an_titils_gerdur_1963_66-book-thumbnail-thumb.jpg",
+          "thumbnail": "images/an_titils_gerdur_1963_66/thumbs/an_titils_gerdur_1963_66-book-thumbnail-a-thumb.jpg",
           "photographer": "Book publication",
-          "year": ""
+          "year": "1963-1965"
         },
         {
-          "url": "images/an-titils-gerdur/medium/an-titils-gerdur-01-medium.jpg",
+          "url": "images/an_titils_gerdur_1963_66/medium/an-titils-gerdur-01-medium.jpg",
           "caption": {
             "en": "detail view",
             "is": "nánari mynd"
-          },
-          "thumbnail": "images/an-titils-gerdur/thumbs/an-titils-gerdur-01-thumb.jpg"
+          }
         },
         {
-          "url": "images/an-titils-gerdur/medium/an-titils-gerdur-02-medium.jpg",
+          "url": "images/an_titils_gerdur_1963_66/medium/an-titils-gerdur-02-medium.jpg",
           "caption": {
             "en": "at Gerður's home",
             "is": "heima hjá Gerði"
-          },
-          "thumbnail": "images/an-titils-gerdur/thumbs/an-titils-gerdur-02-thumb.jpg"
+          }
         },
         {
-          "url": "images/an-titils-gerdur/medium/an-titils-gerdur-03-medium.jpg",
+          "url": "images/an_titils_gerdur_1963_66/medium/an-titils-gerdur-03-medium.jpg",
           "caption": {
             "en": "at Gerður's home (close-up)",
             "is": "heima hjá Gerði (nánari)"
-          },
-          "thumbnail": "images/an-titils-gerdur/thumbs/an-titils-gerdur-03-thumb.jpg"
+          }
         }
       ],
       "tags": [
@@ -4191,7 +4160,7 @@
       "series": "kál",
       "contentStatus": "draft",
       "mediaStatus": "images complete",
-      "thumbnail": "images/an-titils-gerdur/thumbs/an-titils-gerdur-01-thumb.jpg",
+      "thumbnail": "images/an_titils_gerdur_1963_66/thumbs/an-titils-gerdur-01-thumb.jpg",
       "medium": {
         "en": [
           "print"
@@ -4208,8 +4177,8 @@
       "id": "myrkur-darkness-solskin-photos-1977-1977",
       "contentStatus": "needs review",
       "title": {
-        "en": "Darkness / Sunlight",
-        "is": "Myrkur / Sólskin"
+        "en": "Myrkur (Darkness)",
+        "is": "Myrkur"
       },
       "year": 1977,
       "dimensions": "21 x 30 x 25 cm",
@@ -4470,8 +4439,8 @@
     {
       "id": "motun-lands-askja-2010-2010",
       "title": {
-        "en": "Shaping of Land",
-        "is": "Mótun Lands  / Sköpun Lands"
+        "en": "Sköpun (Mótun) lands (Creation of Land)",
+        "is": "Sköpun (Mótun) lands"
       },
       "year": 2010,
       "dimensions": "11 x 3.3 m",
@@ -5073,11 +5042,14 @@
     {
       "id": "kal_series_1963_66",
       "title": {
-        "en": "Cabbage",
-        "is": "Kál"
+        "en": "Kál (Cabbage Series)",
+        "is": "Kál sería"
       },
       "year": "1963-66",
-      "dimensions": "91 x 101 cm (each / hvert)",
+      "dimensions": "91 x 101 cm",
+      "thumbnail_number": "4",
+      "book_thumbnail_number": "4",
+      "edition": "series of 40, 4 different designs",
       "description": {
         "en": "Series of large-scale silkscreen prints with hand-applied watercolour, produced in London 1963–66. The series consists of four main works (Kál I–IV) plus a fifth negative version and an untitled variant (at Gerður). Each print exists in multiple copies, individually hand-coloured, giving each copy a unique character. The prints were made using silk screens at Kelpra Studio in London with master printer Chris Prater.",
         "is": "Sería stórra silkiprentverka með handmáluðum vatnslitum, unnin í London 1963–66. Serían samanstendur af fjórum aðalverkum (Kál I–IV) auk fimmtu neikvæðrar útgáfu og ónefndrar afbrigðis (hjá Gerði). Hvert prent er til í mörgum eintökum, hvert um sig handlitað, sem gefur hverju eintaki sérstöðu. Prentin voru gerð með silkiþrykkjum hjá Kelpra Studio í London með meistara prentara Chris Prater."
@@ -5094,58 +5066,49 @@
           "year": "2020"
         },
         {
-          "url": "images/kal-1-1963/medium/kal-1-photo-15-medium.jpg",
+          "url": "images/kal_series_1963_66/medium/kal_series_1963_66-book-thumbnail-a-medium.jpg",
           "caption": {
-            "en": "three Kál works at Pétur Arason",
-            "is": "þrjú Kál verk hjá Pétri Arasyni"
+            "en": "Kál 1 (Cabbage 1)",
+            "is": "Kál 1"
           },
-          "thumbnail": "images/kal-1-1963/thumbs/kal-1-photo-15-thumb.jpg"
-        },
-        {
-          "url": "images/kal-1-1963/medium/kal-1-photo-16-medium.jpg",
-          "caption": {
-            "en": "at Listháskóli Íslands, January 2017",
-            "is": "í Listaháskóla Íslands, janúar 2017"
-          },
-          "thumbnail": "images/kal-1-1963/thumbs/kal-1-photo-16-thumb.jpg"
-        },
-        {
-          "url": "images/kal-1-1963/medium/kal-1-photo-17-medium.jpg",
-          "caption": {
-            "en": "at Listháskóli Íslands, January 2017",
-            "is": "í Listaháskóla Íslands, janúar 2017"
-          },
-          "thumbnail": "images/kal-1-1963/thumbs/kal-1-photo-17-thumb.jpg"
-        },
-        {
-          "url": "images/kal_series_1963_66/medium/kal_series_1963_66-book-thumbnail-1-medium.jpg",
-          "caption": {
-            "en": "Book thumbnail - Kál 1 (Cabbage 1)",
-            "is": "Smámynd úr bók - Kál 1"
-          },
-          "thumbnail": "images/kal_series_1963_66/thumbs/kal_series_1963_66-book-thumbnail-1-thumb.jpg",
           "photographer": "Book publication",
-          "year": "1963"
+          "year": "1963-66"
         },
         {
-          "url": "images/kal_series_1963_66/medium/kal_series_1963_66-book-thumbnail-2-medium.jpg",
+          "url": "images/kal_series_1963_66/medium/kal_series_1963_66-book-thumbnail-b-medium.jpg",
           "caption": {
-            "en": "Book thumbnail - Kál 2 (Cabbage 2)",
-            "is": "Smámynd úr bók - Kál 2"
+            "en": "Kál 2 (Cabbage 2)",
+            "is": "Kál 2"
           },
-          "thumbnail": "images/kal_series_1963_66/thumbs/kal_series_1963_66-book-thumbnail-2-thumb.jpg",
           "photographer": "Book publication",
-          "year": "1963"
+          "year": "1963-66"
         },
         {
-          "url": "images/kal_series_1963_66/medium/kal_series_1963_66-book-thumbnail-3-medium.JPG",
+          "url": "images/kal_series_1963_66/medium/kal_series_1963_66-book-thumbnail-c-medium.jpg",
           "caption": {
-            "en": "Book thumbnail - Kál 3 (Cabbage 3)",
-            "is": "Smámynd úr bók - Kál 3"
+            "en": "Kál 3 (Cabbage 3)",
+            "is": "Kál 3"
           },
-          "thumbnail": "images/kal_series_1963_66/thumbs/kal_series_1963_66-book-thumbnail-3-thumb.JPG",
           "photographer": "Book publication",
-          "year": "1963"
+          "year": "1963-66"
+        },
+        {
+          "url": "images/kal_series_1963_66/medium/kal_series_1963_66-book-thumbnail-d-medium.jpg",
+          "caption": {
+            "en": "Kál 4 (Cabbage 4)",
+            "is": "Kál 4"
+          },
+          "photographer": "Book publication",
+          "year": "1963-66"
+        },
+        {
+          "url": "images/kal-5-negative-made-1966-printed-2018-1966/medium/kal-01-medium.jpg",
+          "caption": {
+            "en": "Kál 5 (Cabbage 5) - negative version",
+            "is": "Kál 5 - neikvæð útgáfa"
+          },
+          "photographer": "Book publication",
+          "year": "1966"
         }
       ],
       "tags": [
@@ -5192,6 +5155,57 @@
         "print",
         "painting"
       ]
+    },
+    {
+      "id": "kal-1-1963",
+      "title": {
+        "en": "Kál 1 (Cabbage 1)",
+        "is": "Kál 1"
+      },
+      "year": "1963-66",
+      "dimensions": "91 x 101 cm",
+      "description": {
+        "en": "Part of the Kál (Cabbage) series. Silkscreen print with hand-applied watercolour.",
+        "is": "Hluti af Kál seríunni. Silkiþrykk með handmáluðum vatnslitum."
+      },
+      "images": [
+        {
+          "url": "images/kal-1-1963/medium/kal-1-photo-01-medium.jpg",
+          "caption": {
+            "en": "Kál 1",
+            "is": "Kál 1"
+          },
+          "thumbnail": "images/kal-1-1963/thumbs/kal-1-photo-01-thumb.jpg"
+        }
+      ],
+      "tags": [
+        "print",
+        "series"
+      ],
+      "exhibitions": [],
+      "materials": {
+        "en": [
+          "silkscreen print, watercolour"
+        ],
+        "is": [
+          "silkiþrykk, vatnslitir"
+        ]
+      },
+      "medium": {
+        "en": [
+          "print"
+        ],
+        "is": [
+          "prent"
+        ]
+      },
+      "ownership": {
+        "owner": "private collections and the artist",
+        "owner_is": "einkasöfn og listamaðurinn",
+        "owner_en": "private collections and the artist"
+      },
+      "contentStatus": "ready for review",
+      "mediaStatus": "images draft"
     },
     {
       "id": "kal-2-1964",
@@ -6831,8 +6845,8 @@
     {
       "id": "nott-i-london-2000",
       "title": {
-        "en": "Night in London – As If a Continuation of Clutch Disc",
-        "is": "Nótt í London – svo sem eins og í framhaldi af Kúplingsdiski"
+        "en": "Nótt í London (Night in London)",
+        "is": "Nótt í London"
       },
       "year": 2000,
       "dimensions": "7 × 11 cm (cassette)",
@@ -7718,105 +7732,94 @@
     {
       "id": "bestu_stykkin",
       "title": {
-        "en": "The best peices",
+        "en": "Bestu stykkin, Frúöld (The Best Pieces)",
         "is": "Bestu stykkin, Frúöld"
       },
       "year": 1965,
       "dimensions": "11 x 80 x 55, 145 x 66 x 33, 103 x 54 x 30 cm",
+      "thumbnail_number": "6",
+      "book_thumbnail_number": "6",
       "description": {
         "en": "Three surviving sculptures from a larger anti-art series of cloth figures called Frúöld, created in 1965 and exhibited at Magnús Pálsson's debut solo exhibition at Ásmundarsalur in 1967. Made by stuffing old cloths with paper, stiffening with glue and paint until hard, then removing the paper so the cloth figures could stand like empty skins. Created in the artist's Hvarf garage studio during 1965-1967, a converted rural space that was documented in October 1967 before being destroyed by fire. The ironic titles (allegedly suggested by Dieter Roth) were inversely related to their visual appeal - the most miserable-looking was called 'The best piece,' with titles descending in flattery as the works became more visually interesting. The Frúöld were not well received; the public called them ugly and idiotic, questioning Pálsson's sanity. In response, he gathered the remaining pieces, piled them under the stairway to SÚM exhibition space on Vatnsstígur, poured concrete over them, and let them decompose. Only three survive in the Living Art Museum collection. The work exemplifies Pálsson's anti-art philosophy - childishly simple in concept, executed without traditional artistry, and deliberately unaesthetic, challenging Icelandic art's boundaries alongside contemporaneous provocations like the rye bread pile on Skólavörðuholt and SÚM's infamous hay bale. (Source: Kjarvalstaðir catalogue, 1994)",
         "is": "Three surviving sculptures from a larger anti-art series of cloth figures called Frúöld, created in 1965 and exhibited at Magnús Pálsson's debut solo exhibition at Ásmundarsalur in 1967. Made by stuffing old cloths with paper, stiffening with glue and paint until hard, then removing the paper so the cloth figures could stand like empty skins. Created in the artist's Hvarf garage studio during 1965-1967, a converted rural space that was documented in október 1967 before being destroyed by fire. The ironic titles (allegedly suggested by Dieter Roth) were inversely related to their visual appeal - the most miserable-looking was called 'The best piece,' with titles descending in flattery as the works became more visually interesting. The Frúöld were not well received; the public called them ugly and idiotic, questioning Pálsson's sanity. In response, he gathered the remaining pieces, piled them under the stairway to SÚM exhibition space on Vatnsstígur, poured concrete over them, and let them decompose. Only three survive in the Living Art Museum collection. The work exemplifies Pálsson's anti-art philosophy - childishly simple in concept, executed without traditional artistry, and deliberately unaesthetic, challenging Icelandic art's boundaries alongside contemporaneous provocations like the rye bread pile on Skólavörðuholt and SÚM's infamous hay bale. (Source: Kjarvalstaðir catalogue, 1994)"
       },
       "images": [
         {
-          "url": "images/bestu_stykkin/medium/bestu_stykkin-book-thumbnail-medium.jpeg",
+          "url": "images/bestu_stykkin/medium/bestu_stykkin-book-thumbnail-medium.jpg",
           "caption": {
             "en": "Book thumbnail - Bestu stykkin, Frúöld (The Best Pieces)",
             "is": "Smámynd úr bók - Bestu stykkin, Frúöld"
           },
-          "thumbnail": "images/bestu_stykkin/thumbs/bestu_stykkin-book-thumbnail-thumb.jpeg",
+          "thumbnail": "images/bestu_stykkin/thumbs/bestu_stykkin-book-thumbnail-thumb.jpg",
           "photographer": "Book publication",
           "year": "1965"
         },
         {
-          "url": "images/bestu_stykkin/medium/bestu_stykkin-book-thumbnail-medium.jpeg",
-          "caption": {
-            "en": "Book thumbnail - Bestu stykkin, Frúöld (The Best Pieces)",
-            "is": "Smámynd úr bók - Bestu stykkin, Frúöld"
-          },
-          "thumbnail": "images/bestu_stykkin/thumbs/bestu_stykkin-book-thumbnail-thumb.jpeg",
-          "photographer": "Book publication",
-          "year": "1965"
-        },
-        {
-          "url": "images/bestu-stykkin/medium/bestu-stykkin-1969-medium.jpg",
+          "url": "images/bestu_stykkin/medium/bestu-stykkin-1969-medium.jpg",
           "caption": {
             "en": "Bestu Stykkin 1969",
             "is": ""
           }
         },
         {
-          "url": "images/bestu-stykkin/medium/bestu-stykkin-detail-2-medium.jpg",
+          "url": "images/bestu_stykkin/medium/bestu-stykkin-detail-2-medium.jpg",
           "caption": {
             "en": "Bestu Stykkin Detail 2",
             "is": ""
           }
         },
         {
-          "url": "images/bestu-stykkin/medium/bestu-stykkin-installation-medium.jpg",
+          "url": "images/bestu_stykkin/medium/bestu-stykkin-installation-medium.jpg",
           "caption": {
             "en": "Bestu Stykkin Installation",
             "is": ""
           }
         },
         {
-          "url": "images/bestu-stykkin/medium/fruold_1965-medium.jpg",
+          "url": "images/bestu_stykkin/medium/fruold_1965-medium.jpg",
           "caption": {
             "en": "Fruold 1965",
             "is": ""
           }
         },
         {
-          "url": "images/bestu-stykkin/medium/menchenhoopje_A_1969-medium.jpg",
+          "url": "images/bestu_stykkin/medium/menchenhoopje_A_1969-medium.jpg",
           "caption": {
             "en": "Menchenhoopje A 1969",
             "is": ""
           }
         },
         {
-          "url": "images/bestu-stykkin/medium/menchenhoopje_B_gallerisúm_1969-medium.jpg",
+          "url": "images/bestu_stykkin/medium/menchenhoopje_B_gallerisúm_1969-medium.jpg",
           "caption": {
             "en": "Menchenhoopje B Gallerisúm 1969",
             "is": ""
           }
         },
         {
-          "url": "images/bestu-stykkin/medium/bestu-stykkin-spessi-1970-medium.jpg",
+          "url": "images/bestu_stykkin/medium/bestu-stykkin-spessi-1970-medium.jpg",
           "caption": {
             "en": "Retrospective exhibition, 2020",
             "is": "Yfirlitssýning, 2020"
           },
-          "thumbnail": "images/bestu-stykkin/thumbs/bestu-stykkin-spessi-1970-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
         },
         {
-          "url": "images/bestu-stykkin/medium/bestu-stykkin-spessi-1971-medium.jpg",
+          "url": "images/bestu_stykkin/medium/bestu-stykkin-spessi-1971-medium.jpg",
           "caption": {
             "en": "Retrospective exhibition, 2020",
             "is": "Yfirlitssýning, 2020"
           },
-          "thumbnail": "images/bestu-stykkin/thumbs/bestu-stykkin-spessi-1971-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
         },
         {
-          "url": "images/bestu-stykkin/medium/bestu-stykkin-spessi-1972-medium.jpg",
+          "url": "images/bestu_stykkin/medium/bestu-stykkin-spessi-1972-medium.jpg",
           "caption": {
             "en": "Retrospective exhibition, 2020",
             "is": "Yfirlitssýning, 2020"
           },
-          "thumbnail": "images/bestu-stykkin/thumbs/bestu-stykkin-spessi-1972-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
         }
@@ -10770,11 +10773,13 @@
     {
       "id": "dulargervi_malnigarbakki_camouflage_1966",
       "title": {
-        "en": "Camouflage paint tray",
-        "is": "Dulargervi Málnigarbakki"
+        "en": "Dulargerfi (Camouflage)",
+        "is": "Dulargerfi"
       },
       "year": 1966,
       "dimensions": "50 x 30 cm",
+      "thumbnail_number": "12",
+      "book_thumbnail_number": "12",
       "description": {
         "en": "PLACEHOLDER: Early work from 1966 exploring camouflage themes at Malnigarbakki. This entry needs review and completion by assistant - please add proper description, exhibition details, and context for this camouflage work.",
         "is": ""
@@ -10791,7 +10796,7 @@
           "year": ""
         },
         {
-          "url": "images/dulargervi-malnigarbakki-camouflage-1966/medium/dulargervi-malnigarbakki-camouflage-1966-01-medium.jpg",
+          "url": "images/dulargervi_malnigarbakki_camouflage_1966/medium/dulargervi_malnigarbakki_camouflage_1966-01-medium.jpg",
           "caption": {
             "en": "Dulargervi Katrín G. documentation [NEEDS REVIEW]",
             "is": ""
@@ -10830,11 +10835,8 @@
       "searchText": "dulargervi malnigarbakki camouflage early work 1966 magnús pálsson placeholder needs review book thumbnail added",
       "ownership": {
         "owner": "private collection",
-        "owner_is": "einkaeign",
-        "owner_en": "private collection",
-        "url": "https://www.listasafn.is/list/safneign/li-12155/",
-        "catalogNumber": "LÍ-12155",
-        "notes": "Sculpture/Low relief, \"Disguise\" - 57 × 27 × 20.5 cm"
+        "owner_is": "einkasöfn",
+        "owner_en": "private collection"
       },
       "contentStatus": "draft",
       "mediaStatus": "images draft",
@@ -11730,33 +11732,25 @@
       },
       "year": "1962",
       "dimensions": "80.5 x 40 x 43.5 cm",
+      "thumbnail_number": "2",
+      "book_thumbnail_number": "2",
       "description": {
         "en": "Erðanú borð is an early key work by Magnús Pálsson that exemplifies his approach to conceptual art, prioritizing the unconventional and unexpected. Classified as a mixed media sculpture, the piece is constructed from wood, metals, paper, and plaster. Pálsson was a pioneer of Fluxus art in Iceland.\n\nThe work is an assembly of various materials and paper scraps, rendering it hardly usable as a table. This characteristic underscores the humor and playfulness that distinguish Magnús's style.\n\n<strong>The Story Behind the Title</strong>\nThe title of the work originated from a direct interaction with the audience at its first exhibition in Ásmundarsalur. When a group of young boys approached the piece and asked in surprise, \"What is this now?\", Magnús simply replied, \"This is a table.\" The boys responded with doubt and an exclamation: \"Erðanú borð!\" (\"A Table, Is It Now!\"). This phrase, which perfectly captures the absurdity and skepticism provoked by the work, became the official title of the piece.\n\n<strong>Ephemerality and the Autonomy of the Artwork</strong>\nErðanú borð highlights not only Magnús's humor but also his approach to ephemerality and the idea that an artwork possesses an independent life and does not need to be eternal or solemn.\n\nWhen the work was first exhibited in Ásmundarsalur in 1968 (as seen in contemporary photographs), the base of the table was neat and intact. Subsequently, the piece was kept at the artist's home where it actively participated in the organic processes of its environment.\n\nOver the ensuing years, the bottom of the piece gradually frayed and changed, partly due to the interest of cats in the material that began to hang down. By allowing these unexpected changes to occur, without attempting to repair or \"freeze\" the work, Magnús underscored the artistic idea that chance and natural processes are legitimate components of the creation. This perfectly aligns with the principles of the Fluxus movement.\n\nThe work is thus a living example that an artwork is allowed to change over time and that art does not always need to be rigid and solemn.",
         "is": "Erðanú borð er eitt af fyrstu verkum Magnúsar Pálssonar sem sýnir dæmigerða nálgun hans á hugmyndalist, þar sem hann setur í forgang það sem er óhefðbundið og óvænt. Verkið er flokkað sem blönduð tækni og skúlptúr, unnið úr tré, málmum, pappír og gifsi. Magnús var einn af brautryðjendum Fluxus listar á Íslandi.\n\nVerkið er samsett úr alls konar efnisbútum og pappírsskræmum og er tæplega nothæft sem borð, sem undirstrikar húmorinn og glettni sem einkennir stílinn.\n\n<strong>Sagan á Bak Við Titilinn</strong>\nTitill verksins er tilkominn í beinum samskiptum við áhorfendur á fyrstu sýningu þess í Ásmundarsal. Þegar nokkrir ungir strákar komu að verkinu og spurðu forviða: \"Hvað er nú þetta?\", svaraði Magnús einfaldlega: \"Þetta er borð.\" Drengirnir svöruðu þá með efa og upphrópun: \"Erðanú borð!\" Þetta svar, sem fangar þann fáránleika og efasemdir sem verkið vekur, varð síðan hið opinbera heiti á verkinu.\n\n<strong>Forgengileiki og Sjálfstætt Líf Verksins</strong>\nErðanú borð lýsir ekki aðeins húmor Magnúsar heldur einnig nálgun hans á forgengileika og þá hugsun að listaverk eigi sjálfstætt líf og þurfi ekki að vera eilíf og hátíðleg.\n\nÞegar verkið var fyrst sýnt í Ásmundarsal árið 1968 (eins og sjá má á samtíma ljósmyndum) var botninn á borðinu snyrtilegur og þéttur. Verkið var síðan geymt heima hjá listamanninum þar sem það tók virkan þátt í lífrænu ferli umhverfisins.\n\nÁ árum sem fylgdu tættist og breyttist botn verksins smám saman, að hluta til vegna áhuga katta á því efni sem byrjaði að hanga niður. Með því að leyfa þessum óvæntu breytingum að eiga sér stað, án þess að reyna að lagfæra eða \"frysta\" ástand verksins, undirstrikaði Magnús myndlistarhugsunina um að tilviljun og náttúrulegir ferlar séu lögmætur þáttur í sköpunarferlinu. Þetta er algjörlega í anda Fluxus hreyfingarinnar.\n\nVerkið er þannig lifandi dæmi um að listaverk er í lagi að breytist með tímanum og að list þarf ekki alltaf að vera stíf og hátíðleg."
       },
       "images": [
         {
-          "url": "images/erdanubodd_1962/medium/erdanubodd_1962-book-thumbnail-medium.jpeg",
+          "url": "images/erdanubodd_1962/medium/erdanubodd_1962-book-thumbnail-a-medium.jpg",
           "caption": {
-            "en": "Book thumbnail - Erðanúborð (Whatatable)",
-            "is": "Smámynd úr bók - Erðanúborð"
+            "en": "Erðanúborð (Whatatable)",
+            "is": "Erðanúborð"
           },
-          "thumbnail": "images/erdanubodd_1962/thumbs/erdanubodd_1962-book-thumbnail-thumb.jpeg",
+          "thumbnail": "images/erdanubodd_1962/thumbs/erdanubodd_1962-book-thumbnail-a-thumb.jpg",
           "photographer": "Book publication",
           "year": "1962"
         },
         {
-          "url": "images/erdanubodd_1962/medium/erdanubodd_1962-book-thumbnail-medium.jpeg",
-          "caption": {
-            "en": "Book thumbnail - Erðanúborð (Whatatable)",
-            "is": "Smámynd úr bók - Erðanúborð"
-          },
-          "thumbnail": "images/erdanubodd_1962/thumbs/erdanubodd_1962-book-thumbnail-thumb.jpeg",
-          "photographer": "Book publication",
-          "year": "1962"
-        },
-        {
-          "url": "images/erdanubodd-1962/medium/erdanubodd-1962-04-medium.jpg",
+          "url": "images/erdanubodd_1962/medium/erdanubodd-1962-04-medium.jpg",
           "caption": {
             "en": "Ásmundarsalur exhibition 1968 - the table can be seen on the right in its original state with intact base",
             "is": "Sýning í Ásmundarsal 1968 - borðið sést hægra megin í upprunalegu ástandi með heilan botn"
@@ -11765,7 +11759,7 @@
           "year": "1968"
         },
         {
-          "url": "images/erdanubodd-1962/medium/erdanubodd-1962-05-medium.jpg",
+          "url": "images/erdanubodd_1962/medium/erdanubodd-1962-05-medium.jpg",
           "caption": {
             "en": "Erðanú borð today - showing the transformation over decades",
             "is": "Erðanú borð í dag - sýnir breytingar yfir áratugi"
@@ -11774,7 +11768,7 @@
           "year": "2017"
         },
         {
-          "url": "images/erdanubodd-1962/medium/erdanubodd-1962-06-medium.jpg",
+          "url": "images/erdanubodd_1962/medium/erdanubodd-1962-06-medium.jpg",
           "caption": {
             "en": "Detail view showing the frayed underside - changed by time and cats",
             "is": "Nánar um tættum botninn - breytt af tíma og köttum"
@@ -11783,7 +11777,7 @@
           "year": "2017"
         },
         {
-          "url": "images/erdanubodd-1962/medium/erdanubodd-1962-07-medium.jpg",
+          "url": "images/erdanubodd_1962/medium/erdanubodd-1962-07-medium.jpg",
           "caption": {
             "en": "Erðanú borð - archival photograph",
             "is": "Erðanú borð - ljósmynd úr safni"
@@ -11792,12 +11786,11 @@
           "year": "1962"
         },
         {
-          "url": "images/erdanubodd-1962/medium/erdanubodd-1962-spessi-08-medium.jpg",
+          "url": "images/erdanubodd_1962/medium/erdanubodd-1962-spessi-08-medium.jpg",
           "caption": {
             "en": "Retrospective exhibition, 2020",
             "is": "Yfirlitssýning, 2020"
           },
-          "thumbnail": "images/erdanubodd-1962/thumbs/erdanubodd-1962-spessi-08-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
         }
@@ -13876,7 +13869,7 @@
     {
       "id": "hrognkelsaveifa_strandlegjan_1998",
       "title": {
-        "en": "Waving a lumpfish",
+        "en": "Hrognkelsaveifa (Lumpfish Waver)",
         "is": "Hrognkelsaveifa"
       },
       "year": 1998,
@@ -17003,8 +16996,8 @@
     {
       "id": "struns-2002",
       "title": {
-        "en": "Hurry thoughtlessly",
-        "is": "Struns"
+        "en": "Strunz (Flounce)",
+        "is": "Strunz"
       },
       "year": 2002,
       "dimensions": null,
@@ -17526,8 +17519,14 @@
         "en": "Sólúr (Sundials)",
         "is": "Sólúr"
       },
-      "year": "1965",
+      "year": "1965–77",
       "dimensions": "22.5 x 22.5 x 60 cm",
+      "thumbnail_number": "11",
+      "book_thumbnail_number": "11",
+      "edition": {
+        "en": "series of five, all different",
+        "is": "fimm verka sería, öll mismunandi"
+      },
       "description": {
         "en": "A work by Magnús Pálsson from Unknown. This piece demonstrates his artistic exploration and creative development during this period.",
         "is": ""
@@ -17706,8 +17705,8 @@
     {
       "id": "skyggnberdreyminnnaemur1969",
       "title": {
-        "en": "Clairvoyant, Prophetic dreamer, sensitive",
-        "is": "Skyggn, berdreyminn, næmur"
+        "en": "Skyggn, Berdreyminn, Næmur (Clairvoyant, Prophetic dreamer, Sensitive)",
+        "is": "Skyggn, Berdreyminn, Næmur"
       },
       "year": 1969,
       "dimensions": "102 x 70 x 5 cm",
@@ -18509,18 +18508,20 @@
       },
       "year": 1965,
       "dimensions": null,
+      "thumbnail_number": "9",
+      "book_thumbnail_number": "9",
       "description": {
         "en": "Various lengths of 60cm height",
         "is": "breytilegar  lengdir, 400-600 cm af 60 cm hæd"
       },
       "images": [
         {
-          "url": "images\\vending-i-and-ii-1965\\medium\\vending-i-and-ii-1965-book-thumbnail-medium.JPG",
+          "url": "images/vending-i-and-ii-1965/medium/vending-i-and-ii-1965-book-thumbnail-medium.jpg",
           "caption": {
             "en": "Book thumbnail #9",
             "is": "Smámynd úr bók #9"
           },
-          "thumbnail": "images\\vending-i-and-ii-1965\\thumbs\\vending-i-and-ii-1965-book-thumbnail-thumb.JPG",
+          "thumbnail": "images/vending-i-and-ii-1965/thumbs/vending-i-and-ii-1965-book-thumbnail-thumb.jpg",
           "photographer": "Book publication",
           "year": "1965"
         }
@@ -18562,6 +18563,8 @@
       },
       "year": 1967,
       "dimensions": "~27 x 27 x 26 cm",
+      "thumbnail_number": "15",
+      "book_thumbnail_number": "15",
       "description": {
         "en": "",
         "is": "ekki vitað hvar. Mál: ~27 x 27 x 26 cm"
@@ -18604,7 +18607,7 @@
       "ownership": {
         "owner": "whereabouts unknown",
         "owner_en": "whereabouts unknown",
-        "owner_is": "eign listamannsins"
+        "owner_is": "ekki vitað hvar"
       }
     },
     {
