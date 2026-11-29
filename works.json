@@ -3079,12 +3079,17 @@
     },
     {
       "id": "rumbjarni-sudurgata-7-1976-1976",
+      "thumbnail_number": "46",
+      "book_thumbnail_number": "46",
       "title": {
         "en": "Rúmbjarni (Cubic Bjarni)",
         "is": "Rúmbjarni"
       },
       "year": "1976",
-      "dimensions": "43.9 x 43.9 x 43.9 cm",
+      "dimensions": {
+        "en": "43.9 x 43.9 x 43.9 cm",
+        "is": "43,9 x 43,9 x 43,9 cm"
+      },
       "description": {
         "en": "A comprehensive work by Magnús Pálsson from 1976. This extensive piece demonstrates his artistic development and exploration during this significant period.",
         "is": ""
@@ -8682,12 +8687,17 @@
     },
     {
       "id": "angist_fateka_reykingsmannsins_1975",
+      "thumbnail_number": "43",
+      "book_thumbnail_number": "43",
       "title": {
         "en": "Angist fátæka reykingsmannsins (The Poor Smoker's Anguish)",
         "is": "Angist fátæka reykingamannsins"
       },
       "year": "1975",
-      "dimensions": "7 x 5.5 x 2 to 7 x 1 x 2 cm",
+      "dimensions": {
+        "en": "7 x 5.5 x 2 to 7 x 1 x 2 cm",
+        "is": "7 x 5,5 x 2 til 7 x 1 x 2 cm"
+      },
       "description": {
         "en": "The work consists of 20 casts of the void that forms inside a cigarette pack each time a cigarette is smoked from the pack. The anguish that grips the smoker is objectified and grows as the pack empties.",
         "is": "Verkið samanstendur af 20 afsteypum af tómarúminu sem verður til í sígarettupakka í hvert skipti sem reykt er sígaretta úr pakkanum. Angistin sem grípur reykingamanninn er hlutgerð og vex eftir því sem pakkinn tæmist."
@@ -8704,41 +8714,44 @@
           "year": "1975"
         },
         {
-          "url": "images/angist-fateka-reykingsmannsins-1975/medium/angist-fateka-reykingsmannsins-1975-04-medium.jpg",
+          "url": "images/angist_fateka_reykingsmannsins_1975/medium/angist-fateka-reykingsmannsins-1975-01-medium.jpg",
           "caption": {
-            "en": "All 20 casts displayed on a shelf — the void grows as the pack empties",
-            "is": "Allar 20 afsteypurnar á hillu — tómarúmið stækkar eftir því sem pakkinn tæmist"
+            "en": "Angist fátæka reykingsmannsins",
+            "is": "Angist fátæka reykingamannsins"
           },
-          "thumbnail": "images/angist-fateka-reykingsmannsins-1975/thumbs/angist-fateka-reykingsmannsins-1975-04-thumb.jpg"
+          "year": "1975"
         },
         {
-          "url": "images/angist-fateka-reykingsmannsins-1975/medium/angist-fateka-reykingsmannsins-1975-05-medium.jpg",
+          "url": "images/angist_fateka_reykingsmannsins_1975/medium/angist-fateka-reykingsmannsins-1975-02-medium.jpg",
           "caption": {
-            "en": "Side view showing the progression from flat to upright",
-            "is": "Hliðarsjón sem sýnir framvindu frá flötu til uppréttrar stöðu"
+            "en": "Angist fátæka reykingsmannsins",
+            "is": "Angist fátæka reykingamannsins"
           },
-          "thumbnail": "images/angist-fateka-reykingsmannsins-1975/thumbs/angist-fateka-reykingsmannsins-1975-05-thumb.jpg"
+          "year": "1975"
         },
         {
-          "url": "images/angist-fateka-reykingsmannsins-1975/medium/angist-fateka-reykingsmannsins-1975-01-medium.jpg",
+          "url": "images/angist_fateka_reykingsmannsins_1975/medium/angist-fateka-reykingsmannsins-1975-03-medium.jpg",
           "caption": {
-            "en": "Detail — casts showing the negative space of cigarettes removed from pack",
-            "is": "Nánar — afsteypurnar sýna neikvæða rýmið þar sem sígaretturnar hafa verið teknar úr pakkanum"
-          }
+            "en": "Angist fátæka reykingsmannsins",
+            "is": "Angist fátæka reykingamannsins"
+          },
+          "year": "1975"
         },
         {
-          "url": "images/angist-fateka-reykingsmannsins-1975/medium/angist-fateka-reykingsmannsins-1975-02-medium.jpg",
+          "url": "images/angist_fateka_reykingsmannsins_1975/medium/angist-fateka-reykingsmannsins-1975-04-medium.jpg",
           "caption": {
-            "en": "Detail — the ridged surfaces from individual cigarette impressions",
-            "is": "Nánar — rifið yfirborð frá einstökum sígarettuförum"
-          }
+            "en": "Angist fátæka reykingsmannsins",
+            "is": "Angist fátæka reykingamannsins"
+          },
+          "year": "1975"
         },
         {
-          "url": "images/angist-fateka-reykingsmannsins-1975/medium/angist-fateka-reykingsmannsins-1975-03-medium.jpg",
+          "url": "images/angist_fateka_reykingsmannsins_1975/medium/angist-fateka-reykingsmannsins-1975-05-medium.jpg",
           "caption": {
-            "en": "Detail — transition from full casts (upright) to nearly empty (flat)",
-            "is": "Nánar — umbreytingin frá fullum afsteypum (uppréttum) til næstum tómum (flötum)"
-          }
+            "en": "Angist fátæka reykingsmannsins",
+            "is": "Angist fátæka reykingamannsins"
+          },
+          "year": "1975"
         },
         {
           "url": "images/angist_fateka_reykingsmannsins_1975/medium/angist-lr-01-medium.jpg",
@@ -8746,7 +8759,6 @@
             "en": "Angist fátæka reykingsmannsins at retrospective, Listasafn Reykjavíkur 2019",
             "is": "Angist fátæka reykingsmannsins á yfirlitssýningu, Listasafn Reykjavíkur 2019"
           },
-          "thumbnail": "images/angist_fateka_reykingsmannsins_1975/thumbs/angist-lr-01-thumb.jpg",
           "year": "2019",
           "photographer": "Pétur Thomsen"
         }
@@ -8906,12 +8918,17 @@
     },
     {
       "id": "ast_i_sundlaug_1975",
+      "thumbnail_number": "44",
+      "book_thumbnail_number": "44",
       "title": {
         "en": "Ást í sundlaug (Love in a Pool)",
         "is": "Ást í sundlaug"
       },
       "year": "1975",
-      "dimensions": "25 x 25 x 21.5 cm",
+      "dimensions": {
+        "en": "25 x 25 x 21.5 cm",
+        "is": "25 x 25 x 21,5 cm"
+      },
       "description": {
         "en": "Love in a Pool is an example of the plaster works that Magnús Pálsson created from the mid-1970s onwards, where he systematically worked to objectify the immaterial. Some of these works could be referred to as plaster casts of emotions.\n\nThe work is a plaster cast of the space created between two people in intimate communication.\n\n<strong>Execution</strong>\nThe work depicts the space formed by two faces that look at each other just above the surface of the water.\n\n<strong>Conceptual Basis</strong>\nThe couple's love is symbolized by the space between their faces when they look each other in the eye. In this way, Magnús makes the intangible (the emotion or the positive space) visible and material in the artwork.\n\nThis line of inquiry—objectifying space and emotion—began with his earliest experiments in plaster and paper, such as Pappírsást (Paper Love), which dealt with the space delimited by the object's form, and later led to his Vocal Sculptures.",
         "is": "Ást í sundlaug er dæmi um þau gifsverk sem Magnús Pálsson skapaði frá miðjum áttunda áratugnum, þar sem hann vann markvisst að því að hlutgera hið óefniskennda. Sum þessara verka mætti kalla gifsafsteypur af tilfinningum.\n\nVerkið er gifsafsteypa af rýminu sem skapast á milli tveggja manneskja í nánum samskiptum.\n\n<strong>Framkvæmd</strong>\nVerkið sýnir rýmið sem myndast af tveimur andlitum sem snúa hvort að öðru rétt fyrir ofan vatnsborðið.\n\n<strong>Hugmyndafræði</strong>\nÁst parsins er táknuð með rýminu sem myndast á milli þeirra þegar þau horfast í augu. Þannig gerir Magnús hið óáþreifanlega (tilfinninguna eða jákvæða rýmið) sýnilegt og efnislegt í verkinu.\n\nÞessar pælingar um að hlutgera rými og tilfinningar hófust með fyrstu tilraunum hans með gifs og pappír, eins og í verkinu Pappírsást, þar sem hann fékkst við rýmið sem afmarkast af formi hluta, og leiddi síðar til raddskúlptúra hans."
@@ -8928,16 +8945,7 @@
           "year": "1975"
         },
         {
-          "url": "images/ast-i-sundlaug-1975/medium/ast-i-sundlaug-1975-01-medium.jpg",
-          "caption": {
-            "en": "Ást í sundlaug - plaster cast of the space between two faces",
-            "is": "Ást í sundlaug - gifsafsteypa af rýminu milli tveggja andlita"
-          },
-          "photographer": "Unknown",
-          "year": "1975"
-        },
-        {
-          "url": "images/ast-i-sundlaug-1975/medium/ast-i-sundlaug-1975-02-medium.jpg",
+          "url": "images/ast_i_sundlaug_1975/medium/ast-i-sundlaug-1975-02-medium.jpg",
           "caption": {
             "en": "Ást í sundlaug - detail view",
             "is": "Ást í sundlaug - smáatriði"
@@ -8946,31 +8954,20 @@
           "year": "1975"
         },
         {
-          "url": "images/ast-i-sundlaug-1975/medium/ast-i-sundlaug-1975-03-medium.jpg",
-          "caption": {
-            "en": "Ást í sundlaug - alternative view",
-            "is": "Ást í sundlaug - annað sjónarhorn"
-          },
-          "photographer": "Unknown",
-          "year": "1975"
-        },
-        {
-          "url": "images/ast-i-sundlaug-1975/medium/ast-i-sundlaug-1975-spessi-04-medium.jpg",
+          "url": "images/ast_i_sundlaug_1975/medium/ast-i-sundlaug-1975-spessi-04-medium.jpg",
           "caption": {
             "en": "Retrospective exhibition, 2020",
             "is": "Yfirlitssýning, 2020"
           },
-          "thumbnail": "images/ast-i-sundlaug-1975/thumbs/ast-i-sundlaug-1975-spessi-04-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
         },
         {
-          "url": "images/ast-i-sundlaug-1975/medium/ast-sundlaug-lr-05-medium.jpg",
+          "url": "images/ast_i_sundlaug_1975/medium/ast-sundlaug-lr-05-medium.jpg",
           "caption": {
             "en": "Ást í sundlaug at retrospective, Listasafn Reykjavíkur 2019",
             "is": "Ást í sundlaug á yfirlitssýningu, Listasafn Reykjavíkur 2019"
           },
-          "thumbnail": "images/ast-i-sundlaug-1975/thumbs/ast-sundlaug-lr-05-thumb.jpg",
           "year": "2019",
           "photographer": "Pétur Thomsen"
         }
@@ -10493,13 +10490,22 @@
     },
     {
       "id": "dalalada_mist_1975",
+      "thumbnail_number": "42",
+      "book_thumbnail_number": "42",
       "contentStatus": "needs review",
       "title": {
         "en": "Dalalæða (Valley Mist)",
         "is": "Dalalæða"
       },
       "year": "1975",
-      "dimensions": "49.7 x 38.5 x 3 cm",
+      "dimensions": {
+        "en": "49.7 x 38.5 x 3 cm",
+        "is": "49,7 x 38,5 x 3 cm"
+      },
+      "edition": {
+        "en": "series of four different versions (1 re-made in aluminium 2020)",
+        "is": "sería með fjórum mismunandi útgáfum (1 endurgert í áli 2020)"
+      },
       "description": {
         "en": "Valley Mist is an example of Magnús Pálsson's plaster works from the mid-1970s, where he objectified immaterial phenomena. The work is a plaster cast of a valley mist in miniature and was created in Vatnsdalur. The work was exhibited at the Venice Biennale in 1980.\n\nIn this piece, Magnús reversed the traditional approach:\n\n<strong>The Valley Mist:</strong> Is transposed into the positive form (the plaster cast).\n\n<strong>The Landscape (The Valley):</strong> Becomes the negative space or background.\n\nThe diagram illustrates how the plaster cast was taken: the plaster base forms the positive texture of the mist lying over the hills that stick up through the mist.\n\n<strong>Magnús Pálsson's Description</strong>\n<em>\"Here is merely a model in 1:250 scale of this very romantic phenomenon which mostly occurs only on still summer evenings. Very low mist creeps up a valley from the sea, covering only the bottom so that even low hills stick their heads up through it... Very lovely.\"</em>\n\nThis work clearly demonstrates Magnús's philosophy that opposites (space versus form) are equally true and inseparable.",
         "is": "Dalalæða er dæmi um gifsverk Magnúsar Pálssonar frá miðjum áttunda áratugnum, þar sem hann hlutgerir óefnisleg fyrirbæri. Verkið er gifsafsteypa af dalalæðu í smækkaðri mynd og er unnið í Vatnsdal. Verkið var sýnt á Feneyjatvíæringnum (Venice Biennale) árið 1980.\n\nÍ þessu verki sneri Magnús við hefðbundinni nálgun:\n\n<strong>Dalalæðan (Mistrið):</strong> Er færð í pósitíft form (gifsafsteypu).\n\n<strong>Landslagið (Dalurinn):</strong> Verður negatíft rými eða bakgrunnur.\n\nSkýringarmyndin sýnir hvernig gifsafsteypan var tekin af landslaginu: gipsbakan myndar jákvæða áferð læðunnar sem liggur yfir hólunum (sem stingast upp úr mistrinu).\n\n<strong>Lýsing Magnúsar</strong>\n<em>„Hér er líkan í hlutföllunum 1:250 af þessu mjög svo rómantíska fyrirbæri... Mistur, sem liggur niður við jörð, skríður fram af hafi og hylur aðeins það sem liggur lægst, þannig að jafnvel lágir hólar standa upp úr... Alveg yndislegt.\"</em>\n\nÞetta verk sýnir beint fram á heimspeki Magnúsar um að andstæður (rýmið á móti forminu) séu jafnsannar og óaðskiljanlegar."
@@ -10516,35 +10522,16 @@
           "year": "1975"
         },
         {
-          "url": "images/dalalada-mist-1975/medium/dalalada-mist-1975-diagram-medium.jpg",
+          "url": "images/dalalada_mist_1975/medium/dalalada-mist-1975-diagram-medium.jpg",
           "caption": {
             "en": "Diagram showing the concept: valley mist as positive form, landscape as negative",
             "is": "Skýringarmynd: dalalæðan sem pósitíft form, landslagið sem negatíft"
           },
-          "thumbnail": "images/dalalada-mist-1975/thumbs/dalalada-mist-1975-diagram-thumb.jpg",
           "photographer": "Unknown",
           "year": "1975"
         },
         {
-          "url": "images/dalalada-mist-1975/medium/dalalada-mist-1975-01-medium.jpg",
-          "caption": {
-            "en": "Dalalæða - plaster model view 1",
-            "is": "Dalalæða - gifslíkan 1"
-          },
-          "photographer": "Unknown",
-          "year": "1975"
-        },
-        {
-          "url": "images/dalalada-mist-1975/medium/dalalada-mist-1975-02-medium.jpg",
-          "caption": {
-            "en": "Dalalæða - plaster model view 2",
-            "is": "Dalalæða - gifslíkan 2"
-          },
-          "photographer": "Unknown",
-          "year": "1975"
-        },
-        {
-          "url": "images/dalalada-mist-1975/medium/dalalada-mist-1975-03-medium.jpg",
+          "url": "images/dalalada_mist_1975/medium/dalalada-mist-1975-03-medium.jpg",
           "caption": {
             "en": "Dalalæða - documentation",
             "is": "Dalalæða - skjölun"
@@ -10553,12 +10540,11 @@
           "year": "1975"
         },
         {
-          "url": "images/dalalada-mist-1975/medium/dalalada-mist-1975-spessi-04-medium.jpg",
+          "url": "images/dalalada_mist_1975/medium/dalalada-mist-1975-spessi-04-medium.jpg",
           "caption": {
             "en": "Retrospective exhibition, 2020",
             "is": "Yfirlitssýning, 2020"
           },
-          "thumbnail": "images/dalalada-mist-1975/thumbs/dalalada-mist-1975-spessi-04-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
         }
@@ -14133,12 +14119,17 @@
     },
     {
       "id": "hviskur_whisper_1_1975",
+      "thumbnail_number": "40",
+      "book_thumbnail_number": "40",
       "title": {
         "en": "Whisper 1",
         "is": "Hvískur 1"
       },
       "year": 1975,
-      "dimensions": "9.5 x 14.5 x 11.3 cm",
+      "dimensions": {
+        "en": "9.5 x 14.5 x 11.3 cm",
+        "is": "9,5 x 14,5 x 11,3 cm"
+      },
       "description": {
         "en": "Whisper is one of Magnús Pálsson's plaster works from the mid-1970s that belongs to the series of works where he created objectifications of the immaterial. The work can be described as a plaster cast of a whisper.\n\nThe work is an attempt to materialize communication. What Nefertiti whispered to Alexander the Great, is, as its name implies, a plaster cast of a whisper, which is made by taking a plaster cast of the space between the ear that listens and the mouth that speaks.\n\n<strong>Conceptual Execution</strong>\nThe work represents the whispers between Alexander, lying on his back in bed, and Nefertiti, lying on her side with her face turned towards his ear, with both their heads resting on a lace pillow.\n\n<strong>Negative and Positive Space</strong>\nNefertiti's lips and nose appear negative on one side, and Alexander's ear negative on the other. This underscores Magnús's consistent focus on positive and negative space.\n\n<strong>Temporal Play</strong>\nThe conceptual playfulness is evident in the fact that Alexander and Nefertiti lived 1000 years apart.",
         "is": "Hvískur er eitt af gifsverkum Magnúsar Pálssonar frá miðjum áttunda áratugnum sem fellur undir þá röð verka þar sem hann skapaði hlutgervingar hins óefniskennda. Verkinu mætti lýsa sem gifsafsteypu af hvíslinu.\n\nVerkið er tilraun til að gera samskipti áþreifanleg. Það sem Nefertíte hvíslarði að Alexander mikla, er, eins og nafnið ber með sér, afsteypa af hvíslinu.\n\n<strong>Framkvæmd Hugmyndarinnar</strong>\nAfsteypan er fengin með því að taka afsteypu af rýminu milli munns sem hvíslar og eyra sem hlustar. Verkið sýnir hvískur á milli Alexanders, sem liggur á bakinu í rúmi, og Nefertítí, sem liggur á hliðinni með andlitið að eyra hans, en bæði höfuðin hvíla á blúndukodda.\n\n<strong>Neikvætt og Jákvætt Rými</strong>\nVarir og nef Nefertítí birtast neikvæð á annarri hliðinni, og eyra Alexanders neikvætt á hinni. Þetta undirstrikar áherslu Magnúsar á jákvætt og neikvætt rými.\n\n<strong>Tímaflakk</strong>\nHugmyndafræðileg gletting kemur fram í því að Alexander og Nefertítí lifðu með 1000 ára millibili."
@@ -14147,60 +14138,46 @@
         {
           "url": "images\\hviskur_whisper_1_1975\\medium\\hviskur_whisper_1_1975-book-thumbnail-medium.jpg",
           "caption": {
-            "en": "Book thumbnail - Hvískur 1, 2, 3 (Whisper 1, 2, 3)",
-            "is": "Smámynd úr bók - Hvískur 1, 2, 3"
+            "en": "Book thumbnail - Hvískur 1 (Whisper 1)",
+            "is": "Smámynd úr bók - Hvískur 1"
           },
           "thumbnail": "images\\hviskur_whisper_1_1975\\thumbs\\hviskur_whisper_1_1975-book-thumbnail-medium.jpg",
           "photographer": "Book publication",
           "year": "1975"
         },
         {
-          "url": "images/hviskur-whisper-1975/medium/hviskur-1-steintor-01-medium.jpg",
+          "url": "images/hviskur_whisper_1_1975/medium/hviskur-1-steintor-01-medium.jpg",
           "caption": {
             "en": "Hvískur 1 - plaster cast of the whisper",
             "is": "Hvískur 1 - gifsafsteypa af hvíslinu"
           },
-          "thumbnail": "images/hviskur-whisper-1975/thumbs/hviskur-1-steintor-01-thumb.jpg",
           "photographer": "Steinþór Birgisson",
           "year": "2017"
         },
         {
-          "url": "images/hviskur-whisper-1975/medium/hviskur-1-steintor-02-medium.jpg",
+          "url": "images/hviskur_whisper_1_1975/medium/hviskur-1-steintor-02-medium.jpg",
           "caption": {
             "en": "Hvískur 1 - detail showing the negative space",
             "is": "Hvískur 1 - smáatriði sem sýnir neikvæða rýmið"
           },
-          "thumbnail": "images/hviskur-whisper-1975/thumbs/hviskur-1-steintor-02-thumb.jpg",
           "photographer": "Steinþór Birgisson",
           "year": "2017"
         },
         {
-          "url": "images/hviskur-whisper-1975/medium/hviskur-whisper-1975-spessi-03-medium.jpg",
+          "url": "images/hviskur_whisper_1_1975/medium/hviskur-whisper-1975-spessi-04-medium.jpg",
           "caption": {
             "en": "Retrospective exhibition, 2020",
             "is": "Yfirlitssýning, 2020"
           },
-          "thumbnail": "images/hviskur-whisper-1975/thumbs/hviskur-whisper-1975-spessi-03-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
         },
         {
-          "url": "images/hviskur-whisper-1975/medium/hviskur-whisper-1975-spessi-04-medium.jpg",
+          "url": "images/hviskur_whisper_1_1975/medium/hviskur-whisper-1975-spessi-05-medium.jpg",
           "caption": {
             "en": "Retrospective exhibition, 2020",
             "is": "Yfirlitssýning, 2020"
           },
-          "thumbnail": "images/hviskur-whisper-1975/thumbs/hviskur-whisper-1975-spessi-04-thumb.jpg",
-          "photographer": "Spessi",
-          "year": "2020"
-        },
-        {
-          "url": "images/hviskur-whisper-1975/medium/hviskur-whisper-1975-spessi-05-medium.jpg",
-          "caption": {
-            "en": "Retrospective exhibition, 2020",
-            "is": "Yfirlitssýning, 2020"
-          },
-          "thumbnail": "images/hviskur-whisper-1975/thumbs/hviskur-whisper-1975-spessi-05-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
         }
@@ -14236,9 +14213,9 @@
       },
       "searchText": "Whisper 1 Hvískur 1 1975 plaster epoxy gifs epoxy sculpture skúlptúr sculpture positive/negative space Whisper is one of Magnús Pálsson's plaster works from the mid-1970s that belongs to the series of works where he created objectifications of the immaterial. The work can be described as a plaster cast of a whisper. The work is an attempt to materialize communication. What Nefertiti whispered to Alexander book thumbnail added",
       "ownership": {
-        "owner": "Icelandic Folk and Outsider Art Museum, private collection, owned by the artist",
-        "owner_is": "eigendur 1. Safnasafnið, einkasöfn og listamaðurinn, 2. listamaðurinn, 3. Listasafn Háskóla Íslands",
-        "owner_en": "owners 1. Icelandic Folk and Outsider Art Museum, private collections and the artist, 2. the artist, 3. University of Iceland Art Collection"
+        "owner": "Icelandic Folk and Outsider Art Museum, private collections, owned by the artist",
+        "owner_is": "Safnasafnið, einkasöfn og listamaðurinn",
+        "owner_en": "Icelandic Folk and Outsider Art Museum, private collections and the artist"
       },
       "series": "hvískur",
       "contentStatus": "needs review",
@@ -14257,34 +14234,29 @@
     },
     {
       "id": "hviskur_whisper_2_1975",
+      "thumbnail_number": "40",
+      "book_thumbnail_number": "40",
       "title": {
         "en": "Whisper 2",
         "is": "Hvískur 2"
       },
       "year": 1975,
-      "dimensions": "9.5 x 14.5 x 55 cm",
+      "dimensions": {
+        "en": "9.5 x 14.5 x 55 cm",
+        "is": "9,5 x 14,5 x 55 cm"
+      },
       "description": {
         "en": "",
         "is": ""
       },
       "images": [
         {
-          "url": "images/hviskur-whisper-1975/medium/hviskur-2-medium.jpg",
+          "url": "images/hviskur_whisper_2_1975/medium/hviskur-2-medium.jpg",
           "caption": {
             "en": "Hvískur 2",
             "is": "Hvískur 2"
           },
-          "thumbnail": "images/hviskur-whisper-1975/thumbs/hviskur-2-thumb.jpg"
-        },
-        {
-          "url": "images/hviskur-whisper-1975/medium/hviskur-whisper-1975-spessi-03-medium.jpg",
-          "caption": {
-            "en": "Retrospective exhibition, 2020",
-            "is": "Yfirlitssýning, 2020"
-          },
-          "thumbnail": "images/hviskur-whisper-1975/thumbs/hviskur-whisper-1975-spessi-03-thumb.jpg",
-          "photographer": "Spessi",
-          "year": "2020"
+          "thumbnail": "images/hviskur_whisper_2_1975/thumbs/hviskur-2-thumb.jpg"
         }
       ],
       "tags": [
@@ -14322,60 +14294,52 @@
     },
     {
       "id": "hviskur_whisper_3_1975",
+      "thumbnail_number": "40",
+      "book_thumbnail_number": "40",
       "title": {
         "en": "Whisper 3",
         "is": "Hvískur 3"
       },
       "year": 1975,
-      "dimensions": "9.5 x 14.5 x 150 cm",
+      "dimensions": {
+        "en": "9.5 x 14.5 x 150 cm",
+        "is": "9,5 x 14,5 x 150 cm"
+      },
       "description": {
         "en": "",
         "is": ""
       },
       "images": [
         {
-          "url": "images/hviskur-whisper-1975/medium/hviskur-3-alexander-medium.jpg",
+          "url": "images/hviskur_whisper_3_1975/medium/hviskur-3-alexander-medium.jpg",
           "caption": {
             "en": "Hvískur 3 - Alexander's side showing the negative of his ear",
             "is": "Hvískur 3 - hlið Alexanders sem sýnir neikvætt af eyra hans"
-          },
-          "thumbnail": "images/hviskur-whisper-1975/thumbs/hviskur-3-alexander-thumb.jpg"
+          }
         },
         {
-          "url": "images/hviskur-whisper-1975/medium/hviskur-3-nefertiti-medium.jpg",
+          "url": "images/hviskur_whisper_3_1975/medium/hviskur-3-nefertiti-medium.jpg",
           "caption": {
             "en": "Hvískur 3 - Nefertiti's side showing her lips and nose in negative",
             "is": "Hvískur 3 - hlið Nefertítí sem sýnir varir hennar og nef sem neikvætt"
-          },
-          "thumbnail": "images/hviskur-whisper-1975/thumbs/hviskur-3-nefertiti-thumb.jpg"
+          }
         },
         {
-          "url": "images/hviskur-whisper-1975/medium/hviskur-whisper-1975-spessi-01-medium.jpg",
+          "url": "images/hviskur_whisper_3_1975/medium/hviskur-whisper-1975-spessi-02-medium.jpg",
           "caption": {
             "en": "Retrospective exhibition, 2020",
             "is": "Yfirlitssýning, 2020"
           },
-          "thumbnail": "images/hviskur-whisper-1975/thumbs/hviskur-whisper-1975-spessi-01-thumb.jpg",
+          "thumbnail": "images/hviskur_whisper_3_1975/thumbs/hviskur-whisper-1975-spessi-02-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
         },
         {
-          "url": "images/hviskur-whisper-1975/medium/hviskur-whisper-1975-spessi-02-medium.jpg",
+          "url": "images/hviskur_whisper_3_1975/medium/hviskur-whisper-1975-spessi-03-medium.jpg",
           "caption": {
             "en": "Retrospective exhibition, 2020",
             "is": "Yfirlitssýning, 2020"
           },
-          "thumbnail": "images/hviskur-whisper-1975/thumbs/hviskur-whisper-1975-spessi-02-thumb.jpg",
-          "photographer": "Spessi",
-          "year": "2020"
-        },
-        {
-          "url": "images/hviskur-whisper-1975/medium/hviskur-whisper-1975-spessi-03-medium.jpg",
-          "caption": {
-            "en": "Retrospective exhibition, 2020",
-            "is": "Yfirlitssýning, 2020"
-          },
-          "thumbnail": "images/hviskur-whisper-1975/thumbs/hviskur-whisper-1975-spessi-03-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
         }
@@ -14394,9 +14358,9 @@
       },
       "searchText": "hvískur 3 hviskur whisper plaster sculpture conceptual nefertiti alexander 1975 magnús pálsson listasafn háskóla íslands",
       "ownership": {
-        "owner": "Icelandic University Art collection, owned by the artist",
-        "owner_is": "Listasafn Háskóla Íslands, í eigu höfundar",
-        "owner_en": "Icelandic University Art collection, owned by the artist",
+        "owner": "University of Iceland Art Collection, owned by the artist",
+        "owner_is": "Listasafn Háskóla Íslands og listamaðurinn",
+        "owner_en": "University of Iceland Art Collection and the artist",
         "url": "https://sarpur.is/is/collection/item/1815446/",
         "catalogNumber": "S-185"
       },
@@ -15244,12 +15208,17 @@
     },
     {
       "id": "sjalfsmynd_1975",
+      "thumbnail_number": "41",
+      "book_thumbnail_number": "41",
       "title": {
         "en": "Sjálfsmynd (Self Portrait)",
         "is": "Sjálfsmynd"
       },
       "year": "1975",
-      "dimensions": "24 x 20 cm",
+      "dimensions": {
+        "en": "24 x 20 cm",
+        "is": "24 x 20 cm"
+      },
       "description": {
         "en": "",
         "is": ""
@@ -15264,36 +15233,6 @@
           "thumbnail": "images/sjalfsmynd_1975/thumbs/sjalfsmynd_1975-book-thumbnail-thumb.jpg",
           "photographer": "Book publication",
           "year": "1975"
-        },
-        {
-          "url": "images/sjalfsmynd_1975/medium/sjalfsmynd_1975-spessi-01-medium.jpg",
-          "caption": {
-            "en": "Retrospective exhibition, 2020",
-            "is": "Yfirlitssýning, 2020"
-          },
-          "thumbnail": "images/sjalfsmynd_1975/thumbs/sjalfsmynd_1975-spessi-01-thumb.jpg",
-          "photographer": "Spessi",
-          "year": "2020"
-        },
-        {
-          "url": "images/sjalfsmynd_1975/medium/sjalfsmynd-lhi-02-medium.jpg",
-          "caption": {
-            "en": "Sjálfsmynd, Steinþór Birgisson 2017",
-            "is": "Sjálfsmynd, Steinþór Birgisson 2017"
-          },
-          "thumbnail": "images/sjalfsmynd_1975/thumbs/sjalfsmynd-lhi-02-thumb.jpg",
-          "year": "2017",
-          "photographer": "Steinþór Birgisson"
-        },
-        {
-          "url": "images/sjalfsmynd_1975/medium/sjalfsmynd-lhi-03-medium.jpg",
-          "caption": {
-            "en": "Sjálfsmynd, Steinþór Birgisson 2017",
-            "is": "Sjálfsmynd, Steinþór Birgisson 2017"
-          },
-          "thumbnail": "images/sjalfsmynd_1975/thumbs/sjalfsmynd-lhi-03-thumb.jpg",
-          "year": "2017",
-          "photographer": "Steinþór Birgisson"
         }
       ],
       "tags": [
@@ -15331,12 +15270,21 @@
     },
     {
       "id": "sjondeildarhringur-horizon-1975",
+      "thumbnail_number": "45",
+      "book_thumbnail_number": "45",
       "title": {
         "en": "Sjóndeildarhringur (Horizon)",
         "is": "Sjóndeildarhringur"
       },
       "year": "1975",
-      "dimensions": "21 x 25.2 cm",
+      "dimensions": {
+        "en": "21 x 25.2 cm",
+        "is": "21 x 25,2 cm"
+      },
+      "edition": {
+        "en": "two drawings",
+        "is": "tvær teikningar"
+      },
       "description": {
         "en": "A work by Magnús Pálsson from 1975. This piece demonstrates his artistic exploration and creative development during this period.",
         "is": ""
@@ -15355,58 +15303,18 @@
         {
           "url": "images/sjondeildarhringur-horizon-1975/medium/sjondeildarhringur-01-medium.jpg",
           "caption": {
-            "en": "Sjóndeildarhringur (Horizon) 1975 - view 1",
-            "is": ""
-          }
-        },
-        {
-          "url": "images/sjondeildarhringur-horizon-1975/medium/sjondeildarhringur-02-medium.jpg",
-          "caption": {
-            "en": "Sjóndeildarhringur (Horizon) 1975 - view 2",
-            "is": ""
-          }
-        },
-        {
-          "url": "images/sjondeildarhringur-horizon-1975/medium/sjondeildarhringur-03-medium.jpg",
-          "caption": {
-            "en": "Sjóndeildarhringur (Horizon) 1975 - view 3",
-            "is": ""
-          }
-        },
-        {
-          "url": "images/sjondeildarhringur-horizon-1975/medium/sjondeildarhringur-04-medium.jpg",
-          "caption": {
-            "en": "Sjóndeildarhringur (Horizon) 1975 - view 4",
-            "is": ""
-          }
+            "en": "Sjóndeildarhringur (Horizon) 1975",
+            "is": "Sjóndeildarhringur 1975"
+          },
+          "year": "1975"
         },
         {
           "url": "images/sjondeildarhringur-horizon-1975/medium/sjondeildarhringur-05-medium.jpg",
           "caption": {
-            "en": "Sjóndeildarhringur (Horizon) 1975 - view 5",
-            "is": ""
-          }
-        },
-        {
-          "url": "images/sjondeildarhringur-horizon-1975/medium/sjondeildarhringur-06-medium.jpg",
-          "caption": {
-            "en": "Sjóndeildarhringur (Horizon) 1975 - view 6",
-            "is": ""
-          }
-        },
-        {
-          "url": "images/sjondeildarhringur-horizon-1975/medium/sjondeildarhringur-07-medium.jpg",
-          "caption": {
-            "en": "Sjóndeildarhringur (Horizon) 1975 - view 7",
-            "is": ""
-          }
-        },
-        {
-          "url": "images/sjondeildarhringur-horizon-1975/medium/sjondeildarhringur-08-medium.jpg",
-          "caption": {
-            "en": "Sjóndeildarhringur (Horizon) 1975 - view 8",
-            "is": ""
-          }
+            "en": "Sjóndeildarhringur (Horizon) 1975",
+            "is": "Sjóndeildarhringur 1975"
+          },
+          "year": "1975"
         },
         {
           "url": "images/sjondeildarhringur-horizon-1975/medium/sjondeildarhringur-horizon-1975-spessi-09-medium.jpg",
@@ -15414,29 +15322,8 @@
             "en": "Retrospective exhibition, 2020",
             "is": "Yfirlitssýning, 2020"
           },
-          "thumbnail": "images/sjondeildarhringur-horizon-1975/thumbs/sjondeildarhringur-horizon-1975-spessi-09-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
-        },
-        {
-          "url": "images/sjondeildarhringur-horizon-1975/medium/sjondeildarhringur-lhi-10-medium.jpg",
-          "caption": {
-            "en": "Sjóndeildarhringur, Steinþór Birgisson 2017",
-            "is": "Sjóndeildarhringur, Steinþór Birgisson 2017"
-          },
-          "thumbnail": "images/sjondeildarhringur-horizon-1975/thumbs/sjondeildarhringur-lhi-10-thumb.jpg",
-          "year": "2017",
-          "photographer": "Steinþór Birgisson"
-        },
-        {
-          "url": "images/sjondeildarhringur-horizon-1975/medium/sjondeildarhringur-lhi-11-medium.jpg",
-          "caption": {
-            "en": "Sjóndeildarhringur, Steinþór Birgisson 2017",
-            "is": "Sjóndeildarhringur, Steinþór Birgisson 2017"
-          },
-          "thumbnail": "images/sjondeildarhringur-horizon-1975/thumbs/sjondeildarhringur-lhi-11-thumb.jpg",
-          "year": "2017",
-          "photographer": "Steinþór Birgisson"
         }
       ],
       "tags": [
@@ -15459,7 +15346,7 @@
       "mediaStatus": "images draft",
       "ownership": {
         "owner": "private collection",
-        "owner_is": "einkaeign",
+        "owner_is": "einkasöfn",
         "owner_en": "private collection"
       },
       "medium": {
@@ -17018,12 +16905,21 @@
     },
     {
       "id": "staerdfraedi-maths-1976",
+      "thumbnail_number": "47",
+      "book_thumbnail_number": "47",
       "title": {
-        "en": "Stærðfræði 2 (Mathematics 2)",
-        "is": "Stærðfræði 2"
+        "en": "Stærðfræði (Mathematics)",
+        "is": "Stærðfræði"
       },
       "year": "1976",
-      "dimensions": "35 x 23 x 2 – 81 x 23 x 2 cm",
+      "dimensions": {
+        "en": "35 x 23 x 2 – 81 x 23 x 2 cm",
+        "is": "35 x 23 x 2 – 81 x 23 x 2 cm"
+      },
+      "edition": {
+        "en": "series of many different equations",
+        "is": "sería með mörgum mismunandi jöfnum"
+      },
       "description": {
         "en": "Mathematics is a plaster work from 1976 that demonstrates how Magnús Pálsson dealt with the concept of positive and negative space. He used this approach not only to objectify emotions and natural phenomena (as in Love in a Pool and Valley Mist) but also to materialize immaterial facts.\n\n<strong>Conceptual Execution</strong>\nThe plaster pieces in this series are made from mathematical equations. Magnús scratched the equations into sand. Casts were then taken from the sand, and these casts were in turn used as a mold for further casts.\n\nBy placing the resulting casts next to each other, they are laid out as mirror images of each other. This highlights the duality and continuity in opposites.\n\n<strong>Connection to Venice 1980</strong>\nThe work was exhibited at the Venice Biennale in 1980, demonstrating how Magnús shifted towards a more conceptual form (as in the Vocal Sculptures), where the concept is the core of the piece.\n\nThe work is thus not just mathematics, but an exploration of positive and negative truth made visible through form.",
         "is": "Stærðfræði er gifsverk frá 1976 sem sýnir hvernig Magnús Pálsson fékkst við hugtakið jákvætt og neikvætt rými. Hann notaði þetta ekki aðeins til að sýna tilfinningar og náttúrufyrirbæri (eins og í Ást í laug og Dalalæðu) heldur einnig til að hlutgera óefnislegar staðreyndir.\n\n<strong>Framkvæmd Hugmyndarinnar</strong>\nGifsverkin í þessari röð eru gerð úr stærðfræðilegum jöfnum. Magnús skrifaði jöfnurnar í sand. Afsteypur voru síðan teknar úr sandinum, og afsteypurnar voru aftur notaðar sem mót fyrir aðrar afsteypur.\n\nMeð því að leggja afsteypurnar hlið við hlið endurspegla þær hvor aðra eins og spegilmyndir. Þetta undirstrikar tvíhyggjuna og samfelluna í andstæðum.\n\n<strong>Tenging við Feneyjar 1980</strong>\nVerkið var sýnt á Feneyjatvíæringnum árið 1980, og sýnir hvernig Magnús færði sig yfir í meira konseptúalískt form (eins og í Raddskúlptúrunum), þar sem hugtakið er kjarninn í verkinu.\n\nVerkið er þannig ekki aðeins stærðfræði, heldur rannsókn á jákvæðum og neikvæðum sannleika sem er sýnilegur í forminu."
@@ -17032,98 +16928,44 @@
         {
           "url": "images/staerdfraedi-maths-1976/medium/staerdfraedi-maths-1976-book-thumbnail-medium.jpg",
           "caption": {
-            "en": "Book thumbnail #48",
-            "is": "Smámynd úr bók #48"
+            "en": "Book thumbnail - Stærðfræði (Mathematics)",
+            "is": "Smámynd úr bók - Stærðfræði"
           },
           "thumbnail": "images/staerdfraedi-maths-1976/thumbs/staerdfraedi-maths-1976-book-thumbnail-thumb.jpg",
           "photographer": "Book publication",
           "year": "1976"
         },
         {
-          "url": "images/staerdfraedi-maths-1976/medium/staerdfraedi-01-medium.jpg",
-          "caption": {
-            "en": "Stærðfræði  (Maths) 1976 - view 1",
-            "is": ""
-          }
-        },
-        {
           "url": "images/staerdfraedi-maths-1976/medium/staerdfraedi-02-medium.jpg",
           "caption": {
-            "en": "Stærðfræði  (Maths) 1976 - view 2",
-            "is": ""
-          }
-        },
-        {
-          "url": "images/staerdfraedi-maths-1976/medium/staerdfraedi-03-medium.jpg",
-          "caption": {
-            "en": "Stærðfræði  (Maths) 1976 - view 3",
-            "is": ""
-          }
+            "en": "Stærðfræði (Mathematics) 1976",
+            "is": "Stærðfræði 1976"
+          },
+          "year": "1976"
         },
         {
           "url": "images/staerdfraedi-maths-1976/medium/staerdfraedi-04-medium.jpg",
           "caption": {
-            "en": "Stærðfræði  (Maths) 1976 - view 4",
-            "is": ""
-          }
-        },
-        {
-          "url": "images/staerdfraedi-maths-1976/medium/staerdfraedi-05-medium.jpg",
-          "caption": {
-            "en": "Stærðfræði  (Maths) 1976 - view 5",
-            "is": ""
-          }
+            "en": "Stærðfræði (Mathematics) 1976",
+            "is": "Stærðfræði 1976"
+          },
+          "year": "1976"
         },
         {
           "url": "images/staerdfraedi-maths-1976/medium/staerdfraedi-06-medium.jpg",
           "caption": {
-            "en": "Stærðfræði  (Maths) 1976 - view 6",
-            "is": ""
-          }
-        },
-        {
-          "url": "images/staerdfraedi-maths-1976/medium/staerdfraedi-07-medium.jpg",
-          "caption": {
-            "en": "Stærðfræði  (Maths) 1976 - view 7",
-            "is": ""
-          }
+            "en": "Stærðfræði (Mathematics) 1976",
+            "is": "Stærðfræði 1976"
+          },
+          "year": "1976"
         },
         {
           "url": "images/staerdfraedi-maths-1976/medium/staerdfraedi-08-medium.jpg",
           "caption": {
-            "en": "Stærðfræði  (Maths) 1976 - view 8",
-            "is": ""
-          }
-        },
-        {
-          "url": "images/staerdfraedi-maths-1976/medium/staerdfraedi-09-medium.jpg",
-          "caption": {
-            "en": "Plaster equation tablets at retrospective, Listasafn Reykjavíkur 2020",
-            "is": "Stærðfræðitöflur á yfirlitssýningu, Listasafn Reykjavíkur 2020"
+            "en": "Stærðfræði (Mathematics) 1976",
+            "is": "Stærðfræði 1976"
           },
-          "thumbnail": "images/staerdfraedi-maths-1976/thumbs/staerdfraedi-09-thumb.jpg",
-          "photographer": "Spessi",
-          "year": "2020"
-        },
-        {
-          "url": "images/staerdfraedi-maths-1976/medium/staerdfraedi-10-medium.jpg",
-          "caption": {
-            "en": "Plaster equation tablets, detail",
-            "is": "Stærðfræðitöflur, nánar"
-          },
-          "thumbnail": "images/staerdfraedi-maths-1976/thumbs/staerdfraedi-10-thumb.jpg",
-          "photographer": "Spessi",
-          "year": "2020"
-        },
-        {
-          "url": "images/staerdfraedi-maths-1976/medium/staerdfraedi-maths-1976-spessi-11-medium.jpg",
-          "caption": {
-            "en": "Retrospective exhibition, 2020",
-            "is": "Yfirlitssýning, 2020"
-          },
-          "thumbnail": "images/staerdfraedi-maths-1976/thumbs/staerdfraedi-maths-1976-spessi-11-thumb.jpg",
-          "photographer": "Spessi",
-          "year": "2020"
+          "year": "1976"
         },
         {
           "url": "images/staerdfraedi-maths-1976/medium/staerdfraedi-maths-1976-spessi-12-medium.jpg",
@@ -17131,7 +16973,6 @@
             "en": "Retrospective exhibition, 2020",
             "is": "Yfirlitssýning, 2020"
           },
-          "thumbnail": "images/staerdfraedi-maths-1976/thumbs/staerdfraedi-maths-1976-spessi-12-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
         }
@@ -17154,7 +16995,7 @@
       },
       "searchText": "Stærðfræði 2 (Mathematics 2) Stærðfræði 2 1976 plaster gifs sculpture skúlptúr sculpture positive/negative space Mathematics is a plaster work from 1976 that demonstrates how Magnús Pálsson dealt with the concept of positive and negative space. He used this approach not only to objectify emotions and natural phenomena (as in Love in a Pool and Valley Mist) but also to materialize immaterial facts. <strong>Conceptual Execution</strong> book thumbnail added",
       "ownership": {
-        "owner": "owned by the artist",
+        "owner": "Reykjavík Art Museum and the artist",
         "owner_is": "Listasafn Reykjavíkur og listamaðurinn",
         "owner_en": "Reykjavík Art Museum and the artist",
         "url": "https://listasafnreykjavikur.is/safneign?q=Stærðfræði",
