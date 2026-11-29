@@ -12570,12 +12570,21 @@
     },
     {
       "id": "flaedamal_beach_1976",
+      "thumbnail_number": "49",
+      "book_thumbnail_number": "49",
       "title": {
         "en": "Flæðarmál (Beach)",
         "is": "Flæðarmál"
       },
       "year": "1976",
-      "dimensions": "45 x 39 x 23 cm when assembled",
+      "dimensions": {
+        "en": "45 x 39 x 23 cm when assembled",
+        "is": "45 x 39 x 23 cm samsett"
+      },
+      "edition": {
+        "en": "made of 3 pieces",
+        "is": "gert úr 3 hlutum"
+      },
       "ownership": {
         "owner": "The National Gallery of Iceland and the artist",
         "owner_is": "Listasafn Íslands og listamaðurinn",
@@ -12604,109 +12613,101 @@
           }
         },
         {
-          "url": "images/flaedamal-beach-1976/medium/beach-plaster-piece-medium.jpg",
+          "url": "images/flaedamal_beach_1976/medium/beach-plaster-piece-medium.jpg",
           "caption": {
             "en": "Beach plaster piece - three-part sculpture",
-            "is": ""
+            "is": "Flæðarmál - þríhlutar skúlptúr"
           },
           "photographer": "Unknown",
           "year": "1976"
         },
         {
-          "url": "images/flaedamal-beach-1976/medium/beach-three-parts-medium.jpg",
+          "url": "images/flaedamal_beach_1976/medium/beach-three-parts-medium.jpg",
           "caption": {
             "en": "Beach - showing three parts arrangement",
-            "is": ""
+            "is": "Flæðarmál - sýnir þrjár hlutar uppröðun"
           },
           "photographer": "Unknown",
           "year": "1976"
         },
         {
-          "url": "images/flaedamal-beach-1976/medium/flaedamal-lund-2012-medium.jpg",
+          "url": "images/flaedamal_beach_1976/medium/flaedamal-lund-2012-medium.jpg",
           "caption": {
             "en": "Flæðarmál - Lund exhibition, 2012",
-            "is": ""
+            "is": "Flæðarmál - Lund sýning, 2012"
           },
           "photographer": "Unknown",
           "year": "2012"
         },
         {
-          "url": "images/flaedamal-beach-1976/medium/flaedamal-beach-1976-spessi-2013-medium.jpg",
+          "url": "images/flaedamal_beach_1976/medium/flaedamal-beach-1976-spessi-2013-medium.jpg",
           "caption": {
             "en": "Retrospective exhibition, 2020",
             "is": "Yfirlitssýning, 2020"
           },
-          "thumbnail": "images/flaedamal-beach-1976/thumbs/flaedamal-beach-1976-spessi-2013-thumb.jpg",
           "photographer": "Spessi",
           "year": "2020"
         },
         {
-          "url": "images/flaedamal-beach-1976/medium/flaedamal-lhi-05-medium.jpg",
+          "url": "images/flaedamal_beach_1976/medium/flaedamal-lhi-05-medium.jpg",
           "caption": {
             "en": "Flæðarmál, Steinþór Birgisson 2017",
             "is": "Flæðarmál, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/flaedamal-beach-1976/thumbs/flaedamal-lhi-05-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         },
         {
-          "url": "images/flaedamal-beach-1976/medium/flaedamal-lhi-06-medium.jpg",
+          "url": "images/flaedamal_beach_1976/medium/flaedamal-lhi-06-medium.jpg",
           "caption": {
             "en": "Flæðarmál, Steinþór Birgisson 2017",
             "is": "Flæðarmál, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/flaedamal-beach-1976/thumbs/flaedamal-lhi-06-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         },
         {
-          "url": "images/flaedamal-beach-1976/medium/flaedamal-lhi-07-medium.jpg",
+          "url": "images/flaedamal_beach_1976/medium/flaedamal-lhi-07-medium.jpg",
           "caption": {
             "en": "Flæðarmál, Steinþór Birgisson 2017",
             "is": "Flæðarmál, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/flaedamal-beach-1976/thumbs/flaedamal-lhi-07-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         },
         {
-          "url": "images/flaedamal-beach-1976/medium/flaedamal-lhi-08-medium.jpg",
+          "url": "images/flaedamal_beach_1976/medium/flaedamal-lhi-08-medium.jpg",
           "caption": {
             "en": "Flæðarmál, Steinþór Birgisson 2017",
             "is": "Flæðarmál, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/flaedamal-beach-1976/thumbs/flaedamal-lhi-08-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         },
         {
-          "url": "images/flaedamal-beach-1976/medium/flaedamal-lhi-09-medium.jpg",
+          "url": "images/flaedamal_beach_1976/medium/flaedamal-lhi-09-medium.jpg",
           "caption": {
             "en": "Flæðarmál, Steinþór Birgisson 2017",
             "is": "Flæðarmál, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/flaedamal-beach-1976/thumbs/flaedamal-lhi-09-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         },
         {
-          "url": "images/flaedamal-beach-1976/medium/flaedamal-lhi-10-medium.jpg",
+          "url": "images/flaedamal_beach_1976/medium/flaedamal-lhi-10-medium.jpg",
           "caption": {
             "en": "Flæðarmál, Steinþór Birgisson 2017",
             "is": "Flæðarmál, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/flaedamal-beach-1976/thumbs/flaedamal-lhi-10-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         },
         {
-          "url": "images/flaedamal-beach-1976/medium/flaedamal-lhi-11-medium.jpg",
+          "url": "images/flaedamal_beach_1976/medium/flaedamal-lhi-11-medium.jpg",
           "caption": {
             "en": "Flæðarmál, Steinþór Birgisson 2017",
             "is": "Flæðarmál, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/flaedamal-beach-1976/thumbs/flaedamal-lhi-11-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         }
