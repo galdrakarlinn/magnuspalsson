@@ -3774,12 +3774,21 @@
     },
     {
       "id": "vasi_ceramic",
+      "thumbnail_number": "36",
+      "book_thumbnail_number": "36",
       "title": {
         "en": "Vasi (Vase)",
         "is": "Vasi"
       },
       "year": "1972",
-      "dimensions": "39.5 x 21 x 21 cm",
+      "edition": {
+        "en": "series of two",
+        "is": "seríða með tveimur verkum"
+      },
+      "dimensions": {
+        "en": "39.5 x 21 x 21 cm",
+        "is": "39,5 x 21 x 21 cm"
+      },
       "description": {
         "en": "",
         "is": ""
@@ -3801,15 +3810,18 @@
       ],
       "exhibitions": [],
       "materials": {
+        "en": [
+          "ceramic, glazed"
+        ],
         "is": [
           "keramik, glerjað"
         ]
       },
       "searchText": "Vasi (Vase) Vasi 1972 keramik, glerjað ceramic keramík sculpture book thumbnail added",
       "ownership": {
-        "owner": "The church at Þykkvabær, owned by the artist",
-        "owner_is": "Þykkvabæjarkirkja, í eigu höfundar",
-        "owner_en": "The church at Þykkvabær, owned by the artist"
+        "owner": "owned by Hábær Church, Þykkvibær, South Iceland",
+        "owner_is": "í eigu Hábæjarkirkju, Þykkvabæ",
+        "owner_en": "owned by Hábær Church, Þykkvibær, South Iceland"
       },
       "contentStatus": "draft",
       "mediaStatus": "needs images",
@@ -6993,12 +7005,17 @@
     },
     {
       "id": "ludurhljomur-i-skokassa-1975-1975",
+      "thumbnail_number": "39",
+      "book_thumbnail_number": "39",
       "title": {
         "en": "Lúðurhljómur í skókassa (The Sound of a Bugle in a Shoe Box)",
         "is": "Lúðurhljómur í skókassa"
       },
       "year": "1975",
-      "dimensions": "67 x 30 x 24 cm",
+      "dimensions": {
+        "en": "67 x 30 x 24 cm",
+        "is": "67 x 30 x 24 cm"
+      },
       "description": {
         "en": "The work The Sound of a Bugle in a Shoe Box is a plaster work that Magnús worked on from 1975/1976. Like his other works, Magnús aims to materialize sound and give a material shape to that which fills a given space.\n\n<strong>Conceptual Context</strong>\nMagnús got the idea for The Sound of a Bugle in a Shoe Box from one of the tales of Baron Münchhausen. The story tells that the Baron was hunting in the woods, and the temperature was so low that when he blew into his horn, the sound froze inside the bugle and could not be heard. In the evening, when Münchhausen returned to the hunting lodge and hung the bugle above the fireplace, the sound suddenly thawed and was released.\n\n<strong>Execution</strong>\nThe work consists of three plaster pieces approximately 70 cm long. One piece hangs from the ceiling, and the other two lie on a table.\n\nThis piece is therefore an investigation into the invisible space of sound and how it is shaped by opposites like heat and cold.",
         "is": "Verkið Lúðurhljómur í skókassa er gifsverk sem Magnús vann að frá 1975/1976. Líkt og í öðrum verkum sínum, miðar Magnús að því að efnisgera hljóð og gefa því sem fyllir í ákveðið rými efnislega lögun.\n\n<strong>Hugmyndafræðilegt Samhengi</strong>\nHugmyndina að Lúðurhljómur í skókassa fékk Magnús úr einni af sögum barónsins af Münchhausen. Sagan segir frá því að baróninn hafi verið á veiðum í skógi í miklu frosti, og þegar hann blés í veiðihornið hans fraus hljómurinn inni í horninu og heyrðist því ekki. Um kvöldið, þegar Münchhausen kom heim og hengdi hornið upp yfir arininn, þiðnaði hljóðið og braust út úr horninu.\n\n<strong>Framkvæmd</strong>\nVerkið samanstendur af þremur gifsformum sem eru um 70 cm löng. Einn hlutinn hangir úr loftinu en hinir tveir liggja á borði.\n\nÞetta verk er því rannsókn á ósýnilegu rými hljóðsins og hvernig það mótast af andstæðum eins og hita og kulda."
@@ -7055,7 +7072,6 @@
             "en": "Lúðurhljómur í skókassa, Steinþór Birgisson 2017",
             "is": "Lúðurhljómur í skókassa, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/ludurhljomur-i-skokassa-1975-1975/thumbs/ludurhljomur-lhi-06-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         }
@@ -8200,12 +8216,17 @@
     },
     {
       "id": "draumur_hlynsins_um_fjall_1974",
+      "thumbnail_number": "38",
+      "book_thumbnail_number": "38",
       "title": {
         "en": "Draumur hlynsins um fjall (The Maple's Dream of a Mountain)",
         "is": "Draumur hlynsins um fjall"
       },
       "year": "1974",
-      "dimensions": "15 x 19.9 cm",
+      "dimensions": {
+        "en": "15 x 19.9 cm",
+        "is": "15 x 19,9 cm"
+      },
       "description": {
         "en": "A poetic work exploring dreams, sound, and landscape. Created in collaboration with Edda Jónsdóttir in 1974, this work examines the relationship between sound, memory, and the mountain landscape through performance and documentation.",
         "is": ""
@@ -8220,23 +8241,6 @@
           "thumbnail": "images/draumur_hlynsins_um_fjall_1974/thumbs/draumur_hlynsins_um_fjall_1974-book-thumbnail-thumb.jpg",
           "photographer": "Book publication",
           "year": "1974"
-        },
-        {
-          "url": "images/draumur-hlynsins-um-fjall-1974/medium/Hanging mountain-medium.jpg",
-          "caption": {
-            "en": "Hanging Mountain",
-            "is": ""
-          }
-        },
-        {
-          "url": "images/draumur-hlynsins-um-fjall-1974/medium/draumur-hlynsins-um-fjall-1974-spessi-01-medium.jpg",
-          "caption": {
-            "en": "Retrospective exhibition, 2020",
-            "is": "Yfirlitssýning, 2020"
-          },
-          "thumbnail": "images/draumur-hlynsins-um-fjall-1974/thumbs/draumur-hlynsins-um-fjall-1974-spessi-01-thumb.jpg",
-          "photographer": "Spessi",
-          "year": "2020"
         }
       ],
       "tags": [
@@ -10610,12 +10614,21 @@
     },
     {
       "id": "dog_book_1973",
+      "thumbnail_number": "37",
+      "book_thumbnail_number": "37",
       "title": {
         "en": "Dogbook",
         "is": "Dogbook"
       },
       "year": "1973",
-      "dimensions": "16 x 12 cm",
+      "edition": {
+        "en": "publ. Hansjörg Meyer, edition of 500",
+        "is": "útg. Hansjörg Meyer, 500 eintök"
+      },
+      "dimensions": {
+        "en": "16 x 12 cm",
+        "is": "16 x 12 cm"
+      },
       "description": {
         "en": "PLACEHOLDER: Book work from 1973 featuring dogs, with copies including MP involvement. This entry needs review and completion by assistant - please add proper description, exhibition details, and context for this book project.",
         "is": ""
@@ -10630,44 +10643,13 @@
           "thumbnail": "images/dog_book_1973/thumbs/dog_book_1973-book-thumbnail-thumb.jpg",
           "photographer": "Book publication",
           "year": "1973"
-        },
-        {
-          "url": "images/dog-book-1973/medium/dog-book-1973-01-medium.jpg",
-          "caption": {
-            "en": "Dog book cover [NEEDS REVIEW]",
-            "is": ""
-          },
-          "photographer": "Unknown",
-          "year": "1973"
-        },
-        {
-          "url": "images/dog-book-1973/medium/dog-book-1973-02-medium.jpg",
-          "caption": {
-            "en": "Dog book content [NEEDS REVIEW]",
-            "is": ""
-          },
-          "photographer": "Unknown",
-          "year": "1973"
         }
       ],
       "tags": [
         "animals",
         "book-thumbnail-added"
       ],
-      "exhibitions": [
-        {
-          "title": {
-            "en": "PLACEHOLDER - Exhibition [NEEDS RESEARCH]",
-            "is": "PLACEHOLDER - Exhibition [NEEDS RESEARCH]"
-          },
-          "venue": {
-            "en": "PLACEHOLDER - Venue [NEEDS RESEARCH]",
-            "is": "PLACEHOLDER - Venue [NEEDS RESEARCH]"
-          },
-          "location": "PLACEHOLDER - City [NEEDS RESEARCH]",
-          "year": 1973
-        }
-      ],
+      "exhibitions": [],
       "materials": {
         "en": [
           "paper"
@@ -10686,10 +10668,10 @@
       },
       "medium": {
         "en": [
-          "book art"
+          "book"
         ],
         "is": [
-          "bóklist"
+          "bók"
         ]
       },
       "category": [

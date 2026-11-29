@@ -134,9 +134,18 @@ class WorksManager {
       ...work,
       title: this.getLocalizedValue(work.title),
       description: this.getLocalizedValue(work.description),
+      dimensions: typeof work.dimensions === 'object' && !Array.isArray(work.dimensions)
+        ? this.getLocalizedValue(work.dimensions)
+        : work.dimensions,
+      edition: typeof work.edition === 'object' && !Array.isArray(work.edition)
+        ? this.getLocalizedValue(work.edition)
+        : work.edition,
       materials: typeof work.materials === 'object' && !Array.isArray(work.materials)
         ? this.getLocalizedValue(work.materials)
         : work.materials,
+      medium: typeof work.medium === 'object' && !Array.isArray(work.medium)
+        ? this.getLocalizedValue(work.medium)
+        : work.medium,
       images: work.images.map(img => ({
         ...img,
         caption: this.getLocalizedValue(img.caption)
@@ -893,10 +902,16 @@ class WorksManager {
               }).join(' · ')}
             </p>
           ` : ''}
-          <p class="work-year">${translatedWork.year}${work.dimensions ? ` · ${work.dimensions}` : ''}</p>
+          <p class="work-year">${translatedWork.year}${translatedWork.dimensions ? ` · ${translatedWork.dimensions}` : ''}</p>
+          ${translatedWork.edition ? `
+            <p class="work-edition"><strong>${this.getCurrentLanguage() === 'is' ? 'Útgáfa' : 'Edition'}:</strong> ${translatedWork.edition}</p>
+          ` : ''}
           <p class="work-description">${translatedWork.description}</p>
           ${translatedWork.materials && translatedWork.materials.length > 0 ? `
             <p class="work-materials"><strong>${i18n.t('materials')}:</strong> ${Array.isArray(translatedWork.materials) ? translatedWork.materials.join(', ') : translatedWork.materials}</p>
+          ` : ''}
+          ${translatedWork.medium && translatedWork.medium.length > 0 ? `
+            <p class="work-medium"><strong>${this.getCurrentLanguage() === 'is' ? 'Miðill' : 'Medium'}:</strong> ${Array.isArray(translatedWork.medium) ? translatedWork.medium.join(', ') : translatedWork.medium}</p>
           ` : ''}
           ${work.collaboration ? `
             <div class="collaboration-info">
