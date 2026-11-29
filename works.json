@@ -3899,20 +3899,20 @@
       "id": "kennaraskoli-islands-model-with-dr",
       "title": {
         "en": "Model of the Teacher´s school, Reykjavík",
-        "is": "Módel af Kennaraskóla Íslands"
+        "is": "Líkan af Kennaraskóla Íslands"
       },
       "year": "ca 1960",
       "dimensions": null,
       "description": {
         "en": "An architectural model of the Iceland Teacher Training College (Kennaraskóli Íslands) made by Magnús Pálsson in collaboration with Dieter Roth around 1960. The model was commissioned by the State Architect (Húsameistara Ríkisins) and shows in great detail how the school was designed to look, complete with landscaping elements including miniature trees and pathways.",
-        "is": "Byggingarmóðel af Kennaraskóla Íslands sem gerð var af Magnúsi Pálssyni í samstarfi við Dieter Roth um 1960. Módelið var gert fyrir Húsameistara Ríkisins og sýnir í mörgum smáatriðum hvernig skólinn átti að líta út, ásamt landmótun með smátré og göngustígum."
+        "is": "Líkan af Kennaraskóla Íslands sem gert var af Magnúsi Pálssyni í samstarfi við Dieter Roth um 1960. Líkanið var gert fyrir Húsameistara Ríkisins og sýnir í mörgum smáatriðum hvernig skólinn átti að líta út, ásamt landmótun með smátré og göngustígum."
       },
       "images": [
         {
           "url": "images/kennaraskoli-islands-model-with-dr/medium/kennaraskoli-model-medium.jpg",
           "caption": {
             "en": "Architectural model of Kennaraskóli Íslands (Iceland Teacher Training College)",
-            "is": "Byggingarmóðel af Kennaraskóla Íslands"
+            "is": "Líkan af Kennaraskóla Íslands"
           },
           "thumbnail": "images/kennaraskoli-islands-model-with-dr/thumbs/kennaraskoli-model-thumb.jpg",
           "year": "ca 1960"
@@ -3921,7 +3921,7 @@
           "url": "images/kennaraskoli-islands-model-with-dr/medium/kennaraskoli-display-medium.jpg",
           "caption": {
             "en": "The model on display at the Faculty of Education Sciences library",
-            "is": "Módelið á sýningu á bókasafni Menntavísindasviðs"
+            "is": "Líkanið á sýningu á bókasafni Menntavísindasviðs"
           },
           "year": "2020s"
         }
@@ -3955,7 +3955,7 @@
           "model"
         ],
         "is": [
-          "móðel"
+          "líkan"
         ]
       },
       "category": [
