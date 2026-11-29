@@ -5741,65 +5741,78 @@
       ]
     },
     {
-      "id": "landafraedi-series-1975",
+      "id": "landafraedi_series_1975",
+      "thumbnail_number": "35",
+      "book_thumbnail_number": "35",
       "title": {
         "en": "Landafræði – Sería (Geography – Series)",
         "is": "Landafræði – Sería"
       },
       "year": "1972",
-      "dimensions": "Each 38 x 29 cm",
+      "edition": {
+        "en": "series of 6 different works",
+        "is": "sex verk, hvert með sínu nafni"
+      },
+      "dimensions": {
+        "en": "Each 38 x 29 cm",
+        "is": "Hvert verk 38 x 29 cm"
+      },
       "description": {
         "en": "A series of sculptural works materializing invisible phenomena through plaster cast over maps. Each piece consists of a layer of gypsum laid over maps marking specific geographical areas, designed to show the atmosphere containing invisible entities and their properties - creating tangible expressions of intangible phenomena. The series represents Magnús Pálsson's fundamental artistic concern: making the invisible visible.\n\nThe series includes: Sónninn í Jóskunni (Denmark/Jutland), Hinn keltneski andi (Ireland/Wales), Sorg kengúrunnar (Australia), Kaffiilmurinn í Braselíu (Brazil), Trúin í Afganistan (Afghanistan), and Von Lappanna (Lapland/Sami region).",
         "is": "Röð skúlptúrverka sem efnisgerðu ósýnilega fyrirbæri með gifsafsteypu yfir landakortum. Hvert verk samanstendur af gifsslagi yfir kortum sem merkja tiltekin landfræðileg svæði, hönnuð til að sýna andrúmsloftið sem inniheldur ósýnilegar eindir og eiginleika þeirra - og skapa áþreifanlegar tjáningar óáþreifanlegra fyrirbæra. Seríuna táknar grundvallaráhyggjur Magnúsar Pálssonar í list: að gera hið ósýnilega sýnilegt.\n\nSeríuna inniheldur: Sónninn í Jóskunni (Danmörk/Jótland), Hinn keltneski andi (Írland/Wales), Sorg kengúrunnar (Ástralía), Kaffiilmurinn í Braselíu (Brasilía), Trúin í Afganistan (Afganistan) og Von Lappanna (Lapland/Sama svæðið)."
       },
       "images": [
         {
-          "url": "images/landafraedi-series-1975/medium/landafraedi-series-1975-book-thumbnail-a-medium.jpg",
+          "url": "images/landafraedi_series_1975/medium/landafraedi-07-medium.jpg",
+          "caption": {
+            "en": "Landafræði series - exhibition view at Malmö Konsthall",
+            "is": "Landafræði sería - sýningarsvið í Malmö Konsthall"
+          },
+          "thumbnail": "images/landafraedi_series_1975/thumbs/landafraedi-07-thumb.jpg"
+        },
+        {
+          "url": "images/landafraedi_series_1975/medium/landafraedi_series_1975-book-thumbnail-a-medium.jpg",
           "caption": {
             "en": "Book thumbnail - Landafræði – Sería (Geography – Series) (Geography series)",
             "is": "Smámynd úr bók - Landafræði – Sería (Geography series)"
           },
-          "thumbnail": "images/landafraedi-series-1975/thumbs/landafraedi-series-1975-book-thumbnail-a-thumb.jpg",
           "photographer": "Book publication",
           "year": "1972"
         },
         {
-          "url": "images/landafraedi-maps-gibs-pieces-1972-2012-1972/medium/landafraedi-02-medium.jpg",
+          "url": "images/landafraedi_series_1975/medium/sonninn-i-joskunni-medium.jpg",
           "caption": {
-            "en": "Landafræði series - group view",
-            "is": "Landafræði sería - heildarmynd"
+            "en": "Sónninn í Jóskunni - plaster over Jutland peninsula",
+            "is": "Sónninn í Jóskunni - gifs yfir Jótlandsskaga"
           }
         },
         {
-          "url": "images/landafraedi-maps-gibs-pieces-1972-2012-1972/medium/landafraedi-03-medium.jpg",
+          "url": "images/landafraedi_series_1975/medium/hinn-keltneski-andi-medium.jpg",
           "caption": {
-            "en": "Landafræði series - group view",
-            "is": "Landafræði sería - heildarmynd"
+            "en": "Hinn keltneski andi - plaster over Ireland and Scotland",
+            "is": "Hinn keltneski andi - gifs yfir Írland og Skotland"
           }
         },
         {
-          "url": "images/landafraedi-maps-gibs-pieces-1972-2012-1972/medium/landafraedi-06-medium.jpg",
+          "url": "images/landafraedi_series_1975/medium/sorg-kengurunnar-medium.jpg",
           "caption": {
-            "en": "Landafræði series - group view",
-            "is": "Landafræði sería - heildarmynd"
+            "en": "Sorg kengúrunnar - plaster over Australia",
+            "is": "Sorg kengúrunnar - gifs yfir Ástralíu"
           }
         },
         {
-          "url": "images/landafraedi-maps-gibs-pieces-1972-2012-1972/medium/landafraedi-07-medium.jpg",
+          "url": "images/landafraedi_series_1975/medium/kaffiilmurinn-i-braseliu-medium.jpg",
           "caption": {
-            "en": "Landafræði series - group view",
-            "is": "Landafræði sería - heildarmynd"
+            "en": "Kaffiilmurinn í Braselíu - plaster cast over Brazil",
+            "is": "Kaffiilmurinn í Braselíu - gifsafsteypa yfir Brasilíu"
           }
         },
         {
-          "url": "images/landafraedi-series-1975/medium/landafraedi-series-1975-book-thumbnail-b-medium.jpg",
+          "url": "images/landafraedi_series_1975/medium/truin-i-afganistan-medium.jpg",
           "caption": {
-            "en": "Book thumbnail - Landafræði – Sería (Geography – Series) (Sorrow of the Kangaroo)",
-            "is": "Smámynd úr bók - Landafræði – Sería (Sorrow of the Kangaroo)"
-          },
-          "thumbnail": "images/landafraedi-series-1975/thumbs/landafraedi-series-1975-book-thumbnail-b-thumb.jpg",
-          "photographer": "Book publication",
-          "year": "1972"
+            "en": "Trúin í Afganistan - plaster cast over Afghanistan",
+            "is": "Trúin í Afganistan - gifsafsteypa yfir Afganistan"
+          }
         }
       ],
       "tags": [
@@ -5822,12 +5835,12 @@
       "searchText": "Landafræði – Sería (Geography – Series) Landafræði – Sería 1972 plaster, page of atlas gifs, blaðsíða úr landabréfabók sculpture skúlptúr sculpture positive/negative space nature A series of sculptural works materializing invisible phenomena through plaster cast over maps. Each piece consists of a layer of gypsum laid over maps marking specific geographical areas, designed to show the atmosphere containing invisible entities and their properties - creating tangible expressions of intangible phenomena. The series represents Magnús book thumbnail added",
       "contentStatus": "draft",
       "relatedWorks": [
-        "sonninn-i-joskunni-1975",
-        "hinn-keltneski-andi-1975",
-        "sorg-kengurunnar-1975",
-        "kaffiilmurinn-i-braseliu-1975",
-        "truin-i-afganistan-1975",
-        "von-lappanna-1975"
+        "landafraedi_sonninn_i_joskunni",
+        "landafraedi_hinn_keltneski_andi",
+        "landafraedi_sorg_kengurunnar",
+        "landafraedi_kaffiilmurinn_i_braseliu",
+        "landafraedi_truin_i_afganistan",
+        "landafraedi_von_lappanna"
       ],
       "source": {
         "name": "Ólafur Gíslason, Hugrúnir",
@@ -5851,32 +5864,28 @@
       ]
     },
     {
-      "id": "sonninn-i-joskunni-1975",
+      "id": "landafraedi_sonninn_i_joskunni",
       "title": {
-        "en": "Geography The tone of the Jutlandish",
-        "is": "Landafræði Sónninn í jóskunni"
+        "en": "Sónninn í jóskunni (The Cadence of Jutlandish)",
+        "is": "Sónninn í jóskunni"
       },
       "year": 1975,
-      "dimensions": "38 x 29 cm",
+      "dimensions": {
+        "en": "38 x 29 cm",
+        "is": "38 x 29 cm"
+      },
       "description": {
         "en": "Part of the Landafræði (Geography) series. Plaster cast placed over the Jutland peninsula on an atlas page of Denmark and the Faroe Islands. Signed Magnús Pálsson 74.",
         "is": "Hluti af Landafræði seríunni. Gifsafsteypa sett yfir Jótlandsskaga á atlassíðu af Danmörku og Færeyjum. Signað Magnús Pálsson 74."
       },
       "images": [
         {
-          "url": "images/sonninn-i-joskunni-1975/medium/landafraedi-01-medium.jpg",
+          "url": "images/landafraedi_sonninn_i_joskunni/medium/sonninn-i-joskunni-medium.jpg",
           "caption": {
-            "en": "Sónninn í Jóskunni - plaster over Denmark",
-            "is": "Sónninn í Jóskunni - gifs yfir Danmörku"
-          }
-        },
-        {
-          "url": "images/sonninn-i-joskunni-1975/medium/sonninn-i-joskunni-02-medium.jpg",
-          "caption": {
-            "en": "Plaster cast over the Jutland peninsula on atlas page of Denmark",
-            "is": "Gifsafsteypa yfir Jótlandsskaga á atlassíðu af Danmörku"
+            "en": "Sónninn í Jóskunni - plaster over Jutland peninsula",
+            "is": "Sónninn í Jóskunni - gifs yfir Jótlandsskaga"
           },
-          "thumbnail": "images/sonninn-i-joskunni-1975/thumbs/sonninn-i-joskunni-02-thumb.jpg"
+          "thumbnail": "images/landafraedi_sonninn_i_joskunni/thumbs/sonninn-i-joskunni-thumb.jpg"
         }
       ],
       "tags": [
@@ -5887,12 +5896,10 @@
       ],
       "materials": {
         "en": [
-          "plaster",
-          "paper"
+          "plaster, page of atlas"
         ],
         "is": [
-          "gifs",
-          "pappír"
+          "gifs, blaðsíða úr landabréfabók"
         ]
       },
       "searchText": "sónninn jóskunni sound jutlandish landafræði geography denmark danmörk 1975 magnús pálsson",
@@ -5900,9 +5907,9 @@
       "mediaStatus": "images review",
       "series": "landafræði",
       "ownership": {
-        "owner": "owned by the artist",
-        "owner_is": "í eigu höfundar",
-        "owner_en": "owned by the artist"
+        "owner": "private collections and the artist",
+        "owner_is": "einkasöfn og listamaðurinn",
+        "owner_en": "private collections and the artist"
       },
       "medium": {
         "en": [
@@ -5917,18 +5924,30 @@
       ]
     },
     {
-      "id": "hinn-keltneski-andi-1975",
+      "id": "landafraedi_hinn_keltneski_andi",
       "title": {
-        "en": "Geography The Celtic spirit",
-        "is": "Landafræði Hinn keltneski andi"
+        "en": "Hinn keltneski andi (The Celtic Spirit)",
+        "is": "Hinn keltneski andi"
       },
       "year": 1975,
-      "dimensions": "38 x 29 cm",
+      "dimensions": {
+        "en": "38 x 29 cm",
+        "is": "38 x 29 cm"
+      },
       "description": {
         "en": "Part of the Landafræði (Geography) series. Plaster placed over Ireland/Scotland on a map, evoking Celtic culture.",
         "is": "Hluti af Landafræði seríunni. Gifs sett yfir Írland/Skotland á korti, sem vísar til keltneskrar menningar."
       },
-      "images": [],
+      "images": [
+        {
+          "url": "images/landafraedi_hinn_keltneski_andi/medium/hinn-keltneski-andi-medium.jpg",
+          "caption": {
+            "en": "Hinn keltneski andi - plaster over Ireland and Scotland",
+            "is": "Hinn keltneski andi - gifs yfir Írland og Skotland"
+          },
+          "thumbnail": "images/landafraedi_hinn_keltneski_andi/thumbs/hinn-keltneski-andi-thumb.jpg"
+        }
+      ],
       "tags": [
         "positive/negative space"
       ],
@@ -5937,12 +5956,10 @@
       ],
       "materials": {
         "en": [
-          "plaster",
-          "paper"
+          "plaster, page of atlas"
         ],
         "is": [
-          "gifs",
-          "pappír"
+          "gifs, blaðsíða úr landabréfabók"
         ]
       },
       "searchText": "hinn keltneski andi celtic spirit landafræði geography 1975 magnús pálsson",
@@ -5950,9 +5967,9 @@
       "mediaStatus": "needs identification",
       "series": "landafræði",
       "ownership": {
-        "owner": "owned by the artist",
-        "owner_is": "í eigu höfundar",
-        "owner_en": "owned by the artist"
+        "owner": "private collections and the artist",
+        "owner_is": "einkasöfn og listamaðurinn",
+        "owner_en": "private collections and the artist"
       },
       "medium": {
         "en": [
@@ -5967,24 +5984,30 @@
       ]
     },
     {
-      "id": "sorg-kengurunnar-1975",
+      "id": "landafraedi_sorg_kengurunnar",
+      "thumbnail_number": "35b",
+      "book_thumbnail_number": "35b",
       "title": {
-        "en": "Geography The sorrow of the Kangaroo",
-        "is": "Landafræði Sorg kengúrunnar"
+        "en": "Sorg kengúrunnar (The Sorrow of the Kangaroo)",
+        "is": "Sorg kengúrunnar"
       },
       "year": 1975,
-      "dimensions": "38 x 29 cm",
+      "dimensions": {
+        "en": "38 x 29 cm",
+        "is": "38 x 29 cm"
+      },
       "description": {
         "en": "Part of the Landafræði (Geography) series. Plaster placed over Australia on a map.",
         "is": "Hluti af Landafræði seríunni. Gifs sett yfir Ástralíu á korti."
       },
       "images": [
         {
-          "url": "images/sorg-kengurunnar-1975/medium/landafraedi-04-medium.jpg",
+          "url": "images/landafraedi_sorg_kengurunnar/medium/sorg-kengurunnar-medium.jpg",
           "caption": {
             "en": "Sorg kengúrunnar - plaster over Australia",
             "is": "Sorg kengúrunnar - gifs yfir Ástralíu"
-          }
+          },
+          "thumbnail": "images/landafraedi_sorg_kengurunnar/thumbs/sorg-kengurunnar-thumb.jpg"
         }
       ],
       "tags": [
@@ -5996,12 +6019,10 @@
       ],
       "materials": {
         "en": [
-          "plaster",
-          "paper"
+          "plaster, page of atlas"
         ],
         "is": [
-          "gifs",
-          "pappír"
+          "gifs, blaðsíða úr landabréfabók"
         ]
       },
       "searchText": "sorg kengúrunnar sorrow kangaroo australia landafræði geography 1975 magnús pálsson",
@@ -6009,9 +6030,9 @@
       "mediaStatus": "images ok",
       "series": "landafræði",
       "ownership": {
-        "owner": "owned by the artist",
-        "owner_is": "í eigu höfundar",
-        "owner_en": "owned by the artist"
+        "owner": "private collections and the artist",
+        "owner_is": "einkasöfn og listamaðurinn",
+        "owner_en": "private collections and the artist"
       },
       "medium": {
         "en": [
@@ -6026,25 +6047,28 @@
       ]
     },
     {
-      "id": "kaffiilmurinn-i-braseliu-1975",
+      "id": "landafraedi_kaffiilmurinn_i_braseliu",
       "title": {
-        "en": "Geography The scent of coffee in Brazil",
-        "is": "Landafræði Kaffiilmurinn í Braselíu"
+        "en": "Kaffiilmurinn í Braselíu (The Scent of Coffee in Brazil)",
+        "is": "Kaffiilmurinn í Braselíu"
       },
       "year": 1975,
-      "dimensions": "38 x 29 cm",
+      "dimensions": {
+        "en": "38 x 29 cm",
+        "is": "38 x 29 cm"
+      },
       "description": {
         "en": "Part of the Landafræði (Geography) series. Plaster cast placed over Brazil on an atlas page of South America. Signed Magnús Pálsson 74.",
         "is": "Hluti af Landafræði seríunni. Gifsafsteypa sett yfir Brasilíu á atlassíðu af Suður-Ameríku. Signað Magnús Pálsson 74."
       },
       "images": [
         {
-          "url": "images/kaffiilmurinn-i-braseliu-1975/medium/kaffiilmurinn-01-medium.jpg",
+          "url": "images/landafraedi_kaffiilmurinn_i_braseliu/medium/kaffiilmurinn-i-braseliu-medium.jpg",
           "caption": {
-            "en": "Plaster cast over Brazil on atlas page of South America",
-            "is": "Gifsafsteypa yfir Brasilíu á atlassíðu af Suður-Ameríku"
+            "en": "Kaffiilmurinn í Braselíu - plaster cast over Brazil",
+            "is": "Kaffiilmurinn í Braselíu - gifsafsteypa yfir Brasilíu"
           },
-          "thumbnail": "images/kaffiilmurinn-i-braseliu-1975/thumbs/kaffiilmurinn-01-thumb.jpg"
+          "thumbnail": "images/landafraedi_kaffiilmurinn_i_braseliu/thumbs/kaffiilmurinn-i-braseliu-thumb.jpg"
         }
       ],
       "tags": [
@@ -6055,12 +6079,10 @@
       ],
       "materials": {
         "en": [
-          "plaster",
-          "paper"
+          "plaster, page of atlas"
         ],
         "is": [
-          "gifs",
-          "pappír"
+          "gifs, blaðsíða úr landabréfabók"
         ]
       },
       "searchText": "kaffiilmurinn braselíu aroma coffee brazil landafræði geography 1975 magnús pálsson",
@@ -6068,9 +6090,9 @@
       "mediaStatus": "images review",
       "series": "landafræði",
       "ownership": {
-        "owner": "private collection and the artist",
-        "owner_is": "einkaeign og höfundur",
-        "owner_en": "private collection and the artist"
+        "owner": "private collections and the artist",
+        "owner_is": "einkasöfn og listamaðurinn",
+        "owner_en": "private collections and the artist"
       },
       "medium": {
         "en": [
@@ -6085,25 +6107,28 @@
       ]
     },
     {
-      "id": "truin-i-afganistan-1975",
+      "id": "landafraedi_truin_i_afganistan",
       "title": {
-        "en": "Geography The faith in Afghanistan",
-        "is": "Landafræði Trúin í Afganistan"
+        "en": "Trúin í Afganistan (The Faith in Afghanistan)",
+        "is": "Trúin í Afganistan"
       },
       "year": 1975,
-      "dimensions": "38 x 29 cm",
+      "dimensions": {
+        "en": "38 x 29 cm",
+        "is": "38 x 29 cm"
+      },
       "description": {
         "en": "Part of the Landafræði (Geography) series. Plaster cast placed over Afghanistan on an atlas page of South Asia. Signed Magnús Pálsson 74.",
         "is": "Hluti af Landafræði seríunni. Gifsafsteypa sett yfir Afganistan á atlassíðu af Suður-Asíu. Signað Magnús Pálsson 74."
       },
       "images": [
         {
-          "url": "images/truin-i-afganistan-1975/medium/truin-i-afganistan-01-medium.jpg",
+          "url": "images/landafraedi_truin_i_afganistan/medium/truin-i-afganistan-medium.jpg",
           "caption": {
-            "en": "Plaster cast over Afghanistan on atlas page of South Asia",
-            "is": "Gifsafsteypa yfir Afganistan á atlassíðu af Suður-Asíu"
+            "en": "Trúin í Afganistan - plaster cast over Afghanistan",
+            "is": "Trúin í Afganistan - gifsafsteypa yfir Afganistan"
           },
-          "thumbnail": "images/truin-i-afganistan-1975/thumbs/truin-i-afganistan-01-thumb.jpg"
+          "thumbnail": "images/landafraedi_truin_i_afganistan/thumbs/truin-i-afganistan-thumb.jpg"
         }
       ],
       "tags": [
@@ -6114,12 +6139,10 @@
       ],
       "materials": {
         "en": [
-          "plaster",
-          "paper"
+          "plaster, page of atlas"
         ],
         "is": [
-          "gifs",
-          "pappír"
+          "gifs, blaðsíða úr landabréfabók"
         ]
       },
       "searchText": "trúin afganistan religion faith afghanistan landafræði geography 1975 magnús pálsson",
@@ -6127,9 +6150,9 @@
       "mediaStatus": "images review",
       "series": "landafræði",
       "ownership": {
-        "owner": "owned by the artist",
-        "owner_is": "í eigu höfundar",
-        "owner_en": "owned by the artist"
+        "owner": "private collections and the artist",
+        "owner_is": "einkasöfn og listamaðurinn",
+        "owner_en": "private collections and the artist"
       },
       "medium": {
         "en": [
@@ -6144,24 +6167,30 @@
       ]
     },
     {
-      "id": "von-lappanna-1975",
+      "id": "landafraedi_von_lappanna",
+      "thumbnail_number": "35a",
+      "book_thumbnail_number": "35a",
       "title": {
-        "en": "Geography The hope of the Sami",
-        "is": "Landafræði Von Lappanna"
+        "en": "Von Lappanna (The Hope of the Sami)",
+        "is": "Von Lappanna"
       },
       "year": 1975,
-      "dimensions": "38 x 29 cm",
+      "dimensions": {
+        "en": "38 x 29 cm",
+        "is": "38 x 29 cm"
+      },
       "description": {
         "en": "Part of the Landafræði (Geography) series. Plaster placed over Lapland/Sami region on a map.",
         "is": "Hluti af Landafræði seríunni. Gifs sett yfir Lapland/Sama svæðið á korti."
       },
       "images": [
         {
-          "url": "images/von-lappanna-1975/medium/landafraedi-05-medium.jpg",
+          "url": "images/landafraedi_von_lappanna/medium/von-lappanna-medium.jpg",
           "caption": {
             "en": "Von Lappanna - plaster over Lapland",
             "is": "Von Lappanna - gifs yfir Lapland"
-          }
+          },
+          "thumbnail": "images/landafraedi_von_lappanna/thumbs/von-lappanna-thumb.jpg"
         }
       ],
       "tags": [
@@ -6172,12 +6201,10 @@
       ],
       "materials": {
         "en": [
-          "plaster",
-          "paper"
+          "plaster, page of atlas"
         ],
         "is": [
-          "gifs",
-          "pappír"
+          "gifs, blaðsíða úr landabréfabók"
         ]
       },
       "searchText": "von lappanna hope sami lapland landafræði geography 1975 magnús pálsson",
@@ -6185,9 +6212,9 @@
       "mediaStatus": "images ok",
       "series": "landafræði",
       "ownership": {
-        "owner": "owned by the artist",
-        "owner_is": "í eigu höfundar",
-        "owner_en": "owned by the artist"
+        "owner": "private collections and the artist",
+        "owner_is": "einkasöfn og listamaðurinn",
+        "owner_en": "private collections and the artist"
       },
       "medium": {
         "en": [
