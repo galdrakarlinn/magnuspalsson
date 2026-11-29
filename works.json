@@ -17017,6 +17017,64 @@
       ]
     },
     {
+      "id": "staerdfraedi_2_1976",
+      "thumbnail_number": "48",
+      "book_thumbnail_number": "48",
+      "title": {
+        "en": "Stærðfræði 2 (Mathematics 2)",
+        "is": "Stærðfræði 2"
+      },
+      "year": "1976",
+      "dimensions": {
+        "en": "37 x 23 x 2 cm",
+        "is": "37 x 23 x 2 cm"
+      },
+      "edition": {
+        "en": "series of two",
+        "is": "tveggja verka sería"
+      },
+      "images": [
+        {
+          "url": "images/staerdfraedi_2_1976/medium/staerdfraedi_2_1976-book-thumbnail-medium.JPG",
+          "caption": {
+            "en": "Book thumbnail - Stærðfræði 2 (Mathematics 2)",
+            "is": "Smámynd úr bók - Stærðfræði 2"
+          },
+          "thumbnail": "images/staerdfraedi_2_1976/thumbs/staerdfraedi_2_1976-book-thumbnail-thumb.JPG",
+          "photographer": "Book publication",
+          "year": "1976"
+        }
+      ],
+      "tags": [
+        "positive/negative space",
+        "book-thumbnail-added"
+      ],
+      "materials": {
+        "en": [
+          "plaster"
+        ],
+        "is": [
+          "gifs"
+        ]
+      },
+      "ownership": {
+        "owner": "owned by the artist",
+        "owner_is": "eign listamannsins",
+        "owner_en": "owned by the artist"
+      },
+      "medium": {
+        "en": [
+          "sculpture"
+        ],
+        "is": [
+          "skúlptúr"
+        ]
+      },
+      "category": [
+        "sculpture"
+      ]
+    },
+    {
       "id": "solskrikja-mus-kengura-bird-mouse-kangaroo-1980-1994",
       "title": {
         "en": "Bunting, mouse, kangaroo",

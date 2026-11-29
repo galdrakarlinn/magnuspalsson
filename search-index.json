@@ -2433,6 +2433,21 @@
     {
       "type": "work",
       "title": {
+        "en": "Stærðfræði 2 (Mathematics 2)",
+        "is": "Stærðfræði 2"
+      },
+      "snippet": {
+        "en": "positive/negative space, book-thumbnail-added",
+        "is": "positive/negative space, book-thumbnail-added"
+      },
+      "content": "Stærðfræði 2 (Mathematics 2) Stærðfræði 2 1976 positive/negative space book-thumbnail-added plaster gifs Book thumbnail - Stærðfræði 2 (Mathematics 2) Smámynd úr bók - Stærðfræði 2",
+      "url": "works.html?work=staerdfraedi_2_1976",
+      "year": "1976",
+      "page": "works"
+    },
+    {
+      "type": "work",
+      "title": {
         "en": "Bunting, mouse, kangaroo",
         "is": "Sólskrikja, mús, kengúra"
       },
