@@ -3904,10 +3904,20 @@
       "year": "ca 1957",
       "dimensions": null,
       "description": {
-        "en": "A documentation or text-based work by Magnús Pálsson from Unknown. This work includes written materials and documentation that form part of his artistic practice.",
-        "is": ""
+        "en": "An architectural model of the Iceland Teacher Training College (Kennaraskóli Íslands) made by young Magnús Pálsson around 1957. The detailed scale model shows the modernist educational complex designed by the State Architect (Húsameistara Ríkisins), complete with landscaping elements including miniature trees and pathways.",
+        "is": "Byggingarmóðel af Kennaraskóla Íslands sem gerð var af ungum Magnúsi Pálssyni um 1957. Ítarlega módelið sýnir nútímalega menntasamstæðuna sem hönnuð var af Húsameistara Ríkisins, ásamt landmótun með smátré og göngustígum."
       },
-      "images": [],
+      "images": [
+        {
+          "url": "images/kennaraskoli-islands-model-with-dr/medium/kennaraskoli-model-medium.jpg",
+          "caption": {
+            "en": "Architectural model of Kennaraskóli Íslands (Iceland Teacher Training College)",
+            "is": "Byggingarmóðel af Kennaraskóla Íslands"
+          },
+          "thumbnail": "images/kennaraskoli-islands-model-with-dr/thumbs/kennaraskoli-model-thumb.jpg",
+          "year": "ca 1957"
+        }
+      ],
       "tags": [
         "childhood"
       ],
@@ -3924,9 +3934,9 @@
           "málning"
         ]
       },
-      "searchText": "kennaraskóli íslands model with dr Unknown magnús pálsson documentation text",
+      "searchText": "kennaraskóli íslands model teacher training college architectural model ca 1957 magnús pálsson childhood",
       "contentStatus": "draft",
-      "mediaStatus": "images draft",
+      "mediaStatus": "has images",
       "ownership": {
         "owner": "Teaching school of Iceland",
         "owner_is": "Kennaraskóli Íslands",
