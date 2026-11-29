@@ -7512,6 +7512,8 @@
     },
     {
       "id": "mat-a-h8-skak-checkmate-1972-1972",
+      "thumbnail_number": "34",
+      "book_thumbnail_number": "34",
       "title": {
         "en": "Mát á H8 / 8H á tám (Checkmate on H8 / 8H on toes)",
         "is": "Mát á H8 / 8H á tám"
@@ -7532,67 +7534,6 @@
           "thumbnail": "images/mat-a-h8-skak-checkmate-1972-1972/thumbs/mat-a-h8-skak-checkmate-1972-1972-book-thumbnail-thumb.jpg",
           "photographer": "Book publication",
           "year": "1972"
-        },
-        {
-          "url": "images/mat-a-h8-skak-checkmate-1972-1972/medium/mat-01-medium.jpg",
-          "caption": {
-            "en": "Mát - view 1",
-            "is": ""
-          }
-        },
-        {
-          "url": "images/mat-a-h8-skak-checkmate-1972-1972/medium/mat-02-medium.jpg",
-          "caption": {
-            "en": "Mát - view 2",
-            "is": ""
-          }
-        },
-        {
-          "url": "images/mat-a-h8-skak-checkmate-1972-1972/medium/mat-03-medium.jpg",
-          "caption": {
-            "en": "Mát - view 3",
-            "is": ""
-          }
-        },
-        {
-          "url": "images/mat-a-h8-skak-checkmate-1972-1972/medium/mat-04-medium.jpg",
-          "caption": {
-            "en": "Mát á H8 at retrospective, Listasafn Reykjavíkur 2020",
-            "is": "Mát á H8 á yfirlitssýningu, Listasafn Reykjavíkur 2020"
-          },
-          "thumbnail": "images/mat-a-h8-skak-checkmate-1972-1972/thumbs/mat-04-thumb.jpg",
-          "photographer": "Spessi",
-          "year": "2020"
-        },
-        {
-          "url": "images/mat-a-h8-skak-checkmate-1972-1972/medium/mat-05-medium.jpg",
-          "caption": {
-            "en": "Mát á H8, detail",
-            "is": "Mát á H8, nánar"
-          },
-          "thumbnail": "images/mat-a-h8-skak-checkmate-1972-1972/thumbs/mat-05-thumb.jpg",
-          "photographer": "Spessi",
-          "year": "2020"
-        },
-        {
-          "url": "images/mat-a-h8-skak-checkmate-1972-1972/medium/mat-a-h8-skak-checkmate-1972-1972-spessi-06-medium.jpg",
-          "caption": {
-            "en": "Retrospective exhibition, 2020",
-            "is": "Yfirlitssýning, 2020"
-          },
-          "thumbnail": "images/mat-a-h8-skak-checkmate-1972-1972/thumbs/mat-a-h8-skak-checkmate-1972-1972-spessi-06-thumb.jpg",
-          "photographer": "Spessi",
-          "year": "2020"
-        },
-        {
-          "url": "images/mat-a-h8-skak-checkmate-1972-1972/medium/mat-a-h8-skak-checkmate-1972-1972-spessi-07-medium.jpg",
-          "caption": {
-            "en": "Retrospective exhibition, 2020",
-            "is": "Yfirlitssýning, 2020"
-          },
-          "thumbnail": "images/mat-a-h8-skak-checkmate-1972-1972/thumbs/mat-a-h8-skak-checkmate-1972-1972-spessi-07-thumb.jpg",
-          "photographer": "Spessi",
-          "year": "2020"
         }
       ],
       "tags": [
@@ -7604,10 +7545,12 @@
       ],
       "materials": {
         "en": [
-          "photograph"
+          "photograph",
+          "palindrome"
         ],
         "is": [
-          "ljósmynd"
+          "ljósmynd",
+          "samhverfa"
         ]
       },
       "searchText": "Mát á H8 / 8H á tám (Checkmate on H8 / 8H on toes) Mát á H8 / 8H á tám 1972 photograph ljósmynd photography ljósmynd painting humor A work by Magnús Pálsson from 1972. This piece demonstrates his continued exploration of artistic concepts and materials during this period of his career. book thumbnail added",
@@ -13258,11 +13201,17 @@
     },
     {
       "id": "gibsborn_children_1971",
+      "thumbnail_number": "33",
+      "book_thumbnail_number": "33",
       "title": {
         "en": "Gibsbörn (Plaster Children)",
         "is": "Gibsbörn"
       },
       "year": "1971",
+      "edition": {
+        "en": "eleven different works, each with its own name",
+        "is": "ellefu ólík verk, hvert með sínu nafni"
+      },
       "dimensions": "54.5 x 43 x 31 cm – 23 x 32 x 96 cm",
       "ownership": {
         "owner": "The National Gallery of Iceland",
@@ -13287,7 +13236,7 @@
           "year": "1971"
         },
         {
-          "url": "images/gibsborn-children-1971/medium/Children Lund-medium.jpg",
+          "url": "images/gibsborn_children_1971/medium/Children Lund-medium.jpg",
           "caption": {
             "en": "Gibsbörn Children at Lund - Exhibition documentation",
             "is": ""
@@ -13296,7 +13245,7 @@
           "year": "1971"
         },
         {
-          "url": "images/gibsborn-children-1971/medium/Children, Whisper, Skókassa-medium.jpg",
+          "url": "images/gibsborn_children_1971/medium/Children, Whisper, Skókassa-medium.jpg",
           "caption": {
             "en": "Children, Whisper, Skókassa - Group installation",
             "is": ""
@@ -13305,7 +13254,7 @@
           "year": "1971"
         },
         {
-          "url": "images/gibsborn-children-1971/medium/2gifsbornskulpt Hjordis-medium.jpg",
+          "url": "images/gibsborn_children_1971/medium/2gifsbornskulpt Hjordis-medium.jpg",
           "caption": {
             "en": "Gibsbörn sculpture with Hjördís - Scale documentation",
             "is": ""
@@ -13314,7 +13263,7 @@
           "year": "1971"
         },
         {
-          "url": "images/gibsborn-children-1971/medium/Gibsborn exhibtion Gallery Fodor Amsterdam-medium.jpg",
+          "url": "images/gibsborn_children_1971/medium/Gibsborn exhibtion Gallery Fodor Amsterdam-medium.jpg",
           "caption": {
             "en": "Exhibition at Gallery Fodor, Amsterdam - International showing",
             "is": ""
@@ -13323,7 +13272,7 @@
           "year": "1971"
         },
         {
-          "url": "images/gibsborn-children-1971/medium/7278-medium.jpg",
+          "url": "images/gibsborn_children_1971/medium/7278-medium.jpg",
           "caption": {
             "en": "Gibsbörn sculpture detail - Plaster casting technique",
             "is": ""
@@ -13332,7 +13281,7 @@
           "year": "1971"
         },
         {
-          "url": "images/gibsborn-children-1971/medium/Names of gibsbörn older 1970-medium.jpg",
+          "url": "images/gibsborn_children_1971/medium/Names of gibsbörn older 1970-medium.jpg",
           "caption": {
             "en": "Names of Gibsbörn (1970) - Documentation of individual pieces",
             "is": ""
@@ -13341,182 +13290,164 @@
           "year": "1970"
         },
         {
-          "url": "images/gibsborn-children-1971/medium/gibsborn-lhi-44-medium.jpg",
+          "url": "images/gibsborn_children_1971/medium/gibsborn-lhi-44-medium.jpg",
           "caption": {
             "en": "Gifsbörn, Steinþór Birgisson 2017",
             "is": "Gifsbörn, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/gibsborn-children-1971/thumbs/gibsborn-lhi-44-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         },
         {
-          "url": "images/gibsborn-children-1971/medium/gibsborn-lhi-45-medium.jpg",
+          "url": "images/gibsborn_children_1971/medium/gibsborn-lhi-45-medium.jpg",
           "caption": {
             "en": "Gifsbörn, Steinþór Birgisson 2017",
             "is": "Gifsbörn, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/gibsborn-children-1971/thumbs/gibsborn-lhi-45-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         },
         {
-          "url": "images/gibsborn-children-1971/medium/gibsborn-lhi-46-medium.jpg",
+          "url": "images/gibsborn_children_1971/medium/gibsborn-lhi-46-medium.jpg",
           "caption": {
             "en": "Gifsbörn, Steinþór Birgisson 2017",
             "is": "Gifsbörn, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/gibsborn-children-1971/thumbs/gibsborn-lhi-46-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         },
         {
-          "url": "images/gibsborn-children-1971/medium/gibsborn-lhi-47-medium.jpg",
+          "url": "images/gibsborn_children_1971/medium/gibsborn-lhi-47-medium.jpg",
           "caption": {
             "en": "Gifsbörn, Steinþór Birgisson 2017",
             "is": "Gifsbörn, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/gibsborn-children-1971/thumbs/gibsborn-lhi-47-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         },
         {
-          "url": "images/gibsborn-children-1971/medium/gibsborn-lhi-48-medium.jpg",
+          "url": "images/gibsborn_children_1971/medium/gibsborn-lhi-48-medium.jpg",
           "caption": {
             "en": "Gifsbörn, Steinþór Birgisson 2017",
             "is": "Gifsbörn, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/gibsborn-children-1971/thumbs/gibsborn-lhi-48-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         },
         {
-          "url": "images/gibsborn-children-1971/medium/gibsborn-lhi-49-medium.jpg",
+          "url": "images/gibsborn_children_1971/medium/gibsborn-lhi-49-medium.jpg",
           "caption": {
             "en": "Gifsbörn, Steinþór Birgisson 2017",
             "is": "Gifsbörn, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/gibsborn-children-1971/thumbs/gibsborn-lhi-49-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         },
         {
-          "url": "images/gibsborn-children-1971/medium/gibsborn-lhi-50-medium.jpg",
+          "url": "images/gibsborn_children_1971/medium/gibsborn-lhi-50-medium.jpg",
           "caption": {
             "en": "Gifsbörn, Steinþór Birgisson 2017",
             "is": "Gifsbörn, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/gibsborn-children-1971/thumbs/gibsborn-lhi-50-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         },
         {
-          "url": "images/gibsborn-children-1971/medium/gibsborn-lhi-51-medium.jpg",
+          "url": "images/gibsborn_children_1971/medium/gibsborn-lhi-51-medium.jpg",
           "caption": {
             "en": "Gifsbörn, Steinþór Birgisson 2017",
             "is": "Gifsbörn, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/gibsborn-children-1971/thumbs/gibsborn-lhi-51-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         },
         {
-          "url": "images/gibsborn-children-1971/medium/gibsborn-lhi-52-medium.jpg",
+          "url": "images/gibsborn_children_1971/medium/gibsborn-lhi-52-medium.jpg",
           "caption": {
             "en": "Gifsbörn, Steinþór Birgisson 2017",
             "is": "Gifsbörn, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/gibsborn-children-1971/thumbs/gibsborn-lhi-52-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         },
         {
-          "url": "images/gibsborn-children-1971/medium/gibsborn-lhi-53-medium.jpg",
+          "url": "images/gibsborn_children_1971/medium/gibsborn-lhi-53-medium.jpg",
           "caption": {
             "en": "Gifsbörn, Steinþór Birgisson 2017",
             "is": "Gifsbörn, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/gibsborn-children-1971/thumbs/gibsborn-lhi-53-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         },
         {
-          "url": "images/gibsborn-children-1971/medium/gibsborn-lhi-54-medium.jpg",
+          "url": "images/gibsborn_children_1971/medium/gibsborn-lhi-54-medium.jpg",
           "caption": {
             "en": "Gifsbörn, Steinþór Birgisson 2017",
             "is": "Gifsbörn, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/gibsborn-children-1971/thumbs/gibsborn-lhi-54-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         },
         {
-          "url": "images/gibsborn-children-1971/medium/gibsborn-lhi-55-medium.jpg",
+          "url": "images/gibsborn_children_1971/medium/gibsborn-lhi-55-medium.jpg",
           "caption": {
             "en": "Gifsbörn, Steinþór Birgisson 2017",
             "is": "Gifsbörn, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/gibsborn-children-1971/thumbs/gibsborn-lhi-55-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         },
         {
-          "url": "images/gibsborn-children-1971/medium/gibsborn-lhi-56-medium.jpg",
+          "url": "images/gibsborn_children_1971/medium/gibsborn-lhi-56-medium.jpg",
           "caption": {
             "en": "Gifsbörn, Steinþór Birgisson 2017",
             "is": "Gifsbörn, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/gibsborn-children-1971/thumbs/gibsborn-lhi-56-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         },
         {
-          "url": "images/gibsborn-children-1971/medium/gibsborn-lhi-57-medium.jpg",
+          "url": "images/gibsborn_children_1971/medium/gibsborn-lhi-57-medium.jpg",
           "caption": {
             "en": "Gifsbörn, Steinþór Birgisson 2017",
             "is": "Gifsbörn, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/gibsborn-children-1971/thumbs/gibsborn-lhi-57-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         },
         {
-          "url": "images/gibsborn-children-1971/medium/gibsborn-lhi-58-medium.jpg",
+          "url": "images/gibsborn_children_1971/medium/gibsborn-lhi-58-medium.jpg",
           "caption": {
             "en": "Gifsbörn, Steinþór Birgisson 2017",
             "is": "Gifsbörn, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/gibsborn-children-1971/thumbs/gibsborn-lhi-58-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         },
         {
-          "url": "images/gibsborn-children-1971/medium/gibsborn-lhi-59-medium.jpg",
+          "url": "images/gibsborn_children_1971/medium/gibsborn-lhi-59-medium.jpg",
           "caption": {
             "en": "Gifsbörn, Steinþór Birgisson 2017",
             "is": "Gifsbörn, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/gibsborn-children-1971/thumbs/gibsborn-lhi-59-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         },
         {
-          "url": "images/gibsborn-children-1971/medium/gibsborn-lhi-60-medium.jpg",
+          "url": "images/gibsborn_children_1971/medium/gibsborn-lhi-60-medium.jpg",
           "caption": {
             "en": "Gifsbörn, Steinþór Birgisson 2017",
             "is": "Gifsbörn, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/gibsborn-children-1971/thumbs/gibsborn-lhi-60-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         },
         {
-          "url": "images/gibsborn-children-1971/medium/gibsborn-lhi-61-medium.jpg",
+          "url": "images/gibsborn_children_1971/medium/gibsborn-lhi-61-medium.jpg",
           "caption": {
             "en": "Gifsbörn, Steinþór Birgisson 2017",
             "is": "Gifsbörn, Steinþór Birgisson 2017"
           },
-          "thumbnail": "images/gibsborn-children-1971/thumbs/gibsborn-lhi-61-thumb.jpg",
           "year": "2017",
           "photographer": "Steinþór Birgisson"
         }
@@ -13533,6 +13464,9 @@
       "materials": {
         "en": [
           "plaster"
+        ],
+        "is": [
+          "gibs"
         ]
       },
       "searchText": "Gibsbörn (Plaster Children) Gibsbörn 1971 plaster sculpture skúlptúr sculpture childhood positive/negative space Life-size plaster sculptures of children, related to the 'Plaster children' series from the catalog (1970). The works were made by pouring plaster into children's clothing, using the clothes as moulds which were destroyed in the process, leaving only the stiffened forms. Pálsson emphasized their unesthetic, awkward presence — weight, smell, book thumbnail added",
